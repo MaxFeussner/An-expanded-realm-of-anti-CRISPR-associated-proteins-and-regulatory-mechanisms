@@ -1,0 +1,220 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.3
+
+Operon_42298/1926-2003         UGUUCGC.GUUC...........GCGAAC-UAAA.AUG...UAUUCAA...CGGUU..CGGGAGUG.GCUCG..AAUCA..ACUCU.....AAGA..GAGAGACUAAAAAUG
+#=GR Operon_42298/1926-2003 PP *******.****...........******.****.***...*******...*****..********.*****..*****..9****.....9999..***************
+Operon_43504/1926-2003         UGGUCGC.AAUU...........GCGACCAU--A.AUA...AAUUCAA...CGGUU..CGGCAAUG.GGUCG..AACCA..ACUCA....gCAAA..GUGAGAUAAAAAAUG
+#=GR Operon_43504/1926-2003 PP *******.****...........********..*.***...*******...*****..********.*****..*****..9****....*7777..***************
+Operon_16078/1141-1218         UGGUCGC.GAUU...........GCGACCAU--A.AUA...AAUUCAA...CGGUU..CGGCAAUG.GGUCG..AACCA..ACUCA....gAAAA..GUGAGAUAAAUUAUG
+#=GR Operon_16078/1141-1218 PP *******.****...........********..*.***...*******...*****..********.*****..*****..9****....99999..***************
+Operon_2340/1926-2003          CGGUCGC.AAUC...........GCGACCAU--A.AUA...UAUUUAA...CGGUU..CGGGAGUG.GCUCG..AAUCG..ACUCA.....AUAA.aGUGAGAAAUAUCAUG
+#=GR Operon_2340/1926-2003  PP *******.****...........********..*.***...*******...*****..********.*****..*****..9****.....6666.6***************
+Operon_7481/1925-2003          UGGUCGC.AACU...........GCGACCGU--A.AUA...UGUUCAA...CGGUU..CGGGAUUG.GCUCG..AAUCG..ACUCAa...gAAAG..GUGAGGCAUAUCAUG
+#=GR Operon_7481/1925-2003  PP *******.****...........********..*.***...*******...*****..********.*****..*****..9*****...99999..***************
+Operon_2716/1925-2003          UGGUCGC.GAUU...........GCGACCAU--A.AUG...GCUUUAA...CGGUU..CGGGGAUG.GCUCG..AAUCA..ACUCAa...gAAAA..GUGAGAAAUAUUAUG
+#=GR Operon_2716/1925-2003  PP *******.****...........********..*.***...*******...*****..********.*****..*****..9*****...99999..***************
+Operon_2499/1927-2003          UGUUCGC.GAUU...........GCGAACAUAUA.AUU...UAUUCAU...CGGUU..CGAGA-UG.GCUCG..AAUCG..CUCCU.....AAC-..GAGGAUUCCACAAUG
+#=GR Operon_2499/1927-2003  PP *******.****...........***********.***...*******...*****..*****.88.*****..*****..79999.....555...999999*********
+Operon_15514/1307-1386         UGUUCGC.AAAU...........GCGAACAUAUA.AUG...AAAUUAC...AGGUU.gCGGGAACA.GCCCG..AACCA.cUCACA.....-AAA..AAGGUGACAAUAAUG
+#=GR Operon_15514/1307-1386 PP *******.****...........***********.***...*******...*****.*********.*****..88887.555555......555..888888999******
+Operon_11611/1926-2003         GUGUCGC.GAUC...........GCGACAUG-UA.AUA...UCUUCAA...CGGUU..CGGGAAUG.GCUCG..AAUCG..ACUCU.....AAGA..GAGAGAUGAAAAAUG
+#=GR Operon_11611/1926-2003 PP *******.****...........******87.89.***...*******...*****..********.*****..*****..9****.....9999..***************
+Operon_12593/2002-2084         UGGUCGC.AAUU...........GCGACC-UAUA.AUA...CACUCAU...AGAUU..CGGAACUG.GUUCG..AAUCA..ACCCUagaauAAGA..GGAAAUAAAAUUAUG
+#=GR Operon_12593/2002-2084 PP *******.****...........******.****.***...*******...*****..********.*****..*****..9*******977777..888888999******
+Operon_35931/1929-2003         UGUUCGC.AAGU...........GCGAACAU--A.AUA...CAGUCAU...GGAUU..CGCGAUUG.GCGCG..AAUCG..AGCUU.....-AAG..GAGUA-GAAAAAAUG
+#=GR Operon_35931/1929-2003 PP *******.****...........********..*.***...*******...*****..********.*****..*****..99999......443..66665.555888***
+Operon_46635/1249-1326         UGGUCGU.AAUU...........GCGACCAU--A.AUA...UAUUUAA...CGGUU..CGGCAAGG.G-UCG..AACCA..ACUCAa...aCAAA..GUGAGAAUAAAAAUG
+#=GR Operon_46635/1249-1326 PP *******.****...........********..*.***...*******...*****..*****997.7.***..*****..9****9...64444..***************
+Operon_15934/1922-2003         UGGUCGC.AAAU...........GCGACC-UAUA.AUA...CUUACAU...AGAUU..CGGAACUG.GUUCG..AAUCG.aAACCUaa.agAA--.gAGGGAUUUUAAAAUG
+#=GR Operon_15934/1922-2003 PP *******.****...........******.****.***...*******...*****..********.*****..*****.99999997.4333...4555556778999***
+Operon_13606/2001-2075         AUGUCGC.AAAU...........GCGACAU---A.AUA...CUUACAU...AGAUU..CGGAACUG.GUUCG..AAUCA..AUCCU.....AAA-..GAGGACAUAAAAAUG
+#=GR Operon_13606/2001-2075 PP *******.****...........******7...*.***...*******...*****..********.*****..*****..9****.....666...999999999******
+Operon_44557/1926-2003         UGGUCGC.AUUU...........ACGACCAU--A.AUA...UUAUCAA...UGGUU..CGGCACAG.GGUCG..AACCA..GCUCA.....ACAA.gGUGAGAUUAAAAAUG
+#=GR Operon_44557/1926-2003 PP *******.****...........********..*.***...*******...*****..********.*****..*****..8****.....5555.5***************
+Operon_17990/1928-2003         UGUUCGC.AAUC...........GCGAACAUAUA.AUU...ACUACAU...GGAUU..CGCGAUUG.GCGCG..AGCCA..GCUUA.....--A-..GGAGCAAAUACCAUG
+#=GR Operon_17990/1928-2003 PP *******.****...........***********.***...*******...*****..********.*****..99999..78885.......4...455556777******
+Operon_484/1929-2003           UGUUCGC.AAUU...........GCGAAC-U--A.AGA...UGGAACC...AGAUU..CGAGAUUG.GCUCG..AAUCA..CCUCU.....AAA-..GAGAGACACAUCAUG
+#=GR Operon_484/1929-2003   PP *******.****...........******.8..6.666...6666666...9****..********.*****..*****..8****.....666...9**************
+Operon_46208/1927-2003         UGUUCGC.GUUC...........GCGAAC-UAAA.AUC...UAUUCAU...AGCUU.gCGAGA-CG.GCUCG..AAGCG..AACCU.....AAA-..GAGGAAAUAAUCAUG
+#=GR Operon_46208/1927-2003 PP *******.****...........******.****.***...*******...*****.777777.99.*****..*****..9****.....666...999999*********
+Operon_46635/1737-1814         CGGUCGC.AAAU...........GCGACCAU--A.AUA...UAUUUAA...CGGUU..CGGCAAGG.GGUCG..AGCCU..ACUCA....a-AGAaaGUGAG-AAUAUUAUG
+#=GR Operon_46635/1737-1814 PP *******.****...........********..*.***...*******...*****..********.*****..*****..9****....6.4444577776.666999***
+Operon_14377/1929-2003         AUGUCGU.AAAC...........GCGACAU---A.AUA...CUUACAU...AGAUU..CGGAACUG.GUUCG..AAUCA..AUCCU.....AAA-..GGGGACAUAAAAAUG
+#=GR Operon_14377/1929-2003 PP *******.****...........******7...*.***...*******...*****..********.*****..*****..9****.....777...666666777889***
+Operon_32410/1927-2003         CGGUCGC.GAAU...........CCGACCAU--A.AUA...UAUUCAA...CGGUU..CGGAACUG.GUUCG..AAUCA..ACUCA.....AGAA.aGUGAGAUACAU-AUG
+#=GR Operon_32410/1927-2003 PP *******.****...........********..*.***...*******...*****..********.*****..*****..9****.....7777.7*****999998.***
+Operon_2828/1924-2003          GCUUCGC.AAAC...........GCGAAGCUAUA.AUA...GGGGCAU...AGGGU.aCGAAAUCA.GUUCG..ACCCA..ACUCU.....UAGA..GAGAGCCCCGCAAUG
+#=GR Operon_2828/1924-2003  PP *******.****...........***********.***...*******...99999.9********.*****..*****..9****.....8888..***************
+Operon_43834/1429-1505         UGUUCGC.GAUU...........GCGAACAUA-A.UUU...AACUCGA...AGCUU..ACGCAAUA.GUGCG..AAGCA..ACUCU.....AAA-..GAGAGAUUCAAAAUG
+#=GR Operon_43834/1429-1505 PP *******.****...........********7.6.777...7799999...*****..999999**.*****..*****..9****.....666...99999**********
+Operon_6173/907-983            UGGUCGC.GAUC...........GCGACC-UAUA.AUG...UUUUCAA...CGGUU..CGGGA-UG.GCUCG..AACCA..AUCCU....uCUG-..AGGACUAUGAAAAUG
+#=GR Operon_6173/907-983    PP *******.****...........******.****.***...*******...*****..*****.88.*****..*****..99999....5444...555556666889***
+Operon_932/1927-2003           CGGUCGC.GUUU...........GCGACCAU--A.AUG...UACUUAC...UGACU..AGGCAAGG.GGUCU..GGUCA..ACUCA.....AAUA..GUGAGAUUAAAAAUG
+#=GR Operon_932/1927-2003   PP *******.****...........********..*.***...*******...*****..********.*****..*****..9****.....9999..***************
+Operon_2340/1479-1556          CGGUCGC.AUUU...........GCGACCAU--A.CUA...UAUUUAA...CGGUU..CGGCAAGG.G-UCG..AACCA..ACUCAa...cAAAG.uGAGAUAGC-AAAAUG
+#=GR Operon_2340/1479-1556  PP *******.****...........********..7.779...99*****...*****..*****997.7.***..*****..9*****...98888.799998666.778***
+Operon_43752/1972-2048         UGUUCGC.AAUA...........GCGAAC-AAUA.AUA...AGUGCA-...UGUUU..CGAGAUUG.GCUCG..AAACA..ACUCU.....ACAG.aGAGAUAUC-AAAAUG
+#=GR Operon_43752/1972-2048 PP *******.****...........******.5799.***...******....99***..********.*****..*****..9****.....7776.599998666.778***
+Operon_25641/1923-2003         UGUUCGU.AAUC...........GCGAACUAAGA.UUC...GAAUUAC...AGGGU.uCGAGAUCG.GCUCG..ACCCG..GCUCU.....ACAG.aGAGAUCGACAUCAUG
+#=GR Operon_25641/1923-2003 PP *******.****...........******99999.***...*******...88888.8********.*****..*****..8****.....6666.6***************
+Operon_44526/1128-1202         UGUUCGC.AAAA...........GCGAACAC--A.AUA...CAGUCAU...GGAUU..CGCGAUUG.GCGCG..AAUCG..AGCUU.....-GAG..GAGC-AAAAGAAAUG
+#=GR Operon_44526/1128-1202 PP *******.****...........*******9..*.***...*******...*****..********.*****..*****..78887......443..4444.5555678***
+Operon_16193/1927-2003         UGUUCUA.AUCU...........UAGAACAU--A.AUA...AACACAU...AGGGC.aAGGCAAGG.GGCCA..GCUCA..AAUCU.....UUGG..GAGAU-UACAUCAUG
+#=GR Operon_16193/1927-2003 PP *******.****...........********..*.***...*******...*****.*********.*****..*****..99999.....7887..77776.888******
+Operon_16405/1928-2003         UGUUCUG.AUCU...........UAGAACAU--A.AUA...GACACAU...AGAGC.aAGGCAAGG.GGCCA..GCUCA..AAUCU.....UUAG..GAG--AUUAAUUAUG
+#=GR Operon_16405/1928-2003 PP *******.****...........********..*.***...*******...*****.*********.*****..*****..99999.....6774..554..56669*****
+Operon_11850/1922-2003         UGGUCGC.GAUU...........GCGACCAUAUA.AUA...GAACACA...AGAAA..CGGCAAGG.GGUCG..UUUCA.aUCACAa...cAUAA..AAGGUGACUAUCAUG
+#=GR Operon_11850/1922-2003 PP *******.****...........***********.***...*888888...*****..********.*****..*****.888888*...98888..999999999******
+Operon_12564/1926-2003         UGGUCGC.GAUU...........GCGACCAU--A.CUG...UAUUCAU...CGGGU..AGGCAAUA.AGGCA..GACCC.aACUCA....aCUAA..GUGAG-AAUAUUAUG
+#=GR Operon_12564/1926-2003 PP *******.****...........********..8.88*...*******...*****..88888888.66777..55555.59****....64455..99998.555999***
+Operon_24190/1350-1426         UGUUCGCuAAAU...........GCGAACAU--A.AUA...CACUCAUa.aAGAGA..ACGCAAUG.GUGCG..ACUCU..GAUCU.....CAAG..GAGAA---UAUUAUG
+#=GR Operon_24190/1350-1426 PP ************...........********..5.555...55555555.5*****..999999**.*****..*****..78888.....6664..55443...3899***
+Operon_24605/1927-2003         UGUUCGCuAAAU...........GCGAACAU--A.AUA...CACUCAUa.aAGAGA..ACGCAAUG.GUGCG..ACUCU..GAUCU.....CAAG..GAGAA---UAUUAUG
+#=GR Operon_24605/1927-2003 PP ************...........********..5.555...55555555.5*****..999999**.*****..*****..78888.....6664..55443...3899***
+Operon_13488/1713-1793         GCGUCCUaAAUU...........AGGACGCUACA.UUG...GAGUCAU..gAGGUC.aGGGCACGG.GCCCA..GACCC.cACCCG.....CAG-..GGGAG-AACACGAUG
+#=GR Operon_13488/1713-1793 PP ************...........***********.***...*******..******.*********.*****..88888.799999.....555...55554.6669*****
+Operon_30509/1928-2003         GAUUCGC.AUUA...........ACGAAG-UAAU.AUA...CUCACAU...AGUUU..CGGAAUUG.GUUCG..AAACA..ACUCA.....AAA-..GAGAGAAU-AAAAUG
+#=GR Operon_30509/1928-2003 PP *******.****...........*****9.7789.***...*******...*****..********.*****..*****..9****.....666...99998666.778***
+Operon_34168/1927-2003         ACUUCCG.AAAU...........CGGAAG-UAUA.AUA...AAGACAU...AGAGG.aAGCGAAGA.GCGCU.aCCUCC..CCACU.....AAGG.aGAGUG----AAAAUG
+#=GR Operon_34168/1927-2003 PP *******.****...........******.99**.***...*******...*****.*********.*****.666666..68888.....7776.666666....899***
+Operon_22516/1358-1434         UGUUCGCuAAAU...........GCGAACACAAU.ACA...ACCAUAA...AGAGA..ACGCAAUG.GUGCG..ACUCU..AAUCU.....CAAG..GAGAAA---AUUAUG
+#=GR Operon_22516/1358-1434 PP ************...........********988.999...9999999...*****..999999**.*****..*****..9***9.....6665..555543...899***
+Operon_69247/340-416           UGUUCGCcAAAU...........GCGAACAUAAU.ACG...GCCAUAA...AGAGA..ACGCAAUA.GUGCG..GCUCU..AAUCU.....CAAG..GAGAAA---ACUAUG
+#=GR Operon_69247/340-416   PP ************...........********988.999...9999999...*****..999999**.*****..*****..9***9.....6665..555543...899***
+Operon_43331/1928-2003         UGUUCGC.AAAC...........ACGAACAC--A.AUG...GACCCAU...GCUUA..CGAGAUUG.GCUCG..AAGCA..-CUCA.....CAAU..UAGGUGAUUAAAAUG
+#=GR Operon_43331/1928-2003 PP *******.****...........*******9..*.***...******8...88888..********.*****..99998...5555.....4555..777778888999***
+Operon_26919/1926-2003         UGUUCCG.AAAU...........CGGAAC-UAAU.AUU...GCUUCCA...UGGUG..AGCGAAUGaGCGCU..UGCCG.aAACCC.....AAA-..GGGGUAUC-AAAAUG
+#=GR Operon_26919/1926-2003 PP *******.****...........******.9999.999...9999999...99999..999999999*****..99999.666666.....555...77777555.778***
+Operon_15747/1926-2003         AUGUCGC.GAUU...........GCGACAAU--A.AUA...UAUUCAU...CGGGC..AGGCAAUA.AGGCA.aGCCCA..ACUCA....aCUAA..GUGAG-AAUAUUAUG
+#=GR Operon_15747/1926-2003 PP *******.****...........********..*.***...*******...*****..88888888.77999.466666..9****....64455..99998.555999***
+Operon_24771/330-408           UGUUCGCuAAAU...........GCGAACAUAAU.ACA...C-CACAUa.aAGAGA..ACGCAAUG.GUGCG..ACUCU..AAUCU.....CAAG..GAGA--AAAAUUAUG
+#=GR Operon_24771/330-408   PP ************...........********766.544...4.555555.5*****..999999**.*****..*****..9****.....7775..5555..45599****
+Operon_49629/1931-2003         UGUUCCG.AAAU...........GGGAACAUA-A.UAA...ACCACAU...GGUGU..UGCGAAGG.GCGCG..ACACU..GCUUC.....----..-AGGAGCAAAUCAUG
+#=GR Operon_49629/1931-2003 PP *******.****...........********6.4.446...6688888...88888..********.*****..*****..68887............444446669*****
+Operon_47941/493-569           UGUUCGU.UUUU...........GCGAACAU--A.AUA...AACCCAU...CGAAU..AGCCAACU.GGGCA..GAUCG..AUACU.....CUAG..GAGAUCACAAACAUG
+#=GR Operon_47941/493-569   PP *******.****...........********..*.***...*******...*****..********.*****..*****..99999.....8888..***************
+Operon_68286/1926-2003         UGGUCGC.UAUU...........GCGACCAU--G.CUG...UAUUCAU...CGGGU..AGGCAAUA.AGGCA..GACCC.aACUCA....aCUAA..GUGAG-AAUAUUAUG
+#=GR Operon_68286/1926-2003 PP *******.****...........********..9.***...*******...*****..88888888.66777..55555.59****....64455..99998.555999***
+Operon_1369/212-290            GCUUCCUaAAAU...........AGGAAGCUACG.AUG...GUCUCAU...CGGUC.aGGGGAACA.GCCCC.aGACCU.cACCGG.....AAGG.aACCG-----GCCAUG
+#=GR Operon_1369/212-290    PP ************...........***********.***...*******...*****.*********.*****.788877.655555.....5555.44444.....69****
+Operon_9190/1472-1552          ACGUCGC.AAAC...........GCGACGAUAUA.--G...UAUAACU..gUGCUU.aCGGGAACC.GCCCG..AAGCC..AACCUa...aCUAA..GAGGAUCACAUCAUG
+#=GR Operon_9190/1472-1552  PP *******.****...........********777...6...6666667..788888.8********.*****..99999..666665...65555..***************
+Operon_43504/2335-2402         -------.----uggc..uuacg----------A.AUA...CUUUUAA...UGAUU..CGGGAUUG.GCUCG..GAUCA..ACUCA....gAAAA..GUGAGAUAAAAAAUG
+#=GR Operon_43504/2335-2402 PP ............5597..76654..........5.99*...*******...*****..********.*****..*****..9****....99999..***************
+Operon_65408/1931-2003         UGUUCCG.AAUU...........CGGAACAU--A.AUG...AUUUCA-...CGGUC..AGCAA-UA.GUGCA..GACCG..ACCUC.....CCC-..GGGAG-AUCAGCAUG
+#=GR Operon_65408/1931-2003 PP *******.****...........********..*.***...*****9....99999..99988.89.*****..*****..67766.....333...56665.444999***
+Operon_14000/1631-1710         UUGUCGC.AAAU...........GCGACA-UAAA.AUA...ACAAUCA...AGAAA..CGGCAAGG.GGCUG..UUUCA.aUCACA....aCAA-.aAAGGUGACUAUCAUG
+#=GR Operon_14000/1631-1710 PP *******.****...........******.999*.***...*******...*****..*******9.97777..88888.777777....6444..4999999999******
+Operon_15721/1992-2066         ACUUCGC.AAAU...........GCGAAG-UAAU.AUA...UACACAU...CAAGA..CGCAA-UG.GUGCG..AUUGA..AUCUU.....-UAG..GAGA-AUUUAUUAUG
+#=GR Operon_15721/1992-2066 PP *******.****...........******.6667.999...9999999...88888..88777.99.*****..66655..55555......665..7777.5888******
+Operon_45547/1923-2003         ACGUCGC.AUUU...........ACGACGCUAUA.--U...UAUGCAU..gUGCUU.aCGGGAACC.GCCCG..AAGCC..AACCUa...aCUAA..GAGGAUCACAUCAUG
+#=GR Operon_45547/1923-2003 PP *******.****...........********877...6...6688888..899999.9********.*****..99999..666665...65555..***************
+Operon_9190/3638-3719          ACGUCGC.AAAC...........GCGACGCUAUA.--G...UAUAACU..gUGCUU.aCGGGAAUC.GCCCG..AAGCC..AACCUa..acUAAG..AGGAUAUACAUCAUG
+#=GR Operon_9190/3638-3719  PP *******.****...........********777...6...6666667..788888.8********.*****..99999..666666..*86666..99999**********
+Operon_50664/1924-2003         GCUUCCUaAAUU...........AGGAAGCUACG.UUG...AUGUCAU..gAGGUC.aGGGGAACA.GCCCC.aGACCC.cGCCGG.....AAGG.aACCGG-----ACAUG
+#=GR Operon_50664/1924-2003 PP ************...........***********.***...*******..******.*********.*****.888888.555555.....6666.555555.....68***
+Operon_31808/1568-1643         UGUUCUC.AUUU...........AAGAAC-UAAU.AUU...UAGUCAU...ACCGG..AAGCAAUG.GUGCA..AACCG.g-UACU.....CUAG..GAG--AUUCAAAAUG
+#=GR Operon_31808/1568-1643 PP *******.****...........******.9999.***...*******...77777..66666699.*****..*****.5.6666.....5554..555..5666889***
+Operon_65466/1927-2003         AGUUCGC.AAAC...........GCGAACUAAGA.UUC...AAACCAU...GGAGG.gCGGCAUUC.G-GCA..GCCCC.cACUCU.....CAG-..GAGAGUC--AAGAUG
+#=GR Operon_65466/1927-2003 PP *******.****...........***********.***...*******...*****.********9.*.666..55555.5*****.....555...6666544..788***
+Operon_62665/739-811           UGUUCGCaAAAC...........GCGAACAC--A.AUA...CAUUCAU...CGGCA..--GCAAUG.GUGCA..GCCGA.u-ACCU.....CUAG..GAGAU---CAACAUG
+#=GR Operon_62665/739-811   PP ************...........*******9..*.***...*******...*9976....566699.*****..99999.5.6666.....4554..55444...3789***
+Operon_45547/3160-3241         ACGUCGC.AUAA...........GCGACGCUAUA.--G...UAUACAU..gUGCUU.aCGGGAACC.GCCCG..AAGCC..AACCUaa.cuUAAA..GAGGA-UCUACCAUG
+#=GR Operon_45547/3160-3241 PP *******.****...........********777...*...*******..******.*********.*****..99999..666666*.*75555..78875.888******
+Operon_49037/2373-2446         UGUUCGC.AAAC...........GCGAAC-UAUG.AUC...UAAUCAU...AGUGAauCGCAACCG.G--CG..GUUCC.uACUCC.....----..-AGGAGAACACCAUG
+#=GR Operon_49037/2373-2446 PP *******.****...........******.*999.***...*******...777777588888887.6..56..66666.699998............333345559*****
+Operon_67801/1957-2030         ACUUCCG.AAUU...........CGGAAGUA--AcCUA...CUCGCAU...CGAGU..CGGCAAUC.GUGCU..GACCG..AUCUC.....AAG-..GAGAUG---AACAUG
+#=GR Operon_67801/1957-2030 PP *******.****...........******65..559**...*******...*****..********.*****..*****..77777.....455...444443...789***
+Operon_9921/766-845            GCUUCCA.GAUC...........UGGAAGCUACUgUUG...UUGUCAU..gAGGUC.aGGGGAACA.GCCCC.aGACCC.cACCGG.....AAGG.aCCCG-----GCGAUG
+#=GR Operon_9921/766-845    PP *******.****...........***************...*******..******.*********.*****.888888.666666.....6665.44444.....599***
+Operon_13572/1923-2003         GCUUCCUaAAAC...........AGGAAGCUAAUgUUG...UCGUCAU..gAGGUC.aGGGGAACA.GCCCCagACUCC..ACCGG.....AAGG.aCCCG-----GCCAUG
+#=GR Operon_13572/1923-2003 PP ************...........***************...*******..******.*********.*****6444444..56555.....5555.34444.....69****
+Operon_42022/1254-1333         GCUUCCG.AAUU...........CGGAAGCUAGG.AUG...AUGUCAU..cAGGUCagGGGAGUUA.GCCCC.aGACCC..AACCG....gAAGG..----AACCGGCGAUG
+#=GR Operon_42022/1254-1333 PP *******.****...........*********99.***...*******..******9555555778.*****.888888..66666....35555......34444699***
+Operon_50290/791-870           GCUUCCA.GAUC...........UGGAAGCUAGAgUCU...UUCUCAU..cAGGUC.aGGGGAUUA.GCCCC.aGACCA.gACCGG.....AAGG.aCCCG-----GCCAUG
+#=GR Operon_50290/791-870   PP *******.****...........***************...*******..******.*********.*****.999999.766666.....6666.44444.....599***
+Operon_48899/1930-2003         UGUUCGCaAAAC...........GCGAACAC--A.AUA...CAUUCAU...CGGCA..-GCAAUC-.GUGCA..AGCCG.aUACCU.....CUAG..GAGAUG---AACAUG
+#=GR Operon_48899/1930-2003 PP ************...........*******9..*.***...*******...99976...888888..*****..99999.656666.....6665..555554...778***
+Operon_20214/1550-1628         GCUUCCUaCUUU...........AGGAAGCUAUG.AUG...GUGUCAA..gAGGUC..AGGGGAAA.GCCCC.aGACCC..ACCCG....gAAG-..---GAACCGGCCAUG
+#=GR Operon_20214/1550-1628 PP *******77899...........***********.***...*******..******..88888899.99999.888888..99998....4444......44455569****
+Operon_26055/1278-1358         GCUUCCUaAAAC...........AGGAAGCUAUA.GUG...GUGUCAC..gAGGUC.aGGGGAACA.GCCCC.aGACCC.cGAUCG....gA---..-AGGACCCGGCCAUG
+#=GR Operon_26055/1278-1358 PP ************...........***********.***...*******..******.*********.*****.977777.777776....44......4444555569****
+Operon_11386/725-799           UGUUCGC.AUUC...........CCGAAC-UAGA.AUA...CAGUCAU..uCCGGU..AGCAAAUG.G--CA..AGCCG..GUUCU.....CUAG..GAGA--UUCAAAAUG
+#=GR Operon_11386/725-799   PP *******.****...........******.****.***...*******..999999..9******9.7..56..77777..79999.....7775..5555..555889***
+Operon_5170/970-1049           GCUUCCA.GAUC...........UGGAAGCUAAAgUUG...UCGUUAU..gAGGUC..AGGGGAAA.GCCCC.aGACCC.cGCCGG.....AAGG.aACCGG----UCGAUG
+#=GR Operon_5170/970-1049   PP *******.****...........***************...*******..******..88888899.99999.888888.656665.....7777.677777....899***
+Operon_34132/1539-1618         GCUUCCUaAGUU...........AGGAAGCUAAUgUGG...UUGUCAC...AGGUC.aGGGGAACG.GCCCC.aGACCA.cGACCG.....----..GAAGGAACCGGCAUG
+#=GR Operon_34132/1539-1618 PP *******88899...........***************...*******...*****.*********.*****.999999.766665...........677777777899***
+Operon_4507/863-944            UGU----.----ccucuuuagug----ACAUAGA.CUA...UUUUUAU..cAGGUU..AGGGAAAA.GCCCA.aGACCAgaACCCU.....AAAA..GGGGAGAACACCAUG
+#=GR Operon_4507/863-944    PP **9.........88888888888....9******.***...*******..******..********.*****.******9555555.....8888..888889999******
+Operon_10063/1552-1632         GCUUCCUaAAGU...........AGGAAGCUAGAgUUC...UGGUCAU..gAGGUC.aGGGGAUCA.GCCCC.aGACCC.cGCCGG.....AAGG.aCCCGG-----ACAUG
+#=GR Operon_10063/1552-1632 PP ************...........***************...*******..******.*********.*****.888888.555555.....6666.555555.....68***
+Operon_5671/1000-1079          GCUUCCG.UAUU...........UGGAAGCUAUG.AUG...GUGUCAU..cAGGUCaaGGGGAUCA.GCCCC.aGACCC.g-ACCG.....---G..GAGGAACCGGCCAUG
+#=GR Operon_5671/1000-1079  PP *******.****...........***********.***...*******..*******9999*****.*****.888888.5.5554........4..9999999999*****
+Operon_19042/1668-1745         UGGACGC.UUUG...........GCGUCCAU--A.GUG...UUUAUAU...UGAUU..CGGCACAG.GGCUG..AAUCA..ACUCA....aCUAA..GUGAGAUAUAUUAUG
+#=GR Operon_19042/1668-1745 PP *******.6666...........********..8.88*...*******...*****..*****888.87777..*****..9****....65555..***************
+Operon_18280/1385-1464         CCUUCCUaAAGU...........AGGAAGCUAUA.GUG...GAGUCAC..gAGGUC.aGGGGAACA.GCCCC.aGACCC.cACCGG.....AAGG.aCCCG-----GCCAUG
+#=GR Operon_18280/1385-1464 PP ************...........***********.***...*******..******.*********.*****.888888.666666.....6665.44444.....599***
+Operon_29935/1927-2003         UGUUCGUaUUUU...........ACGAAC-UAAG.AUA...UAGUCAA..uCCGGC..AGCAAUU-.GUGCA..GACCG.g-UACU.....CUAG..GAG--AUUCAACAUG
+#=GR Operon_29935/1927-2003 PP *******55667...........******.9988.***...*******..888888..9999999..9****..99999.5.6666.....5553..444..5666899***
+Operon_23883/1607-1680         CGUUCGCcAUUU...........GCGAACAG--A.AUG...CAGUCAU...CGGAA..-GCAAUU-.GUGCA..AGCCG.aUACCU.....CUAG..GAGAU---CAACAUG
+#=GR Operon_23883/1607-1680 PP ************...........*******9..*.***...*******...99987...999988..9****..99999.655555.....5554..44443...3789***
+Operon_3913/1394-1473          CCUUCCA.GAUU...........UGGAAGCUACC.UUG...GUGUCGU..gAGGUC.aGGGGAACA.GCCCC.aGACCC.cAGUCG.....---G..AAGGACCCGACCAUG
+#=GR Operon_3913/1394-1473  PP *******.****...........********999.***...*******..******.*********.*****.877777.777776........4..667777777******
+Operon_35957/1886-1961         UGGUCCG.AAAA...........CGGACCAU--A.CUA...UCUUCAC...CGCUU..GGCAAUCA.GGUCG..AGCGG..CCUCU.....ACCG..GAGAG-CCCAGCGUG
+#=GR Operon_35957/1886-1961 PP *******.****...........********..8.88*...*******...*****..********.*****..77777..8****.....8887..88887.777999***
+Operon_64446/1680-1761         GCUUCCUaAUUU...........AGGAAGCUAAGaUUG...UUGUCAC..gAGGUC.aGGGGAGCA.GCCCC.aGACCC.gGACCG....gAAGG..----ACCCGGCCAUG
+#=GR Operon_64446/1680-1761 PP *******999**...........*********98899*...*******..******.*********.*****.977777.656665....35444......4444469****
+Operon_43703/1083-1157         UGUUCCG.AAAA...........CGGAAU-UAUU.AUA...CCGUUCA...CGGUU..GGCAAUCA.A-GCA..AACCG.aACUCU.....CAAG..GAGAA---CAUCAUG
+#=GR Operon_43703/1083-1157 PP *******.****...........******.****.***...*******...*****..99999998.5.899..*****.9*****.....7765..55554...399****
+Operon_5573/1923-2003          CCUUCCA.GAUU...........UGGAAGCUACUgUGG...UUGUCAU..gAGGUC.aGGGGAACA.GCCCC.aGACCC.cGCCGG.....AAGG.aACCGG----UCGAUG
+#=GR Operon_5573/1923-2003  PP *******.****...........***************...*******..******.*********.*****.988888.655555.....7777.677777....899***
+Operon_66169/1929-2003         UGUUCGG.GAAG...........CCGAAC-UAAG.AUA...CACACAU..aCCGGC..AGCAAUU-.GUGCA..AACCG..GGUCU.....CUAG..GAGA---ACAGCAUG
+#=GR Operon_66169/1929-2003 PP *******.***9...........******.9988.***...*******..666666..8999988..*****..*****..79998.....6664..5544...3489****
+Operon_4527/1596-1678          ACCUCCUaAACU...........AGGAGG-UAGAgUGA...GUGUCAC..gAGGUC.aGGGGAACA.GCCCC..AGACC..ACCGGg...cCAG-..ACGGAGGCCAUCAUG
+#=GR Operon_4527/1596-1678  PP ************...........******.88999***...*******..******.*********.*****..99999..899999...6555...5555566779*****
+Operon_932/480-557             UAGCACC.A-UU...........GGGGCUAU-UA.UUA...UUUACAU...AGGGU..AGCGAAUA.GGUCG.cAGCCCgcACCCC....g---A..AAGGAUGAUAAAAUG
+#=GR Operon_932/480-557     PP 9986555.3.44...........55568999.78.***...*******...*****..********.*****.8444443544444....4...3..444445555999***
+Operon_1049/3417-3498          CGGUCGUaAUUU...........ACGACC-UAUA.GUU...GGGUCAUcagCGGGG.cAGGCAACG.GCCAG..CCCCC..ACCCC.....CAGA..GGGAGACCGA-CAUG
+#=GR Operon_1049/3417-3498  PP *******999**...........******.****.777...778888887767777.7*******9.96666..66666..99999.....8888..9999977765.6***
+Operon_18060/1547-1626         GCUUCCUaAAAU...........AGGAAGCUAUG.GUG...UGGGUGU..cAGGUC.aGGGGAACA.GCCCC.aGAUCC.cACCGG.....AAGG.aACCG-----GCCAUG
+#=GR Operon_18060/1547-1626 PP ************...........**********9.999...9999999..9*****.*********.*****.******.777776.....6666.45555.....599***
+Operon_40950/1584-1659         GGUUCGA.AA--...........ACGAACCA-UA.AUG...AAUUCAC..aCGGUA..GGCAAUCA.GGCCA..GGCCGgaACUCU.....-C--..AGGAGCUACACCAUG
+#=GR Operon_40950/1584-1659 PP 9999997.76.............57999985.89.***...*******..777777..********.*****..888885555555......3....456667888******
+Operon_18152/1923-2003         GCUUCCUaACUU...........AGGAAGCUACUgUUG...UCGCCAU..gAGGUC..AGGGGAAA.GCCCC.aGACCC.gGACCG....gAAGG..----ACCCGGCCAUG
+#=GR Operon_18152/1923-2003 PP *******88899...........***************...*******..******..88888888.99999.877777.656665....35544......4444469****
+Operon_9593/746-828            CCUUCCUaAAUU...........AGGAAGCUACA.GUG...GUGGCAU..gAGGUC.aGGGGAACA.GCCCC.aGACCC.cCGCCG....gAAGGacCCGGU----UCGAUG
+#=GR Operon_9593/746-828    PP ************...........***********.***...*******..******.*********.*****.877777.545555....766653333333....578***
+Operon_9833/1537-1615          GCUUCCUaAUUU...........AGGAAGCUA--gAGU...UUGAUGU..gCGAUC.aGGGGAACA.GCCCCagACUCC..ACCGG.....AAGG.aACCGG-----ACAUG
+#=GR Operon_9833/1537-1615  PP *******999**...........********5..4666...6677777..8*****.*********.*****6444444..66666.....6666.555555.....68***
+Operon_5683/1531-1611          GCUUCCUaAUUU...........AGGAAGCUAUGuUGG...UGGUCGU..gAGGUC.aGGGGACCA.GCCCC.aGACCC..UUCCG....gAAGG.aACCG-----GACAUG
+#=GR Operon_5683/1531-1611  PP *******999**...........**********98888...8899999..******.*********.*****.777777..45555....45555.45555.....578***
+Operon_50356/1924-2003         GCUUCCUaUUUU...........AGGAAGCUACG.GUU...ACGCCAU..cGGGUC.aGGGGAACA.GCCCC.aGACCC.cGCCGG.....AAGG.aACCGG-----ACAUG
+#=GR Operon_50356/1924-2003 PP *******55667...........***********.999...99*****..777777.*********.*****.888888.555555.....6666.555555.....68***
+Operon_17968/1549-1627         GCUUCCUaAAUU...........AGGAUGCUAAU.GUU...GGUGCAU...CGCCA..GGGGA-CA.GCCCC..AGGCA..ACCAC.....-AGA.cAGGAGACCCACCAUG
+#=GR Operon_17968/1549-1627 PP ************...........********999.888...889***9...99988..66666.99.*****..99999..77777......555.5999999*********
+Operon_11299/1547-1626         GCUUCCUaUUUU...........AGGAAGCUACU.GUG...GUGUCAG...CGGUCagGGGAAACA.GCCCC.aGACCC.cACCGG.....AAGG.aACCG-----GCCAUG
+#=GR Operon_11299/1547-1626 PP *******55667...........***********.***...*******...*****9888899999.*****.888888.666666.....6555.44444.....599***
+Operon_18141/1215-1295         CCUUCCA.CAUU...........UGGAAGCUACUgUGG...UUGUCAU..gAGGUC.aGGGGAACA.GCCCC.aGACCC.cGCCGG.....AAGG.aACCGG----UCGAUG
+#=GR Operon_18141/1215-1295 PP *******.****...........***************...*******..******.*********.*****.988888.655555.....7777.677777....899***
+Operon_28005/1322-1399         ACUUCCG.AAAA...........AGGAAGAU--A.AUA...CACCCAU...GGCGG..-GCAAACA.AGGCA..AGCCA..AAACA....cUAAC.cGAGGUGAUUAUCAUG
+#=GR Operon_28005/1322-1399 PP *******.****...........********..*.***...******7...66665...8888888.77***..99999..67777....64444.5***************
+Operon_47853/1680-1760         CAGUCC-.----cau....cagc-GGACUAUAGG.UUG...AGGUCAC..gAGGCC.aGGGCAACC.GCCCA.gACCCA.gACCCA....uAAAG..GGGAG----AUCAUG
+#=GR Operon_47853/1680-1760 PP *****9......567....7876.9*******99.***...*******..******.*********.*****.777777.888888....77777..99999....******
+Operon_1525/1926-2003          UGUUCGC.AAAA...........GCGAACAUAAU.--A...CGAACAUc.aACAGA..CGACAUAAuGAAGU.cAGUUA..AUUUU.....-UA-..-GGAGAUAAAAAAUG
+#=GR Operon_1525/1926-2003  PP *******.****...........********555...5...55555554.488888..99999888554444.223333..33333......44....55556666899***
+Operon_12278/1495-1525         UGUUCGC.AAUC...........ACGAAC-UAUA.AUA...ACCCCAU...-----..--------.-----..-----..-----.....----..---------------
+#=GR Operon_12278/1495-1525 PP *******.****...........******.****.***...*******................................................................
+Operon_12278/2556-2586         UGUUCGC.AAUC...........ACGAAC-UAUA.AUA...ACCCCAU...-----..--------.-----..-----..-----.....----..---------------
+#=GR Operon_12278/2556-2586 PP *******.****...........******.****.***...*******................................................................
+Operon_13641/181-211           UGUUCGC.AAUC...........ACGAAC-UAUA.AUA...ACCCCAU...-----..--------.-----..-----..-----.....----..---------------
+#=GR Operon_13641/181-211   PP *******.****...........******.****.***...*******................................................................
+Operon_13641/1242-1272         UGUUCGC.AAUC...........ACGAAC-UAUA.AUA...ACCCCAU...-----..--------.-----..-----..-----.....----..---------------
+#=GR Operon_13641/1242-1272 PP *******.****...........******.****.***...*******................................................................
+Operon_1049/1239-1322          AGGUCGUaAAUU...........ACGACC-UAUAgUUAgugAUGUCAG..cAGGGC.aGGCAAACG.G-CCA..GCCCU.cACCCC.....CAGA..GGGAG-CAUCCGAUG
+#=GR Operon_1049/1239-1322  PP ************...........******.777775551115678898..******.666666666.6.788..88888.888888.....7887..88887.666889***
+Operon_25793/1926-2003         UGGGCCG.AAUC...........AGGCCCAU--A.CUU...AGCGCAU...GGCAG..GGCGCUUG.GCCCG..CCAAA..ACCUG.....AAAA.aGAGGAUUUGAUCAUG
+#=GR Operon_25793/1926-2003 PP *******.****...........********..8.668...88****9...99999..********.****9..55555..45555.....5555.5***************
+#=GC SS_cons                   <<<<<<<.____~~~~~~~~~~~>>>>>>>::::.:::...:::::::...:::::..::::::::.:::::..:::::..:::::.....::::..:::::::::::::::
+#=GC RF                        uGUUCGc.AAUU~~~~~~~~~~~gCGAACaUAaA.AUA...uauuCAU...aGgUu..cGGGAAuG.GCuCG..aAuCa..ACuCu.....AAAa..GaGggauaaAuaAUG
+//

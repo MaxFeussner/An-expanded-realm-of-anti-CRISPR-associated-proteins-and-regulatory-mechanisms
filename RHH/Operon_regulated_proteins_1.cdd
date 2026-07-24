@@ -1,0 +1,73 @@
+#Batch CD-search tool	NIH/NLM/NCBI
+#cdsid	QM3-qcdsearch-38C604242CD8D8B4-376FBB06616F188
+#datatype	hitsConcise Results
+#status	0
+#Start time	2026-05-20T14:30:20	Run time	0:00:00:20
+#status	success
+
+Query	Hit type	PSSM-ID	From	To	E-Value	Bitscore	Accession	Short name	Incomplete	Superfamily
+Q#16 - >WP_314186455.1	superfamily	369585	16	95	0.00319481	37.3715	cl06783	DUF1670 superfamily	N	 - 
+Q#23 - >WP_109133531.1	superfamily	473864	34	83	0.00372725	35.7965	cl21453	PKc_like superfamily	N	 - 
+Q#30 - >TYB23899.1	superfamily	236766	85	209	0.00136263	39.2525	cl35953	rne superfamily	NC	 - 
+Q#34 - >WP_376922267.1	superfamily	473864	34	83	0.0078421	34.6409	cl21453	PKc_like superfamily	N	 - 
+Q#35 - >WP_376922268.1	superfamily	173412	59	217	0.000858412	40.1243	cl31754	PTZ00121 superfamily	NC	 - 
+Q#44 - >DAK81594.1	superfamily	369585	17	91	0.00224136	37.7567	cl06783	DUF1670 superfamily	N	 - 
+Q#47 - >DAR64845.1	superfamily	369585	26	111	0.00523048	36.6011	cl06783	DUF1670 superfamily	N	 - 
+Q#48 - >WP_064965054.1	superfamily	468535	26	59	1.04596e-09	49.8357	cl45879	CAS_Csx20 superfamily	N	 - 
+Q#50 - >WP_064965051.1	superfamily	444631	160	281	0.00160056	40.2612	cl46706	Cas5f superfamily	C	 - 
+Q#51 - >WP_005544627.1	specific	467850	14	84	3.27663e-32	106.329	cd22260	AcrIF9	 - 	cl48778
+Q#56 - >WP_424411265.1	superfamily	468535	83	116	9.19108e-11	54.8433	cl45879	CAS_Csx20 superfamily	N	 - 
+Q#57 - >MFC0912648.1	superfamily	468535	83	117	6.86077e-10	52.5321	cl45879	CAS_Csx20 superfamily	N	 - 
+Q#58 - >MFC0912650.1	superfamily	412078	14	86	5.37724e-10	50.7595	cl41687	AcrIF6-like superfamily	 - 	 - 
+Q#65 - >WP_109078905.1	specific	467850	12	76	1.3826e-28	96.6994	cd22260	AcrIF9	 - 	cl48778
+Q#69 - >WP_032995468.1	specific	467850	6	76	3.23136e-31	103.633	cd22260	AcrIF9	 - 	cl48778
+Q#76 - >WP_109127656.1	specific	467850	4	74	1.07578e-30	102.092	cd22260	AcrIF9	 - 	cl48778
+Q#80 - >WP_109859574.1	specific	467850	4	74	3.07759e-31	103.633	cd22260	AcrIF9	 - 	cl48778
+Q#81 - >WP_324624113.1	superfamily	468535	83	116	1.7717e-08	49.0653	cl45879	CAS_Csx20 superfamily	N	 - 
+Q#82 - >WP_324624112.1	superfamily	412078	14	86	3.67132e-11	53.4559	cl41687	AcrIF6-like superfamily	 - 	 - 
+Q#83 - >HDR1349884.1	superfamily	412078	14	86	2.92169e-11	53.8411	cl41687	AcrIF6-like superfamily	 - 	 - 
+Q#85 - >WP_223132025.1	superfamily	412078	14	84	4.3897e-07	43.0555	cl41687	AcrIF6-like superfamily	 - 	 - 
+Q#87 - >WP_223132022.1	superfamily	412078	47	88	1.61473e-06	42.2851	cl41687	AcrIF6-like superfamily	N	 - 
+Q#88 - >WP_410869096.1	superfamily	412078	14	86	4.46221e-09	48.4483	cl41687	AcrIF6-like superfamily	 - 	 - 
+Q#89 - >WP_410869099.1	superfamily	412078	14	86	5.1377e-09	48.0631	cl41687	AcrIF6-like superfamily	 - 	 - 
+Q#90 - >WP_075284896.1	superfamily	412078	14	86	2.4309e-09	48.8335	cl41687	AcrIF6-like superfamily	 - 	 - 
+Q#92 - >WP_075284898.1	superfamily	412078	14	86	4.20305e-08	45.7519	cl41687	AcrIF6-like superfamily	 - 	 - 
+Q#100 - >WP_160531437.1	superfamily	412078	12	88	6.14515e-10	50.3743	cl41687	AcrIF6-like superfamily	 - 	 - 
+Q#101 - >WP_160531435.1	superfamily	412078	36	93	2.06864e-05	39.5887	cl41687	AcrIF6-like superfamily	N	 - 
+Q#102 - >WP_160531434.1	superfamily	448412	170	392	8.78139e-08	53.0875	cl12127	Csy2_I-F superfamily	 - 	 - 
+Q#103 - >WP_410813954.1	superfamily	412078	29	93	3.88225e-07	43.8259	cl41687	AcrIF6-like superfamily	 - 	 - 
+Q#104 - >WP_250037760.1	superfamily	412078	47	93	8.02737e-06	40.3591	cl41687	AcrIF6-like superfamily	N	 - 
+Q#106 - >WP_272465242.1	superfamily	412078	14	84	1.67039e-08	46.9075	cl41687	AcrIF6-like superfamily	 - 	 - 
+Q#109 - >HDR1271103.1	superfamily	412078	31	89	4.78151e-05	38.4331	cl41687	AcrIF6-like superfamily	 - 	 - 
+Q#110 - >WP_109133481.1	specific	467850	6	76	2.24938e-31	104.018	cd22260	AcrIF9	 - 	cl48778
+Q#113 - >WP_005556152.1	specific	467850	6	76	1.15756e-33	109.796	cd22260	AcrIF9	 - 	cl48778
+Q#117 - >WP_424408119.1	superfamily	412078	12	86	2.08542e-11	54.2263	cl41687	AcrIF6-like superfamily	 - 	 - 
+Q#119 - >WP_424408125.1	superfamily	412078	29	93	6.51977e-07	43.4407	cl41687	AcrIF6-like superfamily	 - 	 - 
+Q#121 - >WP_250192666.1	superfamily	222878	21	97	0.00458258	36.1457	cl33686	46 superfamily	NC	 - 
+Q#126 - >WP_118842927.1	superfamily	439346	1	158	1.55494e-26	97.4031	cl45570	AcrIF11 superfamily	 - 	 - 
+Q#129 - >HDR1345880.1	specific	440681	1	393	6.98772e-58	203.333	COG1061	SSL2	C	cl34083
+Q#129 - >HDR1345880.1	superfamily	441048	392	441	0.000921244	40.2227	cl34264	Nob1 superfamily	N	 - 
+Q#130 - >HDR1345881.1	superfamily	440623	3	208	2.00191e-15	72.2629	cl43301	YhdJ superfamily	 - 	 - 
+Q#132 - >HDR1636243.1	specific	440681	1	393	4.73972e-58	203.718	COG1061	SSL2	C	cl34083
+Q#132 - >HDR1636243.1	superfamily	441861	411	442	0.00276593	36.0313	cl43662	Nop10 superfamily	C	 - 
+Q#133 - >HDR1636244.1	superfamily	440623	3	194	4.10202e-18	79.1965	cl43301	YhdJ superfamily	 - 	 - 
+Q#135 - >HED4401016.1	specific	440681	1	393	1.98821e-58	204.873	COG1061	SSL2	C	cl34083
+Q#136 - >HED4401017.1	superfamily	440623	3	194	1.90719e-17	77.6557	cl43301	YhdJ superfamily	 - 	 - 
+Q#138 - >MGC6406215.1	specific	440681	1	494	1.41876e-58	205.259	COG1061	SSL2	 - 	cl34083
+Q#139 - >MGC6406216.1	superfamily	440623	3	207	1.07569e-17	78.0409	cl43301	YhdJ superfamily	 - 	 - 
+Q#141 - >WP_238300418.1	specific	440681	1	389	6.93095e-59	206.029	COG1061	SSL2	C	cl34083
+Q#142 - >WP_238300420.1	superfamily	440623	3	208	4.08071e-19	81.8929	cl43301	YhdJ superfamily	 - 	 - 
+Q#143 - >WP_316726317.1	superfamily	440623	3	194	3.39414e-17	76.8853	cl43301	YhdJ superfamily	 - 	 - 
+Q#144 - >WP_316726320.1	specific	440681	1	393	1.8699e-58	204.873	COG1061	SSL2	C	cl34083
+Q#144 - >WP_316726320.1	superfamily	465334	416	444	0.00979887	35.3484	cl25537	zinc_ribbon_15 superfamily	N	 - 
+Q#146 - >WP_424411271.1	superfamily	440623	3	207	1.47917e-18	80.3521	cl43301	YhdJ superfamily	 - 	 - 
+Q#147 - >WP_424411273.1	specific	440681	1	393	3.00772e-57	201.407	COG1061	SSL2	C	cl34083
+Q#147 - >WP_424411273.1	superfamily	465334	413	445	0.00543205	35.7336	cl25537	zinc_ribbon_15 superfamily	N	 - 
+Q#149 - >WP_195188101.1	superfamily	440623	3	194	4.47983e-19	81.8929	cl43301	YhdJ superfamily	 - 	 - 
+Q#150 - >WP_195188102.1	specific	440681	1	388	2.09074e-56	199.095	COG1061	SSL2	C	cl34083
+Q#152 - >WP_250037355.1	superfamily	440623	3	194	1.22423e-19	83.4337	cl43301	YhdJ superfamily	 - 	 - 
+Q#153 - >WP_250037358.1	specific	440681	1	494	2.9022e-58	204.103	COG1061	SSL2	 - 	cl34083
+Q#155 - >WP_277779817.1	superfamily	440623	3	194	6.49393e-20	84.2041	cl43301	YhdJ superfamily	 - 	 - 
+Q#156 - >WP_277779818.1	specific	440681	1	393	1.20459e-58	205.259	COG1061	SSL2	C	cl34083
+Q#158 - >WP_109859682.1	superfamily	440623	3	195	1.12633e-22	91.5229	cl43301	YhdJ superfamily	 - 	 - 
+Q#159 - >WP_109859683.1	specific	440681	1	367	3.50915e-61	211.422	COG1061	SSL2	C	cl34083

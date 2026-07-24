@@ -1,0 +1,1565 @@
+# cmsearch :: search CM(s) against a sequence database
+# INFERNAL 1.1.3 (Nov 2019)
+# Copyright (C) 2019 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query CM file:                         Aca8/Aca8_workflow/DNA_motif_wAUG.cm
+# target sequence database:              Aca8/Aca8_new_operons_0208_2k_0.99
+# MSA of significant hits saved to file: Aca8/Aca8_workflow/DNA_motif_wAUG_0.001.align
+# sequence reporting threshold:          E-value <= 1
+# sequence inclusion threshold:          E-value <= 0.001
+# search top-strand only:                on
+# number of worker threads:              8
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       DNA_motif_wAUG  [CLEN=57]
+Hit scores:
+  rank     E-value  score  bias  sequence      start    end   mdl trunc   gc  description
+ -----   --------- ------ -----  ------------ ------ ------   --- ----- ----  -----------
+   (1) !   1.6e-14   80.3   0.1  Operon_20993   2543   2599 +  cm    no 0.26  -
+   (2) !   7.3e-14   77.1   3.1  Operon_9315    1983   2039 +  cm    no 0.21  -
+   (3) !   2.8e-13   74.2   2.0  Operon_20879   1947   2003 +  cm    no 0.25  -
+   (4) !   6.2e-13   72.5   1.8  Operon_20968   1947   2003 +  cm    no 0.25  -
+   (5) !     8e-13   72.0   2.5  Operon_20948   1947   2003 +  cm    no 0.25  -
+   (6) !   1.2e-12   71.2   0.2  Operon_9378    1947   2003 +  cm    no 0.25  -
+   (7) !   1.2e-12   71.2   0.2  Operon_9478    1533   1589 +  cm    no 0.25  -
+   (8) !   1.7e-12   70.3   2.6  Operon_36010   1865   1921 +  cm    no 0.23  -
+   (9) !   1.7e-12   70.3   2.6  Operon_36032   1947   2003 +  cm    no 0.23  -
+  (10) !   2.6e-12   69.5   4.8  Operon_9482    2748   2804 +  cm    no 0.19  -
+  (11) !   2.9e-12   69.3   1.2  Operon_68117   1168   1224 +  cm    no 0.23  -
+  (12) !   2.9e-12   69.3   1.2  Operon_68153   1168   1224 +  cm    no 0.23  -
+  (13) !   1.5e-11   65.8   0.0  Operon_20989   1947   2003 +  cm    no 0.26  -
+  (14) !   1.5e-11   65.8   0.0  Operon_34002   1250   1306 +  cm    no 0.26  -
+  (15) !     3e-11   64.3   5.4  Operon_20918    510    566 +  cm    no 0.25  -
+  (16) !     4e-11   63.7   1.4  Operon_20968    845    901 +  cm    no 0.23  -
+  (17) !   1.5e-10   60.9   1.7  Operon_35309   1755   1808 +  cm    no 0.22  -
+  (18) !   1.8e-10   60.5   0.0  Operon_36098   1602   1658 +  cm    no 0.33  -
+  (19) !   2.1e-10   60.1   1.2  Operon_20948    929    985 +  cm    no 0.23  -
+  (20) !   5.7e-10   58.0   1.4  Operon_35309   1367   1423 +  cm    no 0.26  -
+  (21) !   8.2e-10   57.3   3.8  Operon_9315    3079   3132 +  cm    no 0.19  -
+  (22) !   9.2e-10   57.0   1.0  Operon_23416   1983   2039 +  cm    no 0.25  -
+  (23) !   1.8e-09   55.6   0.1  Operon_35321   2483   2539 +  cm    no 0.28  -
+  (24) !   1.9e-09   55.4   0.6  Operon_36010   2589   2642 +  cm    no 0.22  -
+  (25) !   1.9e-09   55.4   0.6  Operon_36032   2671   2724 +  cm    no 0.22  -
+  (26) !   2.6e-09   54.8   0.6  Operon_9307    1395   1451 +  cm    no 0.25  -
+  (27) !   1.3e-08   51.3   0.2  Operon_7365    1139   1195 +  cm    no 0.25  -
+  (28) !   1.4e-08   51.3   6.1  Operon_21046    769    825 +  cm    no 0.21  -
+  (29) !   1.4e-08   51.2   1.9  Operon_7365    2941   2996 +  cm    no 0.25  -
+  (30) !   1.7e-08   50.8   2.4  Operon_7394    1139   1195 +  cm    no 0.23  -
+  (31) !   2.2e-08   50.2   1.4  Operon_68117   2076   2132 +  cm    no 0.25  -
+  (32) !   2.4e-08   50.1   3.6  Operon_21046   1781   1834 +  cm    no 0.19  -
+  (33) !   2.9e-08   49.7   0.5  Operon_9276    1150   1206 +  cm    no 0.25  -
+  (34) !     4e-08   49.0   0.0  Operon_35353    282    338 +  cm    no 0.32  -
+  (35) !   4.3e-08   48.8   3.7  Operon_7365    1531   1587 +  cm    no 0.28  -
+  (36) !   5.4e-08   48.3   5.4  Operon_36032    221    276 +  cm    no 0.21  -
+  (37) !   6.6e-08   47.9   2.3  Operon_45061   2281   2334 +  cm    no 0.19  -
+  (38) !   8.8e-08   47.3   5.4  Operon_35344    595    650 +  cm    no 0.20  -
+  (39) !   1.2e-07   46.6   1.0  Operon_21046    159    212 +  cm    no 0.31  -
+  (40) !   1.6e-07   46.1   3.7  Operon_21031    712    768 +  cm    no 0.30  -
+  (41) !   1.6e-07   46.0   0.6  Operon_68116   2939   2993 +  cm    no 0.24  -
+  (42) !   1.7e-07   45.9   2.2  Operon_45061   1521   1577 +  cm    no 0.26  -
+  (43) !   1.8e-07   45.8  14.7  Operon_29708     59    115 +  cm    no 0.19  -
+  (44) !   1.8e-07   45.8   8.0  Operon_36010    139    194 +  cm    no 0.18  -
+  (45) !   2.1e-07   45.4   0.3  Operon_68090   1252   1308 +  cm    no 0.26  -
+  (46) !   2.1e-07   45.4   0.3  Operon_68116   1252   1308 +  cm    no 0.26  -
+  (47) !   2.1e-07   45.4   5.4  Operon_9478     335    391 +  cm    no 0.25  -
+  (48) !   2.8e-07   44.8   7.5  Operon_20879   2563   2616 +  cm    no 0.17  -
+  (49) !   2.8e-07   44.8   5.2  Operon_9482    3136   3189 +  cm    no 0.17  -
+  (50) !     4e-07   44.1   4.7  Operon_9315     785    841 +  cm    no 0.21  -
+  (51) !   4.2e-07   44.0   5.0  Operon_20993   1153   1209 +  cm    no 0.28  -
+  (52) !   4.9e-07   43.7   0.1  Operon_21007    399    455 +  cm    no 0.30  -
+  (53) !     5e-07   43.6   2.2  Operon_68117   1560   1616 +  cm    no 0.26  -
+  (54) !   5.7e-07   43.3   4.1  Operon_35333    576    631 +  cm    no 0.23  -
+  (55) !   7.7e-07   42.7   5.1  Operon_23416    893    946 +  cm    no 0.24  -
+  (56) !   8.8e-07   42.4   0.9  Operon_20968    569    625 +  cm    no 0.25  -
+  (57) !     9e-07   42.4   2.0  Operon_20948    113    169 +  cm    no 0.23  -
+  (58) !   9.7e-07   42.2   6.0  Operon_9307     197    253 +  cm    no 0.25  -
+  (59) !   1.4e-06   41.4   4.8  Operon_9482    1466   1522 +  cm    no 0.25  -
+  (60) !   1.5e-06   41.2   8.2  Operon_23416   2743   2796 +  cm    no 0.17  -
+  (61) !   3.3e-06   39.6   0.0  Operon_21031   1922   1978 +  cm    no 0.37  -
+  (62) !   4.1e-06   39.1   1.7  Operon_68153   1560   1616 +  cm    no 0.26  -
+  (63) !   5.3e-06   38.6   0.4  Operon_35344    105    157 +  cm    no 0.25  -
+  (64) !   7.1e-06   38.0   2.6  Operon_9315      75    126 +  cm    no 0.19  -
+  (65) !     1e-05   37.2   0.5  Operon_36098    344    400 +  cm    no 0.35  -
+  (66) !   1.4e-05   36.5   1.7  Operon_9378     557    607 +  cm    no 0.25  -
+  (67) !   1.4e-05   36.5   5.3  Operon_35309     61    115 +  cm    no 0.24  -
+  (68) !   1.6e-05   36.2   3.1  Operon_20879    255    311 +  cm    no 0.28  -
+  (69) !   2.8e-05   35.0   0.0  Operon_36098   1974   2025 +  cm    no 0.27  -
+  (70) !   0.00015   31.5   6.2  Operon_35344   1353   1411 +  cm    no 0.22  -
+  (71) !   0.00017   31.2   8.6  Operon_68153   2124   2180 +  cm    no 0.23  -
+  (72) !   0.00028   30.2   9.4  Operon_36010    559    615 +  cm    no 0.21  -
+  (73) !   0.00028   30.2   9.4  Operon_36032    641    697 +  cm    no 0.21  -
+  (74) !   0.00048   29.0   2.0  Operon_7394    1531   1587 +  cm    no 0.28  -
+  (75) !   0.00054   28.8   0.1  Operon_35344    931    982 +  cm    no 0.25  -
+  (76) !   0.00072   28.2   8.6  Operon_35333    108    160 +  cm    no 0.15  -
+ ------ inclusion threshold ------
+  (77) ?    0.0011   27.3   1.1  Operon_20948    461    516 +  cm    no 0.29  -
+  (78) ?    0.0014   26.8   9.1  Operon_35333   1030   1086 +  cm    no 0.26  -
+  (79) ?    0.0014   26.8   9.1  Operon_35344   1807   1863 +  cm    no 0.26  -
+  (80) ?    0.0015   26.6   4.5  Operon_35321     85    141 +  cm    no 0.26  -
+  (81) ?    0.0016   26.4   1.2  Operon_68117   2928   2984 +  cm    no 0.23  -
+  (82) ?    0.0037   24.7   6.2  Operon_20968   2945   3000 +  cm    no 0.23  -
+  (83) ?     0.004   24.5   5.3  Operon_7341     951   1005 +  cm    no 0.24  -
+  (84) ?    0.0041   24.4   4.8  Operon_20968   3413   3468 +  cm    no 0.25  -
+  (85) ?    0.0043   24.4   3.0  Operon_45061   1907   1950 +  cm    no 0.20  -
+  (86) ?    0.0049   24.0  13.4  Operon_20918   1040   1096 +  cm    no 0.28  -
+  (87) ?    0.0098   22.6   8.5  Operon_7394    2035   2091 +  cm    no 0.30  -
+  (88) ?     0.013   22.0   5.6  Operon_20948   2917   2975 +  cm    no 0.24  -
+  (89) ?     0.013   22.0   0.0  Operon_7394    3343   3363 +  cm    3' 0.19  -
+  (90) ?     0.016   21.6   8.4  Operon_20948   2369   2421 +  cm    no 0.25  -
+  (91) ?     0.016   21.5   4.9  Operon_21031    316    367 +  cm    no 0.33  -
+  (92) ?     0.027   20.4  10.3  Operon_23416   1457   1509 +  cm    no 0.23  -
+  (93) ?     0.033   20.0   3.0  Operon_68153   2596   2646 +  cm    no 0.20  -
+  (94) ?     0.059   18.8   2.3  Operon_36010   2215   2270 +  cm    no 0.25  -
+  (95) ?     0.059   18.8   2.3  Operon_36032   2297   2352 +  cm    no 0.25  -
+  (96) ?     0.071   18.4   4.1  Operon_29708    417    477 +  cm    no 0.25  -
+  (97) ?     0.093   17.8   1.4  Operon_9315    1261   1311 +  cm    no 0.20  -
+  (98) ?     0.093   17.8   1.4  Operon_9482    2026   2076 +  cm    no 0.20  -
+  (99) ?     0.093   17.8   1.4  Operon_36010   1143   1193 +  cm    no 0.20  -
+ (100) ?     0.093   17.8   1.4  Operon_36032   1225   1275 +  cm    no 0.20  -
+ (101) ?     0.096   17.7   9.5  Operon_45061    971   1023 +  cm    no 0.30  -
+ (102) ?      0.13   17.1   0.4  Operon_35309    645    695 +  cm    no 0.22  -
+ (103) ?      0.15   16.8   3.7  Operon_23416   2369   2424 +  cm    no 0.27  -
+ (104) ?      0.15   16.8   0.6  Operon_35274   1799   1850 +  cm    no 0.21  -
+ (105) ?      0.23   15.9   0.5  Operon_35333   1412   1468 +  cm    no 0.25  -
+ (106) ?      0.23   15.9   0.5  Operon_35344   2189   2245 +  cm    no 0.25  -
+ (107) ?      0.27   15.6   3.7  Operon_9307     673    724 +  cm    no 0.17  -
+ (108) ?      0.27   15.6   3.7  Operon_9378    1225   1276 +  cm    no 0.17  -
+ (109) ?      0.27   15.6   3.7  Operon_9478     811    862 +  cm    no 0.17  -
+ (110) ?      0.39   14.8   0.3  Operon_20989    337    369 +  cm    no 0.15  -
+ (111) ?      0.39   14.8   0.3  Operon_9276    1508   1562 +  cm    no 0.22  -
+ (112) ?      0.54   14.0   0.2  Operon_7394    2571   2595 +  cm    no 0.28  -
+ (113) ?      0.64   13.7   0.2  Operon_20968   1779   1835 +  cm    no 0.23  -
+ (114) ?      0.66   13.6   2.6  Operon_9315     505    563 +  cm    no 0.20  -
+ (115) ?      0.72   13.5   0.4  Operon_68116   2095   2119 +  cm    no 0.24  -
+ (116) ?      0.98   12.8   0.1  Operon_9378    2953   3007 +  cm    no 0.24  -
+ (117) ?      0.99   12.8   0.1  Operon_20968   2465   2487 +  cm    no 0.22  -
+
+
+Hit alignments:
+>> Operon_20993  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (1) !   1.6e-14   80.3   0.1  cm        1       57 []        2543        2599 + .. 1.00    no 0.26
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUAGAGAAAACUUUAUAUA+ AGU+UU ACAUAUGUUAUAUUGGGGAUAAAAA+AUG
+    Operon_20993 2543 AUAGAGAAAACUUUAUAUAUGAGUCUUCACAUAUGUUAUAUUGGGGAUAAAAAGAUG 2599
+                      ********************************************************* PP
+
+>> Operon_9315  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (2) !   7.3e-14   77.1   3.1  cm        1       57 []        1983        2039 + .. 1.00    no 0.21
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :UAGAGAAAACUUUA:AUA+ AGUUUUUACAUAUGUUAUAUUGG GAUAAAAA+AUG
+     Operon_9315 1983 UUAGAGAAAACUUUAAAUAUGAGUUUUUACAUAUGUUAUAUUGGUGAUAAAAAGAUG 2039
+                      ********************************************************* PP
+
+>> Operon_20879  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (3) !   2.8e-13   74.2   2.0  cm        1       57 []        1947        2003 + .. 1.00    no 0.25
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUAGAGAAAACUUUAUAUACUA U +++ACA AUG+UAUAUU+GGGAUAAAAA+AUG
+    Operon_20879 1947 AUAGAGAAAACUUUAUAUACUAAUGAAGACAGAUGAUAUAUUAGGGAUAAAAAGAUG 2003
+                      ********************************************************* PP
+
+>> Operon_20968  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (4) !   6.2e-13   72.5   1.8  cm        1       57 []        1947        2003 + .. 1.00    no 0.25
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      ::A:A:AAAA:U:U::A+A+ +GUUUU+ACAUAUGUUAUAUUGGGGAUAAAAA+AUG
+    Operon_20968 1947 GCAAAGAAAAAUUUAUAAAUGUGUUUUGACAUAUGUUAUAUUGGGGAUAAAAAGAUG 2003
+                      ********************************************************* PP
+
+>> Operon_20948  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (5) !     8e-13   72.0   2.5  cm        1       57 []        1947        2003 + .. 1.00    no 0.25
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUAGA:A AA:UUUAUA+A   G  +UUACAUAUGUUAUAUUGGGGAUAAAAAAAUG
+    Operon_20948 1947 AUAGAGAUAAAUUUAUAAAGGGGCAAUUACAUAUGUUAUAUUGGGGAUAAAAAAAUG 2003
+                      ********************************************************* PP
+
+>> Operon_9378  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (6) !   1.2e-12   71.2   0.2  cm        1       57 []        1947        2003 + .. 1.00    no 0.25
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :UAGAGAAAACUUUA:AUACUAGU+UUU CAUA  UUAUAUUG G AU A AAAAUG
+     Operon_9378 1947 UUAGAGAAAACUUUAAAUACUAGUCUUUGCAUAGAUUAUAUUGUGAAUGAGAAAAUG 2003
+                      ********************************************************* PP
+
+>> Operon_9478  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (7) !   1.2e-12   71.2   0.2  cm        1       57 []        1533        1589 + .. 1.00    no 0.25
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :UAGAGAAAACUUUA:AUACUAGU+UUU CAUA  UUAUAUUG G AU A AAAAUG
+     Operon_9478 1533 UUAGAGAAAACUUUAAAUACUAGUCUUUGCAUAGAUUAUAUUGUGAAUGAGAAAAUG 1589
+                      ********************************************************* PP
+
+>> Operon_36010  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (8) !   1.7e-12   70.3   2.6  cm        1       57 []        1865        1921 + .. 1.00    no 0.23
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :UAGAGAAAACUUUA:AUA+ AGUUU++ACAUAUGUUAUAUUG GG  A AA AAUG
+    Operon_36010 1865 UUAGAGAAAACUUUAAAUAUAAGUUUAGACAUAUGUUAUAUUGAGGUAAGAAGAAUG 1921
+                      ********************************************************* PP
+
+>> Operon_36032  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (9) !   1.7e-12   70.3   2.6  cm        1       57 []        1947        2003 + .. 1.00    no 0.23
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :UAGAGAAAACUUUA:AUA+ AGUUU++ACAUAUGUUAUAUUG GG  A AA AAUG
+    Operon_36032 1947 UUAGAGAAAACUUUAAAUAUAAGUUUAGACAUAUGUUAUAUUGAGGUAAGAAGAAUG 2003
+                      ********************************************************* PP
+
+>> Operon_9482  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (10) !   2.6e-12   69.5   4.8  cm        1       57 []        2748        2804 + .. 1.00    no 0.19
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :UAGAGAAAACUUUA:AUA+ AGUUUUUACAUA  UUAUAUUGG GA AAAA AAUG
+     Operon_9482 2748 UUAGAGAAAACUUUAAAUAUAAGUUUUUACAUAGAUUAUAUUGGUGAAAAAAGAAUG 2804
+                      ********************************************************* PP
+
+>> Operon_68117  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (11) !   2.9e-12   69.3   1.2  cm        1       57 []        1168        1224 + .. 1.00    no 0.23
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UAGAGAAAACUUUA AUACUAGUUU+U CAUAUGUUAUAUUGG GA AAAAA+AUG
+    Operon_68117 1168 AUAGAGAAAACUUUAAAUACUAGUUUAUGCAUAUGUUAUAUUGGUGAAAAAAAGAUG 1224
+                      ********************************************************* PP
+
+>> Operon_68153  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (12) !   2.9e-12   69.3   1.2  cm        1       57 []        1168        1224 + .. 1.00    no 0.23
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UAGAGAAAACUUUA AUACUAGUUU+U CAUAUGUUAUAUUGG GA AAAAA+AUG
+    Operon_68153 1168 AUAGAGAAAACUUUAAAUACUAGUUUAUGCAUAUGUUAUAUUGGUGAAAAAAAGAUG 1224
+                      ********************************************************* PP
+
+>> Operon_20989  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (13) !   1.5e-11   65.8   0.0  cm        1       57 []        1947        2003 + .. 1.00    no 0.26
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUAGAGAAAACUUUAU +AC + U++ UACAUA  + AU UU+G GAUAAA AAAUG
+    Operon_20989 1947 AUAGAGAAAACUUUAUUAACCUCUCACUACAUAAUAGAUGUUAGUGAUAAAGAAAUG 2003
+                      ********************************************************* PP
+
+>> Operon_34002  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (14) !   1.5e-11   65.8   0.0  cm        1       57 []        1250        1306 + .. 1.00    no 0.26
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUAGAGAAAACUUUAU +AC + U++ UACAUA  + AU UU+G GAUAAA AAAUG
+    Operon_34002 1250 AUAGAGAAAACUUUAUUAACCUCUCACUACAUAAUAGAUGUUAGUGAUAAAGAAAUG 1306
+                      ********************************************************* PP
+
+>> Operon_20918  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (15) !     3e-11   64.3   5.4  cm        1       57 []         510         566 + .. 1.00    no 0.25
+
+                                                                               NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                     AUAGA:A AA:UUUAUA+A      +UUACAUAUGUUAUAUUGGGGAUAAAAA+AUG
+    Operon_20918 510 AUAGAGAUAAAUUUAUAAAGGGAGAAUUACAUAUGUUAUAUUGGGGAUAAAAAGAUG 566
+                     ********************************************************* PP
+
+>> Operon_20968  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (16) !     4e-11   63.7   1.4  cm        1       57 []         845         901 + .. 1.00    no 0.23
+
+                                                                               NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                     A:A:A:AAAA:U:U:UAUA+ +GUUUU+ACAUA   UAUAUUGGGGA AA AAAAUG
+    Operon_20968 845 ACAAAGAAAAAUUUAUAUAUGUGUUUUGACAUAAUGUAUAUUGGGGAAAACAAAAUG 901
+                     ********************************************************* PP
+
+>> Operon_35309  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (17) !   1.5e-10   60.9   1.7  cm        1       57 []        1755        1808 + .. 0.97    no 0.22
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUAGAGAAAACUUUAUAUA+ AGUUU++ACAUAU +UAUAUUGG G   AAA +AUG
+    Operon_35309 1755 AUAGAGAAAACUUUAUAUAUAAGUUUAGACAUAUUAUAUAUUGGUG---AAAGGAUG 1808
+                      *******************************************976...68899*** PP
+
+>> Operon_36098  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (18) !   1.8e-10   60.5   0.0  cm        1       57 []        1602        1658 + .. 1.00    no 0.33
+
+                         v        v                                             NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      ::A AGAAAACU U::AUA+ +GUUU U CAUAUG UAUAUUGGGGAUAA AA+AUG
+    Operon_36098 1602 GCACAGAAAACUUUAUAUAUGUGUUUGUGCAUAUGGUAUAUUGGGGAUAAGAAGAUG 1658
+                      ********************************************************* PP
+
+>> Operon_20948  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (19) !   2.1e-10   60.1   1.2  cm        1       57 []         929         985 + .. 1.00    no 0.23
+
+                     v              v                                          NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                      UA:A:AAAA:U:UA AUA+ +GUUUU+ACAUA   UAUAUUGGGGA AA AAAAUG
+    Operon_20948 929 CUAAAGAAAAAUUUAUAUAUGUGUUUUGACAUAAUGUAUAUUGGGGAAAACAAAAUG 985
+                     ********************************************************* PP
+
+>> Operon_35309  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (20) !   5.7e-10   58.0   1.4  cm        1       57 []        1367        1423 + .. 1.00    no 0.26
+
+                      vv            vv                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                        AGAGAAAACUUU  AUA+ AGUUUUU CAUA GUUAUAUUGG GA AAAA AAUG
+    Operon_35309 1367 AGAGAGAAAACUUUAAAUAUGAGUUUUUGCAUAGGUUAUAUUGGUGAAAAAAGAAUG 1423
+                      ********************************************************* PP
+
+>> Operon_9315  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (21) !   8.2e-10   57.3   3.8  cm        1       57 []        3079        3132 + .. 0.97    no 0.19
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :UAGAGAAAACUUUA:AUA+ AGUUUUUACAUA  + AUAUU+G GAUAA   AAUG
+     Operon_9315 3079 GUAGAGAAAACUUUAUAUAUAAGUUUUUACAUAAUAGAUAUUAGUGAUAA---AAUG 3132
+                      ************************************************86...68** PP
+
+>> Operon_23416  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (22) !   9.2e-10   57.0   1.0  cm        1       57 []        1983        2039 + .. 1.00    no 0.25
+
+                      vv            vv                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                        AGAGAAAACUUU  AUA+ AG UUUUACAUA  UUAUAUUGG GA AAAA AAUG
+    Operon_23416 1983 AGAGAGAAAACUUUAAAUAUGAGCUUUUACAUAGAUUAUAUUGGUGAAAAAAGAAUG 2039
+                      ********************************************************* PP
+
+>> Operon_35321  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (23) !   1.8e-09   55.6   0.1  cm        1       57 []        2483        2539 + .. 1.00    no 0.28
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UAGAGAAAACUUUA  +A    U + UACAUA  + AU UU+G GA AAA AAAUG
+    Operon_35321 2483 UUAGAGAAAACUUUAUUAAGGGCUGACUACAUAAUAGAUGUUAGUGAAAAAGAAAUG 2539
+                      ********************************************************* PP
+
+>> Operon_36010  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (24) !   1.9e-09   55.4   0.6  cm        1       57 []        2589        2642 + .. 0.98    no 0.22
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :UAGAGAAAACUUUA:AUA+ AGUUUUU CAUAU + AUAUU+G GAUAA    AUG
+    Operon_36010 2589 GUAGAGAAAACUUUAUAUAUAAGUUUUUGCAUAUUAGAUAUUAGUGAUAA---CAUG 2642
+                      ************************************************86...68** PP
+
+>> Operon_36032  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (25) !   1.9e-09   55.4   0.6  cm        1       57 []        2671        2724 + .. 0.98    no 0.22
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :UAGAGAAAACUUUA:AUA+ AGUUUUU CAUAU + AUAUU+G GAUAA    AUG
+    Operon_36032 2671 GUAGAGAAAACUUUAUAUAUAAGUUUUUGCAUAUUAGAUAUUAGUGAUAA---CAUG 2724
+                      ************************************************86...68** PP
+
+>> Operon_9307  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (26) !   2.6e-09   54.8   0.6  cm        1       57 []        1395        1451 + .. 1.00    no 0.25
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUAGAGAAAACUUUAUAUA+ AGUUUUUACAUA  +UA   UG GG  A AAA+AUG
+     Operon_9307 1395 AUAGAGAAAACUUUAUAUAUGAGUUUUUACAUACUAUAGUAUGAGGUAAGAAAGAUG 1451
+                      **************************************999**************** PP
+
+>> Operon_7365  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (27) !   1.3e-08   51.3   0.2  cm        1       57 []        1139        1195 + .. 1.00    no 0.25
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :U :AGAAAACU: A:AUACUAGUUU+U CAUAU U AUAU + GG   AA AAAUG
+     Operon_7365 1139 UUGAAGAAAACUUUAAAUACUAGUUUAUGCAUAUAUGAUAUCAAGGUGUAAGAAAUG 1195
+                      ********************************************************* PP
+
+>> Operon_21046  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (28) !   1.4e-08   51.3   6.1  cm        1       57 []         769         825 + .. 1.00    no 0.21
+
+                     vv   v    v   vv                                          NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                       AGA AAAA UUU  AUA+ AGUUUUUACAUAUGUUAUAUUGG GAUAAAAA+AUG
+    Operon_21046 769 AGAGAGAAAAGUUUAAAUAUAAGUUUUUACAUAUGUUAUAUUGGUGAUAAAAAGAUG 825
+                     ********************************************************* PP
+
+>> Operon_7365  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (29) !   1.4e-08   51.2   1.9  cm        1       57 []        2941        2996 + .. 0.98    no 0.25
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUAGAGAAA CUUUAUAUA UAGUU U+ACA AU U AUAUUG GG  A AAA+AUG
+     Operon_7365 2941 AUAGAGAAAGCUUUAUAUAGUAGUU-UGACAAAUAUAAUAUUGAGGUAAGAAAGAUG 2996
+                      ***********************85.79***************************** PP
+
+>> Operon_7394  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (30) !   1.7e-08   50.8   2.4  cm        1       57 []        1139        1195 + .. 1.00    no 0.23
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UAGA:AAA :UUUA AUA+ AGUUUUUACAUAU U AUAU +G GA A A AAAUG
+     Operon_7394 1139 UUAGAGAAAGAUUUAUAUAUGAGUUUUUACAUAUAUGAUAUCAGUGAAAGAGAAAUG 1195
+                      ********************************************************* PP
+
+>> Operon_68117  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (31) !   2.2e-08   50.2   1.4  cm        1       57 []        2076        2132 + .. 1.00    no 0.25
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UAGAGAAAACUUUA AUACUA UUU+U CAUAUGU A A UG GG  AAAAA+AUG
+    Operon_68117 2076 AUAGAGAAAACUUUAAAUACUAAUUUAUGCAUAUGUAAAAGUGAGGUGAAAAAGAUG 2132
+                      ********************************************************* PP
+
+>> Operon_21046  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (32) !   2.4e-08   50.1   3.6  cm        1       57 []        1781        1834 + .. 0.97    no 0.19
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :U :AGAAAACU: A:AUA+ AGUUUUU CAUAU + AUAUU+G GAUAA   AAUG
+    Operon_21046 1781 UUGAAGAAAACUUUAAAUAUAAGUUUUUGCAUAUUAGAUAUUAGUGAUAA---AAUG 1834
+                      ************************************************86...68** PP
+
+>> Operon_9276  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (33) !   2.9e-08   49.7   0.5  cm        1       57 []        1150        1206 + .. 1.00    no 0.25
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UAGAGAAAACUUUA AUA+ AGUUUUUACAUA  +UA   UG GG  A AAA+AUG
+     Operon_9276 1150 UUAGAGAAAACUUUAUAUAUGAGUUUUUACAUACUAUAGUAUGAGGUAAGAAAGAUG 1206
+                      **************************************999**************** PP
+
+>> Operon_35353  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (34) !     4e-08   49.0   0.0  cm        1       57 []         282         338 + .. 1.00    no 0.32
+
+                     v  v        v  v                                          NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                      :A AGAAAACU U: AUACUAGUUUUUACAUAUG UAUAUUG GG  A  A +AUG
+    Operon_35353 282 GCACAGAAAACUUUAAAUACUAGUUUUUACAUAUGGUAUAUUGAGGUAAGCAGGAUG 338
+                     ********************************************************* PP
+
+>> Operon_7365  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (35) !   4.3e-08   48.8   3.7  cm        1       57 []        1531        1587 + .. 1.00    no 0.28
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UAGA:AAA :UUUA AUA  AG   +UACAUA  UUAU UUGGGGA A AAAAAUG
+     Operon_7365 1531 AUAGAGAAAGAUUUAAAUAGCAGAAGAUACAUAGAUUAUGUUGGGGAAAGAAAAAUG 1587
+                      ********************************************************* PP
+
+>> Operon_36032  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (36) !   5.4e-08   48.3   5.4  cm        1       57 []         221         276 + .. 0.97    no 0.21
+
+                     v              v                                          NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                      UAGA:AAA :UUUA AUA+ AGUUUUUACAUAU U AUAUUG G AUAA AA+AUG
+    Operon_36032 221 GUAGAGAAAGAUUUAAAUAUGAGUUUUUACAUAUAUGAUAUUGUGAAUAA-AAGAUG 276
+                     ***********************************************986.5789** PP
+
+>> Operon_45061  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (37) !   6.6e-08   47.9   2.3  cm        1       57 []        2281        2334 + .. 0.98    no 0.19
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       U :AGAAAACU: A AUA+ AGUUUUUACAUAU +UAUAUUGG GAUAA    AUG
+    Operon_45061 2281 UUGAAGAAAACUUUAUAUAUAAGUUUUUACAUAUUAUAUAUUGGUGAUAA---CAUG 2334
+                      ***********************************************986...68** PP
+
+>> Operon_35344  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (38) !   8.8e-08   47.3   5.4  cm        1       57 []         595         650 + .. 0.97    no 0.20
+
+                                                                               NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                     AUAGA A AA UUUAUA+A   GU+++ ACAUA  UUA AUUG  GAUAAA AAAUG
+    Operon_35344 595 AUAGAGAUAAUUUUAUAAAGGGGUCAAAACAUAAUUUAAAUUGAUGAUAAA-AAAUG 650
+                     ************************************************876.679** PP
+
+>> Operon_21046  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (39) !   1.2e-07   46.6   1.0  cm        1       57 []         159         212 + .. 0.97    no 0.31
+
+                                                                               NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                     :UAGAGAAAACUUUA:A+A   G   +UACAUAUGU A AUUGG G   AAAA+AUG
+    Operon_21046 159 GUAGAGAAAACUUUAUAAAGGGGGAGAUACAUAUGUAAAAUUGGUG---AAAAGAUG 212
+                     *******************************************976...68899*** PP
+
+>> Operon_21031  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (40) !   1.6e-07   46.1   3.7  cm        1       57 []         712         768 + .. 1.00    no 0.30
+
+                     v              v                                          NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                      UAGA:AAA :UUUA  +A   G   UUACAUAUGUUAU UUGG GA A AAAAAUG
+    Operon_21031 712 AUAGAGAAAGAUUUAAUAAGGGGGAGUUACAUAUGUUAUGUUGGUGAAAGAAAAAUG 768
+                     ********************************************************* PP
+
+>> Operon_68116  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (41) !   1.6e-07   46.0   0.6  cm        1       57 []        2939        2993 + .. 0.93    no 0.24
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUAGAGAAAACUUUAUAUA+ AG  UU  CAUAU +UAUAU GG GA  A  AA UG
+    Operon_68116 2939 AUAGAGAAAACUUUAUAUAUGAGAAUUAGCAUAUUAUAUAUCGGUGAAUA--AAGUG 2993
+                      *****************************************999997555..556** PP
+
+>> Operon_45061  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (42) !   1.7e-07   45.9   2.2  cm        1       57 []        1521        1577 + .. 1.00    no 0.26
+
+                      v    v    v    v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UAGA AAAA UUUA AUA+U+G   + ACAUA  U AUAUUG GG UAAAAA+AUG
+    Operon_45061 1521 AUAGAGAAAAGUUUAAAUAUUUGGGCAAACAUAAUUGAUAUUGAGGGUAAAAAGAUG 1577
+                      ********************************************************* PP
+
+>> Operon_29708  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (43) !   1.8e-07   45.8  14.7  cm        1       57 []          59         115 + .. 1.00    no 0.19
+
+                                                                               NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                     AUA:A:AAAA:U:UAUA+A  A    +UACAUA  U AUAUUG GGA AAAAAAAUG
+    Operon_29708  59 AUAAAGAAAAAUUUAUAAAGGAAAAGAUACAUAAAUGAUAUUGAGGAGAAAAAAAUG 115
+                     ********************************************************* PP
+
+>> Operon_36010  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (44) !   1.8e-07   45.8   8.0  cm        1       57 []         139         194 + .. 0.97    no 0.18
+
+                     v              v                                          NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                      UAGA:AAA :UUUA AUA+ AGUUUUUACAUAU U AUAUUG G AUAA AA+AUG
+    Operon_36010 139 AUAGAGAAAGAUUUAAAUAUAAGUUUUUACAUAUAUGAUAUUGUGAAUAA-AAGAUG 194
+                     ***********************************************986.5789** PP
+
+>> Operon_68090  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (45) !   2.1e-07   45.4   0.3  cm        1       57 []        1252        1308 + .. 1.00    no 0.26
+
+                      vv            vv                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                        AGAGAAAACUUU  AUACUAGUUU+U CAUAU U A AUUGG GA   A AAAUG
+    Operon_68090 1252 UGAGAGAAAACUUUAUAUACUAGUUUAUGCAUAUAUAAGAUUGGUGAAUGAGAAAUG 1308
+                      ********************************************************* PP
+
+>> Operon_68116  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (46) !   2.1e-07   45.4   0.3  cm        1       57 []        1252        1308 + .. 1.00    no 0.26
+
+                      vv            vv                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                        AGAGAAAACUUU  AUACUAGUUU+U CAUAU U A AUUGG GA   A AAAUG
+    Operon_68116 1252 UGAGAGAAAACUUUAUAUACUAGUUUAUGCAUAUAUAAGAUUGGUGAAUGAGAAAUG 1308
+                      ********************************************************* PP
+
+>> Operon_9478  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (47) !   2.1e-07   45.4   5.4  cm        1       57 []         335         391 + .. 1.00    no 0.25
+
+                      v            v                                           NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                     A AGA:AAA :UUU UAUA+ +GUUUUUACA AUG+UAUA UG GGA AAAA AAUG
+     Operon_9478 335 AGAGAGAAAGAUUUAUAUAUGUGUUUUUACAAAUGAUAUAAUGAGGAGAAAAGAAUG 391
+                     ********************************************************* PP
+
+>> Operon_20879  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (48) !   2.8e-07   44.8   7.5  cm        1       57 []        2563        2616 + .. 0.97    no 0.17
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :UAGAGAAAACUUUA:A+A+ +GUUUUUA A AU +UAUAU +G GAUAA   AAUG
+    Operon_20879 2563 UUAGAGAAAACUUUAAAAAUGUGUUUUUAUAGAUUAUAUAUAAGUGAUAA---AAUG 2616
+                      ***********************************************986...68** PP
+
+>> Operon_9482  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (49) !   2.8e-07   44.8   5.2  cm        1       57 []        3136        3189 + .. 0.97    no 0.17
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       U :AGAAAACU: A AUA+ AGUUUUUACAUA  + AUAUU+G GAUAA   AAUG
+     Operon_9482 3136 UUGAAGAAAACUUUAUAUAUAAGUUUUUACAUAAUAGAUAUUAGUGAUAA---AAUG 3189
+                      ************************************************86...68** PP
+
+>> Operon_9315  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (50) !     4e-07   44.1   4.7  cm        1       57 []         785         841 + .. 1.00    no 0.21
+
+                     v              v                                          NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                      UAGAGAAAACUUUA AUACU+ U +++ACA AUGU A A U+G GA  AAAAAAUG
+     Operon_9315 785 AUAGAGAAAACUUUAAAUACUUUUGAAGACAGAUGUAAAAAUAGUGAAUAAAAAAUG 841
+                     ********************************************************* PP
+
+>> Operon_20993  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (51) !   4.2e-07   44.0   5.0  cm        1       57 []        1153        1209 + .. 1.00    no 0.28
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UAGA:AAA :UUUA AUA+ AG   UUACAUA  +U UAUUGGGGA AA AAAAUG
+    Operon_20993 1153 AUAGAGAAAGAUUUAAAUAUGAGGAGUUACAUAGUAUGUAUUGGGGAAAAGAAAAUG 1209
+                      ********************************************************* PP
+
+>> Operon_21007  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (52) !   4.9e-07   43.7   0.1  cm        1       57 []         399         455 + .. 1.00    no 0.30
+
+                                                                               NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                     AUAGAGAAAACUUUAU +A    U + UACA    + AU  U+G GAUA A AAAUG
+    Operon_21007 399 AUAGAGAAAACUUUAUUAAGGGCUGACUACAAGAUAAAUGAUAGUGAUACAGAAAUG 455
+                     ********************************************************* PP
+
+>> Operon_68117  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (53) !     5e-07   43.6   2.2  cm        1       57 []        1560        1616 + .. 1.00    no 0.26
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :UA:A:AAA :U:UA:AUA UAGUUU  ACAUAUGU A A UGG GA AAAA AAUG
+    Operon_68117 1560 UUAAAGAAAGAUUUAAAUAGUAGUUUGCACAUAUGUAAAAGUGGUGAGAAAAGAAUG 1616
+                      ********************************************************* PP
+
+>> Operon_35333  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (54) !   5.7e-07   43.3   4.1  cm        1       57 []         576         631 + .. 0.96    no 0.23
+
+                                                                               NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                     ::A:A:AAAA:U:U::A+A+ AG   UUACAUA  U AUAUUGGGG  AAA AAAUG
+    Operon_35333 576 GCAAAGAAAAAUUUAUAAAUGAGAAGUUACAUAAUUAAUAUUGGGGG-AAAUAAAUG 631
+                     *******************************************9996.677889*** PP
+
+>> Operon_23416  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (55) !   7.7e-07   42.7   5.1  cm        1       57 []         893         946 + .. 0.97    no 0.24
+
+                      v            v                                           NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                     A AGA:AAAA:UUU UA+A  AG  UUUACAUAU +UAU UUGG G   AAAA+AUG
+    Operon_23416 893 AGAGAGAAAAAUUUAUAAAGGAGAAUUUACAUAUAAUAUGUUGGUG---AAAAGAUG 946
+                     *******************************************976...68899*** PP
+
+>> Operon_20968  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (56) !   8.8e-07   42.4   0.9  cm        1       57 []         569         625 + .. 1.00    no 0.25
+
+                                                                               NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                     ::A:AGAAAACU:U::AUA+ AG  UU+ACAUAU U A  UUG G A  AAA AA G
+    Operon_20968 569 GCAAAGAAAACUUUAUAUAUAAGAAUUGACAUAUCUCAAUUUGAGAAAGAAAGAAAG 625
+                     ********************************************************* PP
+
+>> Operon_20948  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (57) !     9e-07   42.4   2.0  cm        1       57 []         113         169 + .. 1.00    no 0.23
+
+                     v              v                                          NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                      :A:AGAAAACU:U: AUA+  GUUUU+ACAUA  UUA  UUG G A  AAA AA G
+    Operon_20948 113 ACAAAGAAAACUUUAAAUAUAGGUUUUGACAUACAUUAAUUUGAGAAAGAAAGAAAG 169
+                     ********************************************************* PP
+
+>> Operon_9307  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (58) !   9.7e-07   42.2   6.0  cm        1       57 []         197         253 + .. 1.00    no 0.25
+
+                     vv            vv                                          NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                       AGA:AAAA:UUU  AUA+ +GUUUUU CA AUG+UAUA UG GGA AAAA AAUG
+     Operon_9307 197 AGAGAGAAAAAUUUAAAUAUGUGUUUUUGCAAAUGAUAUAAUGAGGAGAAAAGAAUG 253
+                     ********************************************************* PP
+
+>> Operon_9482  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (59) !   1.4e-06   41.4   4.8  cm        1       57 []        1466        1522 + .. 1.00    no 0.25
+
+                      vv            vv                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                        AGA:AAAA:UUU  AUA+ AGUUU++ACAUAUGU A AU +G GA A AAAAAUG
+     Operon_9482 1466 GGAGAGAAAAAUUUAAAUAUGAGUUUAGACAUAUGUAAAAUCAGUGAAAGAAAAAUG 1522
+                      ********************************************************* PP
+
+>> Operon_23416  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (60) !   1.5e-06   41.2   8.2  cm        1       57 []        2743        2796 + .. 0.97    no 0.17
+
+                      v    v    v    v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UA:A AAAA U:UA AUA+ AGUUU++ACAUAU +UAUAUUGG GAUAA   AAUG
+    Operon_23416 2743 AUAAAGAAAAGUUUAAAUAUAAGUUUAGACAUAUUAUAUAUUGGUGAUAA---AAUG 2796
+                      ************************************************86...68** PP
+
+>> Operon_21031  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (61) !   3.3e-06   39.6   0.0  cm        1       57 []        1922        1978 + .. 1.00    no 0.37
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UAGAGAAAACUUUA  +A        +ACA    + AU UU+G GAUA A AAAUG
+    Operon_21031 1922 UUAGAGAAAACUUUAUUAAGGGCCGGCGACAAGAUAGAUGUUAGUGAUACAGAAAUG 1978
+                      ********************************************************* PP
+
+>> Operon_68153  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (62) !   4.1e-06   39.1   1.7  cm        1       57 []        1560        1616 + .. 1.00    no 0.26
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :UA:A:AAA :U:UA:AUA UAGUUU  ACAUAUGU A A UG GG  AAA   AUG
+    Operon_68153 1560 UUAAAGAAAGAUUUAAAUAGUAGUUUGCACAUAUGUAAAAGUGAGGUAAAAGGUAUG 1616
+                      ********************************************************* PP
+
+>> Operon_35344  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (63) !   5.3e-06   38.6   0.4  cm        1       57 []         105         157 + .. 0.95    no 0.25
+
+                                                                               NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                     AUA:A:AAAA:U:UAUA+A   G U UUACAUA  UUAU UUG        AAAAUG
+    Operon_35344 105 AUAAAGAAAAAUUUAUAAAGGGGGUGUUACAUAAAUUAUGUUGACCU----AAAAUG 157
+                     *******************************************8754....7889** PP
+
+>> Operon_9315  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (64) !   7.1e-06   38.0   2.6  cm        1       57 []          75         126 + .. 0.87    no 0.19
+
+                                                                               NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                     :UAGAGAAAACUUUA:AUA+ AGUUU++ACAUAU U   AUUG G     A   AUG
+     Operon_9315  75 UUAGAGAAAACUUUAAAUAUAAGUUUAGACAUAUAUAUAAUUGAG-----AGUUAUG 126
+                     *********************************876666666655.....55679** PP
+
+>> Operon_36098  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (65) !     1e-05   37.2   0.5  cm        1       57 []         344         400 + .. 0.90    no 0.35
+
+                                                                                NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::.::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGG.GGAUAAAAAAAUG 57 
+                     :UAGAGAAAACUUUA:AUA+ AG   +U CAUAUG UAU UU+G GG  AA AA+ UG
+    Operon_36098 344 GUAGAGAAAACUUUAUAUAUGAGGAGAUGCAUAUG-UAUGUUAGaGGUGAAGAAGGUG 400
+                     **********************************9.69****87255556778889** PP
+
+>> Operon_9378  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (66) !   1.4e-05   36.5   1.7  cm        1       57 []         557         607 + .. 0.97    no 0.25
+
+                      v            v                                           NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                     A AGA:AAAA:UUU UAUA+ +GUUUUU CA AUG+UAUA UGG G      A+AUG
+     Operon_9378 557 AGAGAGAAAAAUUUAUAUAUGUGUUUUUGCAAAUGAUAUAAUGGUG------AGAUG 607
+                     ****************************************999998......599** PP
+
+>> Operon_35309  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (67) !   1.4e-05   36.5   5.3  cm        1       57 []          61         115 + .. 0.96    no 0.24
+
+                     v              v                                          NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                      UAGA:AAA :UUUA AUA+ AGUUUUU CA AUGU A AUUGGG A   AAAAAUG
+    Operon_35309  61 AUAGAGAAAGAUUUAAAUAUGAGUUUUUGCAAAUGUAAAAUUGGGAA--GAAAAAUG 115
+                     *******************************************9975..678899** PP
+
+>> Operon_20879  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (68) !   1.6e-05   36.2   3.1  cm        1       57 []         255         311 + .. 1.00    no 0.28
+
+                     v              v                                          NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                      UAGAGAAAACUUUA  +A  +   + +A A A  + AUAUU+GGG U AA A AUG
+    Operon_20879 255 UUAGAGAAAACUUUAUUAAGGUUGGAGGAUAGAAUAGAUAUUAGGGUUUAAGAUAUG 311
+                     ********************************************************* PP
+
+>> Operon_36098  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (69) !   2.8e-05   35.0   0.0  cm        1       57 []        1974        2025 + .. 0.97    no 0.27
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :UAGAGAAA CUUUA:AUA+ A U UUUACAUAU U   AUUG GG      A AUG
+    Operon_36098 1974 UUAGAGAAAGCUUUAAAUAUAACUGUUUACAUAUAUGCAAUUGAGG-----GAUAUG 2025
+                      *******************************************987.....7899** PP
+
+>> Operon_35344  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (70) !   0.00015   31.5   6.2  cm        1       57 []        1353        1411 + .. 0.90    no 0.22
+
+                      v              v                                            NC
+                      <<<<<<____>>>>>>:::::::::::::::::::::::.::::.:::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAU.AUUG.GGGAUAAAAAAAUG 57  
+                       UA:AGAAAACU:UA A+A+ AG   +UACAUA  UUA  AUUG  GG  AAAAA+AUG
+    Operon_35344 1353 CUAAAGAAAACUUUAUAAAUGAGAAGAUACAUAAAUUAAaAUUGaAGGUGAAAAAGAUG 1411
+                      **********************************999862577625778899999**** PP
+
+>> Operon_68153  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (71) !   0.00017   31.2   8.6  cm        1       57 []        2124        2180 + .. 1.00    no 0.23
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UAGA:AAA :UUUA AUA     U++UAC  A  U AUAUUG GG  AAAAAAAUG
+    Operon_68153 2124 AUAGAGAAAGAUUUAAAUAGAGAGUAAUACGAAAAUAAUAUUGAGGCAAAAAAAAUG 2180
+                      ********************************************************* PP
+
+>> Operon_36010  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (72) !   0.00028   30.2   9.4  cm        1       57 []         559         615 + .. 0.93    no 0.21
+
+                     v              v                                           NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::.::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAA.AAAAAUG 57 
+                      UA:AGAAAACU:UA AUA+ AG  U  A AUAUG UAUAUUGG GA AA AAAAAUG
+    Operon_36010 559 AUAAAGAAAACUUUAAAUAUGAGAAUGAAGAUAUG-UAUAUUGGUGAAAAgAAAAAUG 615
+                     **********************************9.6******9998776377899** PP
+
+>> Operon_36032  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (73) !   0.00028   30.2   9.4  cm        1       57 []         641         697 + .. 0.93    no 0.21
+
+                     v              v                                           NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::.::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAA.AAAAAUG 57 
+                      UA:AGAAAACU:UA AUA+ AG  U  A AUAUG UAUAUUGG GA AA AAAAAUG
+    Operon_36032 641 AUAAAGAAAACUUUAAAUAUGAGAAUGAAGAUAUG-UAUAUUGGUGAAAAgAAAAAUG 697
+                     **********************************9.6******9998776377899** PP
+
+>> Operon_7394  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (74) !   0.00048   29.0   2.0  cm        1       57 []        1531        1587 + .. 0.99    no 0.28
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUAGA:AAA :UUUAUAUA  AG   +UACAUAU U   A UGG GA  AAAAA UG
+     Operon_7394 1531 AUAGAGAAAGAUUUAUAUAGCAGAAGAUACAUAUAUGUAAGUGGUGAGUAAAAAGUG 1587
+                      *************************************99****************** PP
+
+>> Operon_35344  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (75) !   0.00054   28.8   0.1  cm        1       57 []         931         982 + .. 0.96    no 0.25
+
+                                                                               NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                     ::A:AGAAAACU:U::A+A+      UU CAUA  UUA AUUG        AA AUG
+    Operon_35344 931 GCAAAGAAAACUUUAUAAAUGCAAACUUGCAUAAUUUAAAUUGA-----CCAAUAUG 982
+                     ******************************************95.....56899*** PP
+
+>> Operon_35333  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (76) !   0.00072   28.2   8.6  cm        1       57 []         108         160 + .. 0.96    no 0.15
+
+                     v              v                                          NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                      UA:A:AAAA:U:UA AUA+ AG  +  ACAUA  UUAU UUG        AAAAUG
+    Operon_35333 108 AUAAAGAAAAAUUUAAAUAUAAGAAACAACAUAAAUUAUGUUGAUCU----AAAAUG 160
+                     ******************************************99865....6789** PP
+
+>> Operon_20948  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (77) ?    0.0011   27.3   1.1  cm        1       57 []         461         516 + .. 0.88    no 0.29
+
+                     v              v                                           NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::.::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUA.UUGGGGAUAAAAAAAUG 57 
+                      UA:AGAAAACU:UA A+A  AG   +U  A A   UAUA UUGGGGA  AAAA AUG
+    Operon_20948 461 CUAAAGAAAACUUUAUAAAGGAGGAGAUGUACAAAGUAUAaUUGGGGA--AAAAUAUG 516
+                     ***********************9999988888888888637777775..67889*** PP
+
+>> Operon_35333  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (78) ?    0.0014   26.8   9.1  cm        1       57 []        1030        1086 + .. 0.88    no 0.26
+
+                                                                                 NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::.::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAA.AAAAAUG 57  
+                      AUA:A AAAA U:UAUA+A   G  ++U  A AUGU A AUUGGGGA AA  AAAAUG
+    Operon_35333 1030 AUAAAGAAAAUUUUAUAAAGGGGCAAAUGAAAAUGUAA-AUUGGGGAAAAgGAAAAUG 1086
+                      *****************************999998766.8888877776626899*** PP
+
+>> Operon_35344  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (79) ?    0.0014   26.8   9.1  cm        1       57 []        1807        1863 + .. 0.88    no 0.26
+
+                                                                                 NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::.::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAA.AAAAAUG 57  
+                      AUA:A AAAA U:UAUA+A   G  ++U  A AUGU A AUUGGGGA AA  AAAAUG
+    Operon_35344 1807 AUAAAGAAAAUUUUAUAAAGGGGCAAAUGAAAAUGUAA-AUUGGGGAAAAgGAAAAUG 1863
+                      *****************************999998766.8888877776626899*** PP
+
+>> Operon_35321  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (80) ?    0.0015   26.6   4.5  cm        1       57 []          85         141 + .. 0.90    no 0.26
+
+                                                                                NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::.::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAA.AUG 57 
+                     AUAGA:AAA :UUUAU +ACUAG  + UA A AUG UAUAUU+G G UAAAA + AUG
+    Operon_35321  85 AUAGAGAAAGAUUUAUUAACUAGGAAGUAUAGAUG-UAUAUUAGAGGUAAAAGGuAUG 141
+                     **********************************9.6*****9877776666544*** PP
+
+>> Operon_68117  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (81) ?    0.0016   26.4   1.2  cm        1       57 []        2928        2984 + .. 1.00    no 0.23
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UAGA:AAA :UUUA AUA+  GUUUUUA AUAU U A A  GG GA   A AAAUG
+    Operon_68117 2928 AUAGAGAAAGAUUUAAAUAUGCGUUUUUAUAUAUAUGAAAACGGUGAACUAUAAAUG 2984
+                      ********************************************************* PP
+
+>> Operon_20968  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (82) ?    0.0037   24.7   6.2  cm        1       57 []        2945        3000 + .. 0.89    no 0.23
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUA:A:AAAA:U:UAUA+A  +   UU   AUA   UA AU +GGG  AAAAAAAUG
+    Operon_20968 2945 AUAAAGAAAAAUUUAUAAAGGUCGAUUACGAUAAUGUAAAUAAGGG-GAAAAAAAUG 3000
+                      *******************99988888777********99766666.6788999*** PP
+
+>> Operon_7341  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (83) ?     0.004   24.5   5.3  cm        1       57 []         951        1005 + .. 0.91    no 0.24
+
+                      v              v                                           NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::.::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUA.UUGGGGAUAAAAAAAUG 57  
+                       UAGA AA A UUUA AUA+U+GUU U+ACA A  + AUA UUGGGGA A AAAAAUG
+     Operon_7341  951 AUAGA-AAGA-UUUAAAUAUUUGUU-UGACAGAAUAGAUAaUUGGGGAAAGAAAAAUG 1005
+                      ****9.4444.************85.79***********55***************** PP
+
+>> Operon_20968  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (84) ?    0.0041   24.4   4.8  cm        1       57 []        3413        3468 + .. 0.89    no 0.25
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :UA:A:AAAA:U:UA:A+A  +   UU   AUA   UA AU +GGG  AAAAAAAUG
+    Operon_20968 3413 GUAAAGAAAAAUUUAUAAAGGUCGAUUACGAUAAUGUAAAUAAGGG-GAAAAAAAUG 3468
+                      *******************99988888777********99766666.6788999*** PP
+
+>> Operon_45061  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (85) ?    0.0043   24.4   3.0  cm        1       57 []        1907        1950 + .. 0.94    no 0.20
+
+                           v    v                                               NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :UAGA AAAA UUUA:A+A+ +   +U+ACAUA              U  AAAAAUG
+    Operon_45061 1907 GUAGAGAAAAGUUUAUAAAUGUAAAAUGACAUAA-------------UGUAAAAAUG 1950
+                      ********************************96.............5557****** PP
+
+>> Operon_20918  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (86) ?    0.0049   24.0  13.4  cm        1       57 []        1040        1096 + .. 1.00    no 0.28
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UA:A:A AA:U:UA AUA  AG   ++  AUA  U AUA UGGGGAU   AAAAUG
+    Operon_20918 1040 AUAAAGAUAAAUUUAAAUAGGAGAAGAGGGAUAAAUAAUAAUGGGGAUGGGAAAAUG 1096
+                      ********************************************************* PP
+
+>> Operon_7394  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (87) ?    0.0098   22.6   8.5  cm        1       57 []        2035        2091 + .. 1.00    no 0.30
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UAGA:AAA :UUUA AUA UAG   +UACAUAUG+ A A UG GG  AAAAA+ UG
+     Operon_7394 2035 AUAGAGAAAGAUUUAAAUAGUAGAAGAUACAUAUGAAAGAAUGAGGGGAAAAAGGUG 2091
+                      ********************************************************* PP
+
+>> Operon_20948  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (88) ?     0.013   22.0   5.6  cm        1       57 []        2917        2975 + .. 0.94    no 0.24
+
+                                                                                  NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::..::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGG..GGAUAAAAAAAUG 57  
+                      AUA:A A A  U:UAUAU + +  U++   AUAUGU AU UU+G  GGAUAAAAA+AUG
+    Operon_20948 2917 AUAAAGAGAGUUUUAUAUUUGUCAUAAAGAAUAUGUAAUUUUAGggGGAUAAAAAGAUG 2975
+                      ******************************************752268*********** PP
+
+>> Operon_7394  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (89) ?     0.013   22.0   0.0  cm        1       21 [~        3343        3363 + .~ 1.00    3' 0.19
+
+                      v              v            NC
+                      <<<<<<____>>>>>>:::::~~~~~~ CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcu*[36]> 57  
+                       UAGAGAAAACUUUA AUACU      
+     Operon_7394 3343 UUAGAGAAAACUUUAUAUACU*[ 0]> 3363
+                      *********************...... PP
+
+>> Operon_20948  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (90) ?     0.016   21.6   8.4  cm        1       57 []        2369        2421 + .. 0.97    no 0.25
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       :A:A:AAAA:U:U: AUA+ AG  +++  AUA  +UA AUUG GGA     AAAUG
+    Operon_20948 2369 ACAAAGAAAAAUUUAAAUAUGAGAGAAGGGAUAAUAUAAAUUGAGGA----GAAAUG 2421
+                      *********************************************96....7889** PP
+
+>> Operon_21031  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (91) ?     0.016   21.5   4.9  cm        1       57 []         316         367 + .. 0.95    no 0.33
+
+                                                                               NC
+                     <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57 
+                     AUAGA:AAA :UUUAU +A   G  +++ACA    + AUAU +GG     AAAAAUG
+    Operon_21031 316 AUAGAGAAAGAUUUAUUAAGGGGGGAAGACAAGAUAGAUAUGAGG-----AAAAAUG 367
+                     ****************************************97765.....6899*** PP
+
+>> Operon_23416  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (92) ?     0.027   20.4  10.3  cm        1       57 []        1457        1509 + .. 0.95    no 0.23
+
+                      v    v    v    v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UA:A AAAA U:UA AUA+ AG  +U+A AUAUG UAUAUUG   AU AAAA+AUG
+    Operon_23416 1457 AUAAAGAAAAGUUUAAAUAUGAGAGAUGAGAUAUG-UAUAUUG---AUGAAAAGAUG 1509
+                      **********************************9.5999985...78899****** PP
+
+>> Operon_68153  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (93) ?     0.033   20.0   3.0  cm        1       57 []        2596        2646 + .. 0.87    no 0.20
+
+                        vv        vv                                              NC
+                      <<<<<<____>>>>>>::::::::::::::..::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuAC..AUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AU    AAAA  + AUA+A+ +GU++U AC  AUA  UU UAUUGGGGA  AAAAAAUG
+    Operon_68153 2596 AU----AAAA--AGAUAAAUAUGUCAUAACuuAUAGAUUUUAUUGGGGA--AAAAAAUG 2646
+                      **....4555..34***************98899999***********7..677899** PP
+
+>> Operon_36010  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (94) ?     0.059   18.8   2.3  cm        1       57 []        2215        2270 + .. 0.89    no 0.25
+
+                      v              v                                           NC
+                      <<<<<<____>>>>>>:::::::::::::::::.:::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUA.uGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       U :A AAAA U: A A+A      +U+ACAUA UGU A AUUGG G UAA  A AUG
+    Operon_36010 2215 UUGAAGAAAAUUUUAUAAAGGGCAAAUGACAUAaUGUAAAAUUGGAGGUAA--AUAUG 2270
+                      ********************************7356777899998888865..689** PP
+
+>> Operon_36032  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (95) ?     0.059   18.8   2.3  cm        1       57 []        2297        2352 + .. 0.89    no 0.25
+
+                      v              v                                           NC
+                      <<<<<<____>>>>>>:::::::::::::::::.:::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUA.uGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       U :A AAAA U: A A+A      +U+ACAUA UGU A AUUGG G UAA  A AUG
+    Operon_36032 2297 UUGAAGAAAAUUUUAUAAAGGGCAAAUGACAUAaUGUAAAAUUGGAGGUAA--AUAUG 2352
+                      ********************************7356777899998888865..689** PP
+
+>> Operon_29708  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (96) ?     0.071   18.4   4.1  cm        1       57 []         417         477 + .. 0.92    no 0.25
+
+                          v    v                                                   NC
+                     <<<<<<____>>>>>>:::::::::::::::::::::::::::::....:::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGG....GAUAAAAAAAUG 57 
+                     AUA:A AAA  U:UAUAU + +  U+++  AUAUG+UAU UU+GG    G  AAAAAAAUG
+    Operon_29708 417 AUAAAAAAAGCUUUAUAUUUGUCAUAAGGGAUAUGAUAUUUUAGGaggaGGAAAAAAAAUG 477
+                     *****99999********************************9874444568999****** PP
+
+>> Operon_9315  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (97) ?     0.093   17.8   1.4  cm        1       57 []        1261        1311 + .. 0.88    no 0.20
+
+                                                                                  NC
+                      <<<<<<____>>>>>.>:::::::::::::::::.:::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUA.uAuAcuaGUuuuuACAUA.uGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUA:A:AAAA:U:UA UAUA  + U++ U CAU  U + AUAUUG          AAUG
+     Operon_9315 1261 AUAAAGAAAAAUUUAaUAUAAAUAUCACUGCAUGgUUAGAUAUUGAU--------AAUG 1311
+                      **************55*****************62567899999854........7899 PP
+
+>> Operon_9482  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (98) ?     0.093   17.8   1.4  cm        1       57 []        2026        2076 + .. 0.88    no 0.20
+
+                                                                                  NC
+                      <<<<<<____>>>>>.>:::::::::::::::::.:::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUA.uAuAcuaGUuuuuACAUA.uGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUA:A:AAAA:U:UA UAUA  + U++ U CAU  U + AUAUUG          AAUG
+     Operon_9482 2026 AUAAAGAAAAAUUUAaUAUAAAUAUCACUGCAUGgUUAGAUAUUGAU--------AAUG 2076
+                      **************55*****************62567899999854........7899 PP
+
+>> Operon_36010  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (99) ?     0.093   17.8   1.4  cm        1       57 []        1143        1193 + .. 0.88    no 0.20
+
+                                                                                  NC
+                      <<<<<<____>>>>>.>:::::::::::::::::.:::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUA.uAuAcuaGUuuuuACAUA.uGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUA:A:AAAA:U:UA UAUA  + U++ U CAU  U + AUAUUG          AAUG
+    Operon_36010 1143 AUAAAGAAAAAUUUAaUAUAAAUAUCACUGCAUGgUUAGAUAUUGAU--------AAUG 1193
+                      **************55*****************62567899999854........7899 PP
+
+>> Operon_36032  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (100) ?     0.093   17.8   1.4  cm        1       57 []        1225        1275 + .. 0.88    no 0.20
+
+                                                                                  NC
+                      <<<<<<____>>>>>.>:::::::::::::::::.:::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUA.uAuAcuaGUuuuuACAUA.uGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUA:A:AAAA:U:UA UAUA  + U++ U CAU  U + AUAUUG          AAUG
+    Operon_36032 1225 AUAAAGAAAAAUUUAaUAUAAAUAUCACUGCAUGgUUAGAUAUUGAU--------AAUG 1275
+                      **************55*****************62567899999854........7899 PP
+
+>> Operon_45061  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (101) ?     0.096   17.7   9.5  cm        1       57 []         971        1023 + .. 0.92    no 0.30
+
+                                                                                NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUAGA:AAA :UUUAUA+A  AG   ++A A AUG UAUAUUGG GA   AAA+ UG
+    Operon_45061  971 AUAGAGAAAGAUUUAUAAAGGAGAAGAGAGAAAUG-UAUAUUGGUGA---AAAGGUG 1023
+                      *******************************9998.6******9875...66777** PP
+
+>> Operon_35309  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (102) ?      0.13   17.1   0.4  cm        1       57 []         645         695 + .. 0.89    no 0.22
+
+                                                                                 NC
+                     <<<<<<____>>>>>.>::::::::::::::::::.::::::::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUA.uAuAcuaGUuuuuACAUAu.GUUAUAUUGGGGAUAAAAAAAUG 57 
+                     AUA:A:AAAA:U:UA UAUA  + U++ U CAU    + AUAUUG          AAUG
+    Operon_35309 645 AUAAAGAAAAAUUUAaUAUAAAUAUCACUGCAUGGcUAGAUAUUGAU--------AAUG 695
+                     **************55*****************762678****9854........7899 PP
+
+>> Operon_23416  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (103) ?      0.15   16.8   3.7  cm        1       57 []        2369        2424 + .. 0.97    no 0.27
+
+                      vv   v    v   vv                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                        AGA AAAA UUU  AUA  +G  +U+ACAUA   UA A U+ GG  AAAAA AUG
+    Operon_23416 2369 AGAGAGAAAAGUUUAAAUAAGUGGAAUGACAUAAUGUAAA-UAUGGCGAAAAAUAUG 2424
+                      **************************************77.699************* PP
+
+>> Operon_35274  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (104) ?      0.15   16.8   0.6  cm        1       57 []        1799        1850 + .. 0.89    no 0.21
+
+                      v             v                                          NC
+                      <<<<<~~~~~>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGA*[6]*UUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UA A     U UA AUA+ +  U+UU C UAU UUAUA UGGG    A AAAAUG
+    Operon_35274 1799 GUAUA*[1]*UAUAAAUAUGUCAUAUUUCUUAUUUUAUAAUGGGAUAGACAAAAUG 1850
+                      ***66..7..66777777777778899***************************** PP
+
+>> Operon_35333  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (105) ?      0.23   15.9   0.5  cm        1       57 []        1412        1468 + .. 0.97    no 0.25
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UA:A  AA  U:UA AU + +  U++U CAUAUGUUAU UUG GG U A A A U 
+    Operon_35333 1412 AUAAAAGAAGUUUUAAAUUUGUCAUAAUGCAUAUGUUAUUUUGCGGGUGAUAGAUUA 1468
+                      *****999999****9999999999******************************** PP
+
+>> Operon_35344  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (106) ?      0.23   15.9   0.5  cm        1       57 []        2189        2245 + .. 0.97    no 0.25
+
+                      v              v                                          NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                       UA:A  AA  U:UA AU + +  U++U CAUAUGUUAU UUG GG U A A A U 
+    Operon_35344 2189 AUAAAAGAAGUUUUAAAUUUGUCAUAAUGCAUAUGUUAUUUUGCGGGUGAUAGAUUA 2245
+                      *****999999****9999999999******************************** PP
+
+>> Operon_9307  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (107) ?      0.27   15.6   3.7  cm        1       50 [.         673         724 + .. 0.93    no 0.17
+
+                                                                          NC
+                     <<<<<<____>>>>>.>:::::::::::::::::.::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUA.uAuAcuaGUuuuuACAUA.uGUUAUAUUGGGGAUAA 50 
+                     AUA:A:AAAA:U:UA UAUA  + U++ U CAU  U + AUAUUG   AUAA
+     Operon_9307 673 AUAAAGAAAAAUUUAaUAUAAAUAUCACUGCAUGgUUAGAUAUUGAUAAUAA 724
+                     **************55*****************635679************* PP
+
+>> Operon_9378  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (108) ?      0.27   15.6   3.7  cm        1       50 [.        1225        1276 + .. 0.93    no 0.17
+
+                                                                           NC
+                      <<<<<<____>>>>>.>:::::::::::::::::.::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUA.uAuAcuaGUuuuuACAUA.uGUUAUAUUGGGGAUAA 50  
+                      AUA:A:AAAA:U:UA UAUA  + U++ U CAU  U + AUAUUG   AUAA
+     Operon_9378 1225 AUAAAGAAAAAUUUAaUAUAAAUAUCACUGCAUGgUUAGAUAUUGAUAAUAA 1276
+                      **************55*****************635679************* PP
+
+>> Operon_9478  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (109) ?      0.27   15.6   3.7  cm        1       50 [.         811         862 + .. 0.93    no 0.17
+
+                                                                          NC
+                     <<<<<<____>>>>>.>:::::::::::::::::.::::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUA.uAuAcuaGUuuuuACAUA.uGUUAUAUUGGGGAUAA 50 
+                     AUA:A:AAAA:U:UA UAUA  + U++ U CAU  U + AUAUUG   AUAA
+     Operon_9478 811 AUAAAGAAAAAUUUAaUAUAAAUAUCACUGCAUGgUUAGAUAUUGAUAAUAA 862
+                     **************55*****************635679************* PP
+
+>> Operon_20989  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (110) ?      0.39   14.8   0.3  cm        1       32 [.         337         369 + .. 0.99    no 0.15
+
+                                                       NC
+                     <<<<<<____>>>>>.>:::::::::::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUA.uAuAcuaGUuuuuACAU 32 
+                     AUA:A:AAAA:U:UA UAUA  + UU+ U CAU
+    Operon_20989 337 AUAAAGAAAAAUUUAgUAUAAAUAUUACUGCAU 369
+                     ***************9***************** PP
+
+>> Operon_9276  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (111) ?      0.39   14.8   0.3  cm        1       57 []        1508        1562 + .. 0.95    no 0.22
+
+                           v    v                                               NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUA:A AAA  U:UAUAU + +  U+U ACAUAU UU   UUG GG UAA   AA G
+     Operon_9276 1508 AUAAAAAAAGCUUUAUAUUUGUCAUAUAACAUAUUUUCAUUUGUGGGUAAU--AACG 1562
+                      *****99999***************************999********876..678* PP
+
+>> Operon_7394  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (112) ?      0.54   14.0   0.2  cm        1       57 []        2571        2595 + .. 0.94    no 0.28
+
+                                                   NC
+                      ~~~~~~:::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 *[35]*UUAUAUUGGGGAUAAAAAAAUG 57  
+                            + AUAUUGGGGA A AAAAAU 
+     Operon_7394 2571 *[ 3]*AAAUAUUGGGGAAAGAAAAAUA 2595
+                      ...8..669******************* PP
+
+>> Operon_20968  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (113) ?      0.64   13.7   0.2  cm        1       57 []        1779        1835 + .. 0.99    no 0.23
+
+                         vv      vv                                             NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      :UA  GAAAAC  UA:AUACU+   + +A AUAU UU   UUG G A  AA AA  G
+    Operon_20968 1779 UUAUCGAAAACUUUAAAUACUUAAGACGAUAUAUUUUGAUUUGAGAAACAAUAACAG 1835
+                      *************************************999***************** PP
+
+>> Operon_9315  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (114) ?      0.66   13.6   2.6  cm        1       57 []         505         563 + .. 0.92    no 0.20
+
+                                                                                 NC
+                     <<<<<<____>>>>>>:::::::::::::::::::::::::::::::::..:::::::: CS
+  DNA_motif_wAUG   1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUA..AAAAAAUG 57 
+                     :UA:A A A  U:UA:AU + +  U+U AC UAUG+U   UUG  GAU   AAAAAAUG
+     Operon_9315 505 UUAAAGAUACUUUUAAAUUUGUCAUAUAACGUAUGAUGAUUUGUAGAUGauAAAAAAUG 563
+                     *********9*************************999899999999973358899*** PP
+
+>> Operon_68116  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (115) ?      0.72   13.5   0.4  cm        1       57 []        2095        2119 + .. 0.94    no 0.24
+
+                                                  NC
+                      ~~~~~~::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 *[36]*UAUAUUGGGGAUAAAAAAAUG 57  
+                             AUAUUGGGGA A AAAAAU 
+    Operon_68116 2095 *[ 4]*AAUAUUGGGGAAAGAAAAAUA 2119
+                      ...8..59******************* PP
+
+>> Operon_9378  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (116) ?      0.98   12.8   0.1  cm        1       57 []        2953        3007 + .. 0.95    no 0.24
+
+                           v    v                                               NC
+                      <<<<<<____>>>>>>::::::::::::::::::::::::::::::::::::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaGUuuuuACAUAuGUUAUAUUGGGGAUAAAAAAAUG 57  
+                      AUA:A AAA  U:UAUAU + +  U+U ACAUAU UU   UUG GG U A   AA G
+     Operon_9378 2953 AUAAAAAAAGCUUUAUAUUUGUCAUAUAACAUAUUUUCAUUUGUGGGUGAU--AACG 3007
+                      *****99999***************************999*******9876..678* PP
+
+>> Operon_20968  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (117) ?      0.99   12.8   0.1  cm        1       23 [.        2465        2487 + .. 1.00    no 0.22
+
+                      v              v        NC
+                      <<<<<<____>>>>>>::::::: CS
+  DNA_motif_wAUG    1 aUAGAGAAAACUUUAuAuAcuaG 23  
+                       UA:A:AAAA:U:UA A+A  AG
+    Operon_20968 2465 CUAAAGAAAAAUUUAAAAAGGAG 2487
+                      *********************** PP
+
+
+
+Internal CM pipeline statistics summary:
+----------------------------------------
+Query model(s):                                                  1  (57 consensus positions)
+Target sequences:                                               36  (136587 residues searched)
+Target sequences re-searched for truncated hits:                36  (5112 residues re-searched)
+Windows   passing  local HMM SSV           filter:            1733  (0.9239); expected (0.35)
+Windows   passing  local HMM Viterbi       filter:                  (off)
+Windows   passing  local HMM Viterbi  bias filter:                  (off)
+Windows   passing  local HMM Forward       filter:            1495  (0.8355); expected (0.02)
+Windows   passing  local HMM Forward  bias filter:             438  (0.3233); expected (0.02)
+Windows   passing glocal HMM Forward       filter:             227  (0.3055); expected (0.02)
+Windows   passing glocal HMM Forward  bias filter:             193  (0.2626); expected (0.02)
+Envelopes passing glocal HMM envelope defn filter:             310  (0.1392); expected (0.02)
+Envelopes passing  local CM  CYK           filter:             148  (0.06193); expected (0.0001)
+Total CM hits reported:                                        117  (0.04498); includes 1 truncated hit(s)
+
+# CPU time: 1.07u 0.00s 00:00:01.07 Elapsed: 00:00:00.82
+# Alignment of 76 hits satisfying inclusion thresholds saved to: Aca8/Aca8_workflow/DNA_motif_wAUG_0.001.align
+//
+[ok]

@@ -1,0 +1,38 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+AcrIF15              -          LHKJHKJH_24096       -            4.4e-33  107.8   4.0   4.7e-33  107.7   4.0   1.0   1   0   0   1   1   1   1 -
+AcrIF10              -          LHKJHKJH_01131       -            6.1e-57  184.5   4.9   6.6e-57  184.3   4.9   1.0   1   0   0   1   1   1   1 -
+AcrIF10              -          LHKJHKJH_01282       -              2e-56  182.8   3.9   2.2e-56  182.7   3.9   1.0   1   0   0   1   1   1   1 -
+AcrIF8               -          LHKJHKJH_01209       -            2.2e-40  130.8   2.9   2.4e-40  130.7   2.9   1.0   1   0   0   1   1   1   1 -
+AcrIF18              -          LHKJHKJH_05226       -            1.2e-05   19.5   1.6   1.7e-05   19.1   1.6   1.6   1   1   0   1   1   1   1 -
+AcrIF20              -          LHKJHKJH_27318       -            7.5e-06   20.7   1.1   8.7e-06   20.5   1.1   1.4   1   1   0   1   1   1   1 -
+AcrIF10              -          LHKJHKJH_25741       -            1.1e-56  183.6   4.9   1.2e-56  183.5   4.9   1.0   1   0   0   1   1   1   1 -
+AcrIF6               -          LHKJHKJH_00272       -            4.8e-10   33.8   1.9     6e-10   33.5   1.9   1.1   1   0   0   1   1   1   1 -
+AcrIF9               -          LHKJHKJH_27004       -              3e-29   94.7   0.4   3.3e-29   94.6   0.4   1.0   1   0   0   1   1   1   1 -
+AcrIF9               -          LHKJHKJH_18167       -            3.8e-34  110.5   0.6   4.1e-34  110.4   0.6   1.0   1   0   0   1   1   1   1 -
+AcrIF11              -          LHKJHKJH_01336       -            2.3e-18   60.9   0.2   2.7e-18   60.7   0.2   1.1   1   0   0   1   1   1   1 -
+AcrIF8               -          LHKJHKJH_02921       -            4.4e-38  123.4   0.7   4.8e-38  123.3   0.7   1.0   1   0   0   1   1   1   1 -
+AcrIF8               -          LHKJHKJH_00457       -            1.2e-09   32.3   0.3   1.7e-09   31.8   0.3   1.3   1   1   0   1   1   1   1 -
+AcrIF6               -          LHKJHKJH_13096       -            6.3e-08   27.0   0.5   8.3e-08   26.6   0.5   1.2   1   0   0   1   1   1   1 -
+AcrIF22              -          LHKJHKJH_05332       -            2.6e-10   34.4   0.2   2.7e-10   34.3   0.2   1.1   1   0   0   1   1   1   1 -
+AcrIF9               -          LHKJHKJH_05658       -            1.4e-33  108.6   0.4   1.5e-33  108.5   0.4   1.0   1   0   0   1   1   1   1 -
+AcrIIC4              -          LHKJHKJH_12097       -            1.3e-59  192.7   6.0   1.5e-59  192.5   6.0   1.0   1   0   0   1   1   1   1 -
+AcrIIC4              -          LHKJHKJH_11029       -            7.7e-60  193.4   6.2   8.5e-60  193.3   6.2   1.0   1   0   0   1   1   1   1 -
+AcrIIC4              -          LHKJHKJH_38319       -            1.8e-58  189.0   6.2     2e-58  188.9   6.2   1.0   1   0   0   1   1   1   1 -
+AcrIF14              -          LHKJHKJH_24749       -            5.5e-06   20.9   1.7   1.4e-05   19.6   0.2   2.1   2   0   0   2   2   2   1 -
+AcrIF9               -          LHKJHKJH_07058       -            1.1e-30   99.3   0.6   1.2e-30   99.2   0.6   1.0   1   0   0   1   1   1   1 -
+AcrIIC4              -          LHKJHKJH_12500       -            3.9e-60  194.4   5.4   4.3e-60  194.2   5.4   1.0   1   0   0   1   1   1   1 -
+AcrIF9               -          LHKJHKJH_06351       -            2.7e-24   78.9   0.5   2.9e-24   78.8   0.5   1.0   1   0   0   1   1   1   1 -
+APIS140              -          LHKJHKJH_13509       -            0.00048   14.7   0.1    0.0012   13.4   0.1   1.7   1   0   0   1   1   1   1 -
+AcrIIC5              -          LHKJHKJH_00684       -            7.8e-92  298.6  11.9   8.7e-92  298.5  11.9   1.0   1   0   0   1   1   1   1 -
+#
+# Program:         hmmscan
+# Version:         3.3 (Nov 2019)
+# Pipeline mode:   SCAN
+# Query file:      directly_regulated_proteins_1.faa
+# Target file:     /home/maximilian/PycharmProjects/CRISPR_ecrRNA/dbAPIS_2024.hmm
+# Option settings: hmmscan --tblout db_APIS_directly_regulated_IMGVR.tblout /home/maximilian/PycharmProjects/CRISPR_ecrRNA/dbAPIS_2024.hmm directly_regulated_proteins_1.faa 
+# Current dir:     /home/maximilian/PycharmProjects/CRISPR_ecrRNA/Aca_NZ/Aca2/Aca2_workflow
+# Date:            Tue Sep  2 15:45:59 2025
+# [ok]

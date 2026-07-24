@@ -1,0 +1,786 @@
+********************************************************************************
+MEME - Motif discovery tool
+********************************************************************************
+MEME version 5.5.7 (Release date: Wed Jun 19 13:59:04 2024 -0700)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey and Charles Elkan,
+"Fitting a mixture model by expectation maximization to
+discover motifs in biopolymers",
+Proceedings of the Second International Conference on Intelligent Systems
+for Molecular Biology, pp. 28-36, AAAI Press, Menlo Park, California, 1994.
+********************************************************************************
+
+
+********************************************************************************
+TRAINING SET
+********************************************************************************
+PRIMARY SEQUENCES= Motif_long.align.fa
+CONTROL SEQUENCES= --none--
+ALPHABET= ACGT
+Sequence name            Weight Length  Sequence name            Weight Length  
+-------------            ------ ------  -------------            ------ ------  
+OR148981.1:497-6688      1.0000     37  LFFN01000001.1:c49773-43 1.0000     37  
+SWJY01000010.1:56068-622 1.0000     37  BK034384.1:12335-16173   1.0000     45  
+NZ_CABTCR010000003.1:100 1.0000     37  JAWFHY010000001.1:224792 1.0000     37  
+BK055255.1:c14477-8286   1.0000     37  NZ_CAUQLS010000011.1:c33 1.0000     35  
+NZ_CALFOU010000059.1:170 1.0000     35  NZ_NRCT01000005.1:c73922 1.0000     35  
+NZ_NRCS01000005.1:c75215 1.0000     35  VSDV01000022.1:1-3795    1.0000     37  
+NZ_JBHRLI010000038.1:852 1.0000     35  NZ_LCTI01000020.1:1-4920 1.0000     35  
+BK033833.1:c33239-27036  1.0000     35  BK036971.1:23279-29470   1.0000     37  
+BK034509.1:c4081-1       1.0000     37  NZ_JABJYV010000013.1:366 1.0000     37  
+JAWERN010000077.1:3098-6 1.0000     35  BK047857.1:12605-18811   1.0000     35  
+BK033324.1:12443-18634   1.0000     36  BK039812.1:c5212-1       1.0000     37  
+NZ_CP135196.1:c1216659-1 1.0000     35  NZ_CP097618.1:1139597-11 1.0000     35  
+NC_013416.2:c2076484-207 1.0000     43  NZ_CP085091.1:c92937-867 1.0000     43  
+NZ_JABJZX010000031.1:c82 1.0000     43  NZ_JABKAI010000033.1:1-9 1.0000     43  
+NZ_CP187174.1:c1264031-1 1.0000     33  NZ_AEJP02000019.1:53044- 1.0000     43  
+JBHMMD010000002.1:c11074 1.0000     35  JBHMPC010000003.1:207166 1.0000     35  
+NZ_CAKQUF010000015.1:271 1.0000     43  NZ_NRCJ01000012.1:c80061 1.0000     43  
+BK043938.1:c7256-1062    1.0000     43  NZ_CABSSX010000006.1:1-5 1.0000     42  
+NZ_AFQP01000006.1:c6402- 1.0000     35  NZ_AEWB02000040.1:32185- 1.0000     43  
+NZ_NRCU01000001.1:c12515 1.0000     43  NZ_NRCV01000003.1:c16443 1.0000     43  
+NZ_JAVSKG010000002.1:c41 1.0000     35  DAOHFP010000061.1:1-3713 1.0000     33  
+NZ_CP082272.1:c300147-29 1.0000     34  NZ_JBEUYW010000004.1:234 1.0000     34  
+NZ_CP015567.1:c864937-85 1.0000     34  AFRS01000232.1:c539-1    1.0000     34  
+JBLUWM010000012.1:36875- 1.0000     35  JBHMMU010000003.1:284670 1.0000     35  
+NZ_JADMLK010000002.1:c10 1.0000     38  NZ_WUMP01000004.1:c93881 1.0000     34  
+NZ_JBEUXK010000003.1:c92 1.0000     34  NZ_JAMRYT010000005.1:c10 1.0000     34  
+JBLUWJ010000018.1:433-66 1.0000     41  DAOHAS010000037.1:1147-7 1.0000     34  
+NZ_NRCT01000001.1:294005 1.0000     43  BK049871.1:c3758-1       1.0000     43  
+NZ_AEJP02000016.1:c15684 1.0000     36  NZ_AEJM01000014.1:35314- 1.0000     53  
+NZ_CAUUFB010000027.1:1-4 1.0000     36  DAOHBY010000026.1:1-1181 1.0000     34  
+DBHMBL010000010.1:c4542- 1.0000     34  JBHMPK010000014.1:c9805- 1.0000     32  
+NZ_AP025519.1:887026-893 1.0000     32  BK051728.1:c38704-33098  1.0000     26  
+NZ_CP187172.1:1182408-11 1.0000     34  BK040625.1:c32823-27109  1.0000     42  
+NZ_CP097616.1:c584838-57 1.0000     33  JBHMLS010000007.1:c22496 1.0000     35  
+JBHMOJ010000001.1:11799- 1.0000     33  BK015959.1:c49770-43564  1.0000     35  
+NZ_CP085873.1:c756969-75 1.0000     44  BK014699.1:c12644-6441   1.0000     35  
+NZ_QQIB01000001.1:c49613 1.0000     32  NZ_CP085791.1:c236898-23 1.0000     37  
+NC_002940.2:105611-11181 1.0000     38  
+********************************************************************************
+
+********************************************************************************
+COMMAND LINE SUMMARY
+********************************************************************************
+This information can also be useful in the event you wish to report a
+problem with the MEME software.
+
+command: meme Motif_long.align.fa -dna -minw 12 -maxw 25 -mod zoops -evt 1e-20 -pal -p 32 -nmotifs 3 -o MEME_Motif_long 
+
+model:  mod=         zoops    nmotifs=      1000    evt=         1e-20
+objective function:           em=       E-value of product of p-values
+                              starts=   E-value of product of p-values
+strands: +
+width:  minw=           12    maxw=           25
+nsites: minsites=        2    maxsites=       75    wnsites=       0.8
+theta:  spmap=         uni    spfuzz=        0.5
+em:     prior=   dirichlet    b=            0.01    maxiter=        50
+        distance=    1e-05
+trim:   wg=             11    ws=              1    endgaps=       yes
+data:   n=            2782    N=              75
+sample: seed=            0    hsfrac=          0
+        searchsize=   2782    norand=         no    csites=       1000
+Letter frequencies in dataset:
+A 0.441 C 0.127 G 0.147 T 0.285 
+Background letter frequencies (from file dataset with add-one prior applied):
+A 0.44 C 0.127 G 0.148 T 0.285 
+Background model order: 0
+********************************************************************************
+
+
+********************************************************************************
+MOTIF TATATTRTAYAATATA MEME-1	width =  16  sites =  74  llr = 927  E-value = 6.6e-257
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif TATATTRTAYAATATA MEME-1 Description
+--------------------------------------------------------------------------------
+Simplified        A  :a:a:2419:6a:a:a
+pos.-specific     C  ::::::11:53:::::
+probability       G  :::::35:11::::::
+matrix            T  a:a:a6:9142:a:a:
+
+         bits    3.0                 
+                 2.7                 
+                 2.4                 
+                 2.1                 
+Relative         1.8   * *       * * 
+Entropy          1.5 * * *       * * 
+(18.1 bits)      1.2 *****  *   **** 
+                 0.9 *****  * * *****
+                 0.6 ********** *****
+                 0.3 ****************
+                 0.0 ----------------
+
+Multilevel           TATATTGTACAATATA
+consensus                 GA  TC     
+sequence                             
+                                     
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TATATTRTAYAATATA MEME-1 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name             Start   P-value                  Site    
+-------------             ----- ---------            ----------------
+DBHMBL010000010.1:c4542-      2  4.02e-09          U UAUAUGGUACCAUAUA AACAACUUAA
+DAOHBY010000026.1:1-1181      2  4.02e-09          U UAUAUGGUACCAUAUA AACAGAUUAA
+DAOHAS010000037.1:1147-7      2  4.02e-09          U UAUAUGGUACCAUAUA AACAAGUUAA
+AFRS01000232.1:c539-1         2  4.02e-09          U UAUAUGGUACCAUAUA AACAACUUAA
+NZ_CP015567.1:c864937-85      2  4.02e-09          U UAUAUGGUACCAUAUA AACAACUUAA
+NZ_JBEUYW010000004.1:234      2  4.02e-09          U UAUAUGGUACCAUAUA AACAACUUAA
+NZ_CP082272.1:c300147-29      2  4.02e-09          U UAUAUGGUACCAUAUA AACAACUUAA
+NZ_JADMLK010000002.1:c10      3  1.32e-08         UG UAUAUUGUACAAUAUA CAuaaACAAA
+NZ_NRCV01000003.1:c16443      3  1.32e-08         CU UAUAUUGUACAAUAUA AUauagAccc
+NZ_NRCU01000001.1:c12515      3  1.32e-08         CU UAUAUUGUACAAUAUA ACauagAccc
+NZ_CABSSX010000006.1:1-5      3  1.32e-08         CU UAUAUUGUACAAUAUA AGauAgcccC
+BK043938.1:c7256-1062         3  1.32e-08         GU UAUAUUGUACAAUAUA AUauAggccc
+NZ_CAKQUF010000015.1:271      3  1.32e-08         CU UAUAUUGUACAAUAUA AUaugaaccA
+NZ_CP187174.1:c1264031-1      3  1.32e-08         UG UAUAUUGUACAAUAUA CACAAGAAAG
+BK033833.1:c33239-27036       3  4.48e-08         UG UAUAUUGUACUAUAUA CACAUAGCCA
+NZ_NRCS01000005.1:c75215      3  4.48e-08         UG UAUAUUGUACUAUAUA CACAUAGCCA
+NZ_NRCT01000005.1:c73922      3  4.48e-08         UG UAUAUUGUACUAUAUA CACAUAGCCA
+NZ_CALFOU010000059.1:170      3  4.48e-08         UG UAUAUUGUACUAUAUA CACAUAGCCA
+NZ_CAUQLS010000011.1:c33      3  4.48e-08         UG UAUAUUGUACUAUAUA CACAUAGCCA
+NZ_CP187172.1:1182408-11      2  7.08e-08          U UAUAUGGUACUAUAUA AACAACUUAA
+NZ_JAMRYT010000005.1:c10      2  7.08e-08          U UAUAUGGUACUAUAUA AAaaACUUAA
+NZ_JBEUXK010000003.1:c92      2  7.08e-08          U UAUAUGGUACUAUAUA AACAACUUAA
+NZ_WUMP01000004.1:c93881      2  7.08e-08          U UAUAUGGUACUAUAUA AACAACUUAA
+NZ_QQIB01000001.1:c49613      3  1.35e-07         UG UAUAUUGCACCAUAUA CACAUAGACA
+JAWERN010000077.1:3098-6      3  1.35e-07         UG UAUAUUGCACCAUAUA CACAUAGCCA
+NZ_CP085791.1:c236898-23      3  3.67e-07         UU UAUAUUAUAUAAUAUA AAcaAUAAAA
+NZ_AP025519.1:887026-893      3  3.67e-07         UG UAUAUUAUAUAAUAUA CACAUAGAUA
+JBHMPK010000014.1:c9805-      3  3.67e-07         UG UAUAUUAUAUAAUAUA CACAUAGAUA
+NZ_AEJM01000014.1:35314-      3  3.67e-07         GU UAUAUUAUAUAAUAUA AUauaauaua
+BK049871.1:c3758-1            3  3.67e-07         AU UAUAUCGUACAAUAUA AUauauaccA
+JBLUWJ010000018.1:433-66      3  3.67e-07         UG UAUAUUAUAUAAUAUA CAcacaaACA
+NZ_AEJP02000019.1:53044-      3  3.67e-07         GU UAUAUUAUAUAAUAUA AUauuaaccA
+NZ_JABKAI010000033.1:1-9      3  3.67e-07         GU UAUAUUAUAUAAUAUA AUauuaaucA
+NZ_JABJZX010000031.1:c82      3  3.67e-07         GU UAUAUUAUAUAAUAUA AUauuaaucA
+NZ_CP085091.1:c92937-867      3  3.67e-07         GU UAUAUUAUAUAAUAUA ACauuagacA
+NC_013416.2:c2076484-207      3  3.67e-07         GU UAUAUUAUAUAAUAUA ACauuagacA
+BK039812.1:c5212-1            3  3.67e-07         CG UAUAUUAUAUAAUAUA CAccCAUAGC
+NZ_JABJYV010000013.1:366      3  3.67e-07         CG UAUAUUAUAUAAUAUA CAcACAUAGC
+BK034509.1:c4081-1            3  3.67e-07         UG UAUAUUAUAUAAUAUA CAcGCAUAGC
+BK036971.1:23279-29470        3  3.67e-07         UC UAUAUUAUAUAAUAUA CGcACAUAGC
+VSDV01000022.1:1-3795         3  3.67e-07         CG UAUAUUAUAUAAUAUA CGAcCAUAGC
+BK055255.1:c14477-8286        3  3.67e-07         UC UAUAUUAUAUAAUAUA CAcACAUAGC
+JAWFHY010000001.1:224792      3  3.67e-07         UC UAUAUUAUAUAAUAUA CAcACAUAGC
+NZ_CABTCR010000003.1:100      3  3.67e-07         UC UAUAUUAUAUAAUAUA CAcACAUAGC
+SWJY01000010.1:56068-622      3  3.67e-07         UG UAUAUUAUAUAAUAUA CAAuCAUAGC
+LFFN01000001.1:c49773-43      3  3.67e-07         UG UAUAUUAUAUAAUAUA CAAuCAUAGC
+OR148981.1:497-6688           3  3.67e-07         UG UAUAUUAUAUAAUAUA CAuACAUAGC
+JBHMLS010000007.1:c22496      3  5.75e-07         UU UAUAUGCUAGCAUAUA AACAAGUUAA
+NZ_JBHRLI010000038.1:852      3  6.06e-07         UG UAUAUUGCAUAAUAUA CACAUAGCCA
+NZ_AFQP01000006.1:c6402-      3  1.20e-06         UG UAUAUAGCACAAUAUA CAUGUAGCCA
+BK047857.1:12605-18811        3  1.20e-06         UG UAUAUAGCACAAUAUA CACAUAGCCA
+NZ_NRCT01000001.1:294005      3  1.25e-06         AU UAUAUAGUACGAUAUA AUauagAccc
+NZ_AEWB02000040.1:32185-      3  1.25e-06         AU UAUAUAGUACGAUAUA AUauacAccc
+NZ_NRCJ01000012.1:c80061      3  1.25e-06         AU UAUAUAGUACGAUAUA AUauagAccc
+NZ_CP085873.1:c756969-75      3  1.89e-06         UU UAUAUGCUAGUAUAUA AAacauaaag
+JBHMOJ010000001.1:11799-      3  1.89e-06         UU UAUAUGCUAGUAUAUA AAACAUAGAG
+NZ_CP097616.1:c584838-57      3  1.89e-06         UU UAUAUGCUAGUAUAUA AAACAUAGAG
+JBHMMU010000003.1:284670      3  1.89e-06         UU UAUAUGCUAGUAUAUA AAACAUAGCA
+JBLUWM010000012.1:36875-      3  1.89e-06         UU UAUAUGCUAGUAUAUA AAACAUAGCA
+NZ_LCTI01000020.1:1-4920      3  2.41e-06         UG UAUAUAGCACUAUAUA CACAUAGCCA
+NZ_JAVSKG010000002.1:c41      3  3.49e-06         UG UAUAUGCAAUCAUAUA CACAGAUUGA
+JBHMPC010000003.1:207166      3  3.49e-06         UG UAUAUGCAAUCAUAUA CACAGAUUGA
+JBHMMD010000002.1:c11074      3  3.49e-06         UG UAUAUGCAAUCAUAUA CACAGAUUGA
+NZ_AEJP02000016.1:c15684      1  7.68e-06          . UAUAUUAUAUAAUAUU AAucACGUAA
+BK015959.1:c49770-43564       3  1.33e-05         UG CAUAUAGCACAAUAUA CGCAUAGCCA
+BK033324.1:12443-18634        2  1.47e-05          U UAUAUUAAUUAAUAUA CAcACAUAGC
+DAOHFP010000061.1:1-3713      3  1.59e-05         UG UAUAUGUAAUCAUAUA CACAUUGAAG
+NZ_CP097618.1:1139597-11      3  1.59e-05         UG UAUAUGUAAUCAUAUA CACAGAUUGA
+NZ_CP135196.1:c1216659-1      3  1.59e-05         UG UAUAUGUAAUCAUAUA CACAGAUUGA
+BK040625.1:c32823-27109       2  2.11e-05          U UAUAUUacAUACuauA AUAUAAGacA
+NZ_CAUUFB010000027.1:1-4      2  2.85e-05          U GAUAUUAUAUAAUAUG CAcCCAUAGC
+NC_002940.2:105611-11181      3  6.76e-05         UG UAUGUUAUGUAACAUA CAacACAUAG
+BK014699.1:c12644-6441        1  6.76e-05          . GAUAUUAAUUAAUAUa UACACAUAGC
+BK034384.1:12335-16173       14  1.67e-04 AaUAUUugAA AUuauUGUAcUAUAuc ACAUAGCCAA
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TATATTRTAYAATATA MEME-1 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+DBHMBL010000010.1:c4542-            4e-09  1_[+1]_17
+DAOHBY010000026.1:1-1181            4e-09  1_[+1]_17
+DAOHAS010000037.1:1147-7            4e-09  1_[+1]_17
+AFRS01000232.1:c539-1               4e-09  1_[+1]_17
+NZ_CP015567.1:c864937-85            4e-09  1_[+1]_17
+NZ_JBEUYW010000004.1:234            4e-09  1_[+1]_17
+NZ_CP082272.1:c300147-29            4e-09  1_[+1]_17
+NZ_JADMLK010000002.1:c10          1.3e-08  2_[+1]_20
+NZ_NRCV01000003.1:c16443          1.3e-08  2_[+1]_25
+NZ_NRCU01000001.1:c12515          1.3e-08  2_[+1]_25
+NZ_CABSSX010000006.1:1-5          1.3e-08  2_[+1]_24
+BK043938.1:c7256-1062             1.3e-08  2_[+1]_25
+NZ_CAKQUF010000015.1:271          1.3e-08  2_[+1]_25
+NZ_CP187174.1:c1264031-1          1.3e-08  2_[+1]_15
+BK033833.1:c33239-27036           4.5e-08  2_[+1]_17
+NZ_NRCS01000005.1:c75215          4.5e-08  2_[+1]_17
+NZ_NRCT01000005.1:c73922          4.5e-08  2_[+1]_17
+NZ_CALFOU010000059.1:170          4.5e-08  2_[+1]_17
+NZ_CAUQLS010000011.1:c33          4.5e-08  2_[+1]_17
+NZ_CP187172.1:1182408-11          7.1e-08  1_[+1]_17
+NZ_JAMRYT010000005.1:c10          7.1e-08  1_[+1]_17
+NZ_JBEUXK010000003.1:c92          7.1e-08  1_[+1]_17
+NZ_WUMP01000004.1:c93881          7.1e-08  1_[+1]_17
+NZ_QQIB01000001.1:c49613          1.4e-07  2_[+1]_14
+JAWERN010000077.1:3098-6          1.4e-07  2_[+1]_17
+NZ_CP085791.1:c236898-23          3.7e-07  2_[+1]_19
+NZ_AP025519.1:887026-893          3.7e-07  2_[+1]_14
+JBHMPK010000014.1:c9805-          3.7e-07  2_[+1]_14
+NZ_AEJM01000014.1:35314-          3.7e-07  2_[+1]_35
+BK049871.1:c3758-1                3.7e-07  2_[+1]_25
+JBLUWJ010000018.1:433-66          3.7e-07  2_[+1]_23
+NZ_AEJP02000019.1:53044-          3.7e-07  2_[+1]_25
+NZ_JABKAI010000033.1:1-9          3.7e-07  2_[+1]_25
+NZ_JABJZX010000031.1:c82          3.7e-07  2_[+1]_25
+NZ_CP085091.1:c92937-867          3.7e-07  2_[+1]_25
+NC_013416.2:c2076484-207          3.7e-07  2_[+1]_25
+BK039812.1:c5212-1                3.7e-07  2_[+1]_19
+NZ_JABJYV010000013.1:366          3.7e-07  2_[+1]_19
+BK034509.1:c4081-1                3.7e-07  2_[+1]_19
+BK036971.1:23279-29470            3.7e-07  2_[+1]_19
+VSDV01000022.1:1-3795             3.7e-07  2_[+1]_19
+BK055255.1:c14477-8286            3.7e-07  2_[+1]_19
+JAWFHY010000001.1:224792          3.7e-07  2_[+1]_19
+NZ_CABTCR010000003.1:100          3.7e-07  2_[+1]_19
+SWJY01000010.1:56068-622          3.7e-07  2_[+1]_19
+LFFN01000001.1:c49773-43          3.7e-07  2_[+1]_19
+OR148981.1:497-6688               3.7e-07  2_[+1]_19
+JBHMLS010000007.1:c22496          5.7e-07  2_[+1]_17
+NZ_JBHRLI010000038.1:852          6.1e-07  2_[+1]_17
+NZ_AFQP01000006.1:c6402-          1.2e-06  2_[+1]_17
+BK047857.1:12605-18811            1.2e-06  2_[+1]_17
+NZ_NRCT01000001.1:294005          1.3e-06  2_[+1]_25
+NZ_AEWB02000040.1:32185-          1.3e-06  2_[+1]_25
+NZ_NRCJ01000012.1:c80061          1.3e-06  2_[+1]_25
+NZ_CP085873.1:c756969-75          1.9e-06  2_[+1]_26
+JBHMOJ010000001.1:11799-          1.9e-06  2_[+1]_15
+NZ_CP097616.1:c584838-57          1.9e-06  2_[+1]_15
+JBHMMU010000003.1:284670          1.9e-06  2_[+1]_17
+JBLUWM010000012.1:36875-          1.9e-06  2_[+1]_17
+NZ_LCTI01000020.1:1-4920          2.4e-06  2_[+1]_17
+NZ_JAVSKG010000002.1:c41          3.5e-06  2_[+1]_17
+JBHMPC010000003.1:207166          3.5e-06  2_[+1]_17
+JBHMMD010000002.1:c11074          3.5e-06  2_[+1]_17
+NZ_AEJP02000016.1:c15684          7.7e-06  [+1]_20
+BK015959.1:c49770-43564           1.3e-05  2_[+1]_17
+BK033324.1:12443-18634            1.5e-05  1_[+1]_19
+DAOHFP010000061.1:1-3713          1.6e-05  2_[+1]_15
+NZ_CP097618.1:1139597-11          1.6e-05  2_[+1]_17
+NZ_CP135196.1:c1216659-1          1.6e-05  2_[+1]_17
+BK040625.1:c32823-27109           2.1e-05  1_[+1]_25
+NZ_CAUUFB010000027.1:1-4          2.9e-05  1_[+1]_19
+NC_002940.2:105611-11181          6.8e-05  2_[+1]_20
+BK014699.1:c12644-6441            6.8e-05  [+1]_19
+BK034384.1:12335-16173            0.00017  13_[+1]_16
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TATATTRTAYAATATA MEME-1 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF TATATTRTAYAATATA width=16 seqs=74
+DBHMBL010000010.1:c4542- (    2) TATATGGTACCATATA  1 
+DAOHBY010000026.1:1-1181 (    2) TATATGGTACCATATA  1 
+DAOHAS010000037.1:1147-7 (    2) TATATGGTACCATATA  1 
+AFRS01000232.1:c539-1    (    2) TATATGGTACCATATA  1 
+NZ_CP015567.1:c864937-85 (    2) TATATGGTACCATATA  1 
+NZ_JBEUYW010000004.1:234 (    2) TATATGGTACCATATA  1 
+NZ_CP082272.1:c300147-29 (    2) TATATGGTACCATATA  1 
+NZ_JADMLK010000002.1:c10 (    3) TATATTGTACAATATA  1 
+NZ_NRCV01000003.1:c16443 (    3) TATATTGTACAATATA  1 
+NZ_NRCU01000001.1:c12515 (    3) TATATTGTACAATATA  1 
+NZ_CABSSX010000006.1:1-5 (    3) TATATTGTACAATATA  1 
+BK043938.1:c7256-1062    (    3) TATATTGTACAATATA  1 
+NZ_CAKQUF010000015.1:271 (    3) TATATTGTACAATATA  1 
+NZ_CP187174.1:c1264031-1 (    3) TATATTGTACAATATA  1 
+BK033833.1:c33239-27036  (    3) TATATTGTACTATATA  1 
+NZ_NRCS01000005.1:c75215 (    3) TATATTGTACTATATA  1 
+NZ_NRCT01000005.1:c73922 (    3) TATATTGTACTATATA  1 
+NZ_CALFOU010000059.1:170 (    3) TATATTGTACTATATA  1 
+NZ_CAUQLS010000011.1:c33 (    3) TATATTGTACTATATA  1 
+NZ_CP187172.1:1182408-11 (    2) TATATGGTACTATATA  1 
+NZ_JAMRYT010000005.1:c10 (    2) TATATGGTACTATATA  1 
+NZ_JBEUXK010000003.1:c92 (    2) TATATGGTACTATATA  1 
+NZ_WUMP01000004.1:c93881 (    2) TATATGGTACTATATA  1 
+NZ_QQIB01000001.1:c49613 (    3) TATATTGCACCATATA  1 
+JAWERN010000077.1:3098-6 (    3) TATATTGCACCATATA  1 
+NZ_CP085791.1:c236898-23 (    3) TATATTATATAATATA  1 
+NZ_AP025519.1:887026-893 (    3) TATATTATATAATATA  1 
+JBHMPK010000014.1:c9805- (    3) TATATTATATAATATA  1 
+NZ_AEJM01000014.1:35314- (    3) TATATTATATAATATA  1 
+BK049871.1:c3758-1       (    3) TATATCGTACAATATA  1 
+JBLUWJ010000018.1:433-66 (    3) TATATTATATAATATA  1 
+NZ_AEJP02000019.1:53044- (    3) TATATTATATAATATA  1 
+NZ_JABKAI010000033.1:1-9 (    3) TATATTATATAATATA  1 
+NZ_JABJZX010000031.1:c82 (    3) TATATTATATAATATA  1 
+NZ_CP085091.1:c92937-867 (    3) TATATTATATAATATA  1 
+NC_013416.2:c2076484-207 (    3) TATATTATATAATATA  1 
+BK039812.1:c5212-1       (    3) TATATTATATAATATA  1 
+NZ_JABJYV010000013.1:366 (    3) TATATTATATAATATA  1 
+BK034509.1:c4081-1       (    3) TATATTATATAATATA  1 
+BK036971.1:23279-29470   (    3) TATATTATATAATATA  1 
+VSDV01000022.1:1-3795    (    3) TATATTATATAATATA  1 
+BK055255.1:c14477-8286   (    3) TATATTATATAATATA  1 
+JAWFHY010000001.1:224792 (    3) TATATTATATAATATA  1 
+NZ_CABTCR010000003.1:100 (    3) TATATTATATAATATA  1 
+SWJY01000010.1:56068-622 (    3) TATATTATATAATATA  1 
+LFFN01000001.1:c49773-43 (    3) TATATTATATAATATA  1 
+OR148981.1:497-6688      (    3) TATATTATATAATATA  1 
+JBHMLS010000007.1:c22496 (    3) TATATGCTAGCATATA  1 
+NZ_JBHRLI010000038.1:852 (    3) TATATTGCATAATATA  1 
+NZ_AFQP01000006.1:c6402- (    3) TATATAGCACAATATA  1 
+BK047857.1:12605-18811   (    3) TATATAGCACAATATA  1 
+NZ_NRCT01000001.1:294005 (    3) TATATAGTACGATATA  1 
+NZ_AEWB02000040.1:32185- (    3) TATATAGTACGATATA  1 
+NZ_NRCJ01000012.1:c80061 (    3) TATATAGTACGATATA  1 
+NZ_CP085873.1:c756969-75 (    3) TATATGCTAGTATATA  1 
+JBHMOJ010000001.1:11799- (    3) TATATGCTAGTATATA  1 
+NZ_CP097616.1:c584838-57 (    3) TATATGCTAGTATATA  1 
+JBHMMU010000003.1:284670 (    3) TATATGCTAGTATATA  1 
+JBLUWM010000012.1:36875- (    3) TATATGCTAGTATATA  1 
+NZ_LCTI01000020.1:1-4920 (    3) TATATAGCACTATATA  1 
+NZ_JAVSKG010000002.1:c41 (    3) TATATGCAATCATATA  1 
+JBHMPC010000003.1:207166 (    3) TATATGCAATCATATA  1 
+JBHMMD010000002.1:c11074 (    3) TATATGCAATCATATA  1 
+NZ_AEJP02000016.1:c15684 (    1) TATATTATATAATATT  1 
+BK015959.1:c49770-43564  (    3) CATATAGCACAATATA  1 
+BK033324.1:12443-18634   (    2) TATATTAATTAATATA  1 
+DAOHFP010000061.1:1-3713 (    3) TATATGTAATCATATA  1 
+NZ_CP097618.1:1139597-11 (    3) TATATGTAATCATATA  1 
+NZ_CP135196.1:c1216659-1 (    3) TATATGTAATCATATA  1 
+BK040625.1:c32823-27109  (    2) TATATTACATACTATA  1 
+NZ_CAUUFB010000027.1:1-4 (    2) GATATTATATAATATG  1 
+NC_002940.2:105611-11181 (    3) TATGTTATGTAACATA  1 
+BK014699.1:c12644-6441   (    1) GATATTAATTAATATA  1 
+BK034384.1:12335-16173   (   14) ATTATTGTACTATATC  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TATATTRTAYAATATA MEME-1 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 16 n= 1657 bayes= 4.59132 E= 6.6e-257 
+  -502   -324   -286    174 
+   117  -1274  -1296   -539 
+ -1313  -1274  -1296    181 
+   116  -1274   -345  -1250 
+ -1313  -1274   -444    180 
+  -150   -224     84     96 
+   -10    -33    166   -381 
+  -270   -107  -1308    161 
+    98  -1278   -128   -207 
+  -444    187    -54     53 
+    33    105   -245    -87 
+   117   -423  -1304  -1253 
+ -1316   -324  -1304    179 
+   118  -1282  -1304  -1253 
+  -602  -1282  -1304    180 
+   111   -265   -345   -439 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TATATTRTAYAATATA MEME-1 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 16 nsites= 74 E= 6.6e-257 
+ 0.013514  0.013514  0.020270  0.952703 
+ 0.993243  0.000000  0.000000  0.006757 
+ 0.000000  0.000000  0.000000  1.000000 
+ 0.986486  0.000000  0.013514  0.000000 
+ 0.000000  0.000000  0.006757  0.993243 
+ 0.155405  0.027027  0.263514  0.554054 
+ 0.412162  0.101351  0.466216  0.020270 
+ 0.067566  0.060809  0.000000  0.871620 
+ 0.871621  0.000000  0.060810  0.067567 
+ 0.020269  0.466215  0.101350  0.412161 
+ 0.554053  0.263513  0.027026  0.155404 
+ 0.993242  0.006756  0.000000  0.000000 
+ 0.000000  0.013513  0.000000  0.986485 
+ 0.999999  0.000000  0.000000  0.000000 
+ 0.006756  0.000000  0.000000  0.993242 
+ 0.952702  0.020269  0.013513  0.013513 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif TATATTRTAYAATATA MEME-1 regular expression
+--------------------------------------------------------------------------------
+TATAT[TG][GA]TA[CT][AC]ATATA
+--------------------------------------------------------------------------------
+
+
+
+
+Time  0.49 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+MOTIF YACMTMTTSAAKAKGTR MEME-2	width =  17  sites =  49  llr = 562  E-value = 4.9e-115
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif YACMTMTTSAAKAKGTR MEME-2 Description
+--------------------------------------------------------------------------------
+Simplified        A  :7:3:52::66:9:315
+pos.-specific     C  537515:3523:12:::
+probability       G  :::21:3253:515735
+matrix            T  513:9:66::25:3:7:
+
+         bits    3.0                  
+                 2.7                  
+                 2.4                  
+                 2.1                  
+Relative         1.8   *     *        
+Entropy          1.5   * *   *        
+(16.5 bits)      1.2 * * **  *  *  *  
+                 0.9 * **** **  ***** 
+                 0.6 *********  ******
+                 0.3 *****************
+                 0.0 -----------------
+
+Multilevel           CACCTATTGAAGAGGTA
+consensus            TCTA CGCCGCT TAGG
+sequence                              
+                                      
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif YACMTMTTSAAKAKGTR MEME-2 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name             Start   P-value                  Site     
+-------------             ----- ---------            -----------------
+BK033833.1:c33239-27036      19  5.85e-07 GUACUAUAUA CACAUAGCCAAGAGAUG           
+NZ_JBHRLI010000038.1:852     19  5.85e-07 GCAUAAUAUA CACAUAGCCAAGAGAUG           
+NZ_NRCV01000003.1:c16443     27  1.18e-06 UAAUauagAc ccCGUAAGCAAGAGGGA           
+NZ_NRCU01000001.1:c12515     27  1.18e-06 UAACauagAc ccCGUAAGCAAGAGGGA           
+NZ_AEWB02000040.1:32185-     27  1.18e-06 UAAUauacAc ccCGUAAGCAAGAGGGA           
+NZ_CABSSX010000006.1:1-5     26  1.18e-06 AUAAGauAgc ccCGUAAGCAAGAGGGA           
+BK043938.1:c7256-1062        27  1.18e-06 UAAUauAggc ccCGUAAGCAAGAGGGA           
+NZ_NRCJ01000012.1:c80061     27  1.18e-06 UAAUauagAc ccCGUAAGCAAGAGGGA           
+NZ_CAUUFB010000027.1:1-4     20  1.33e-06 AUAAUAUGCA cCCAUAGCCAAGAGAUA           
+BK039812.1:c5212-1           21  1.33e-06 AUAAUAUACA ccCAUAGCCAAGAGAUA           
+NZ_AEJM01000014.1:35314-     37  1.65e-06 uaauauuaac cACGUAAGCAAGAGGGA           
+NZ_AEJP02000016.1:c15684     20  1.65e-06 UAAUAUUAAu cACGUAAGCAAGAGGGA           
+BK049871.1:c3758-1           27  1.65e-06 UAAUauauac cACGUAAGCAAGAGGGA           
+NZ_CAKQUF010000015.1:271     27  1.65e-06 UAAUaugaac cACGUAAGCAAGAGGGA           
+NZ_JABKAI010000033.1:1-9     27  1.65e-06 UAAUauuaau cACGUAAGCAAGAGGGA           
+NZ_JABJZX010000031.1:c82     27  1.65e-06 UAAUauuaau cACGUAAGCAAGAGGGA           
+NZ_CP085091.1:c92937-867     27  1.65e-06 UAACauuaga cACGUAAGCAAGAGGGA           
+NC_013416.2:c2076484-207     27  1.65e-06 UAACauuaga cACGUAAGCAAGAGGGA           
+BK014699.1:c12644-6441       19  1.83e-06 UUAAUAUaUA CACAUAGCCAAGAGAUA           
+BK051728.1:c38704-33098      10  1.83e-06  UACUAUAUA CACAUAGCCAAGAGAUA           
+BK033324.1:12443-18634       20  1.83e-06 UUAAUAUACA cACAUAGCCAAGAGAUA           
+BK047857.1:12605-18811       19  1.83e-06 GCACAAUAUA CACAUAGCCAAGAGAUA           
+NZ_JABJYV010000013.1:366     21  1.83e-06 AUAAUAUACA cACAUAGCCAAGAGAUA           
+BK036971.1:23279-29470       21  1.83e-06 AUAAUAUACG cACAUAGCCAAGAGAUA           
+NZ_LCTI01000020.1:1-4920     19  1.83e-06 GCACUAUAUA CACAUAGCCAAGAGAUA           
+NZ_NRCS01000005.1:c75215     19  1.83e-06 GUACUAUAUA CACAUAGCCAAGAGAUA           
+NZ_NRCT01000005.1:c73922     19  1.83e-06 GUACUAUAUA CACAUAGCCAAGAGAUA           
+NZ_CALFOU010000059.1:170     19  1.83e-06 GUACUAUAUA CACAUAGCCAAGAGAUA           
+NZ_CAUQLS010000011.1:c33     19  1.83e-06 GUACUAUAUA CACAUAGCCAAGAGAUA           
+BK055255.1:c14477-8286       21  1.83e-06 AUAAUAUACA cACAUAGCCAAGAGAUA           
+JAWFHY010000001.1:224792     21  1.83e-06 AUAAUAUACA cACAUAGCCAAGAGAUA           
+NZ_CABTCR010000003.1:100     21  1.83e-06 AUAAUAUACA cACAUAGCCAAGAGAUA           
+BK040625.1:c32823-27109      26  2.76e-06 uAAUAUAAGa cACAUAAGCAAGAGGGA           
+OR148981.1:497-6688          21  4.07e-06 AUAAUAUACA uACAUAGCCAAGAGAUA           
+NZ_AFQP01000006.1:c6402-     19  4.90e-06 GCACAAUAUA CAUGUAGCCAAGAGAUA           
+BK015959.1:c49770-43564      19  1.45e-05 GCACAAUAUA CGCAUAGCCAAGAGAUA           
+BK034509.1:c4081-1           21  1.45e-05 AUAAUAUACA cGCAUAGCCAAGAGAUA           
+NZ_AEJP02000019.1:53044-     27  1.81e-05 UAAUauuaac cACGUAAGCAAGAGGAA           
+JAWERN010000077.1:3098-6     19  2.24e-05 GCACCAUAUA CACAUAGCCAAGAGAAA           
+NC_002940.2:105611-11181     22  3.36e-05 UAACAUACAa cACAUAGACAAGACGGA           
+VSDV01000022.1:1-3795        21  3.59e-05 AUAAUAUACG AcCAUAGCCAAGAGAUA           
+NZ_JAVSKG010000002.1:c41     19  4.60e-05 CAAUCAUAUA CACAGAUUGAAGGGAUA           
+JBHMPC010000003.1:207166     19  4.60e-05 CAAUCAUAUA CACAGAUUGAAGGGAUA           
+JBHMMD010000002.1:c11074     19  4.60e-05 CAAUCAUAUA CACAGAUUGAAGGGAUA           
+NZ_CP097618.1:1139597-11     19  4.60e-05 UAAUCAUAUA CACAGAUUGAAGGGAUA           
+NZ_CP135196.1:c1216659-1     19  4.60e-05 UAAUCAUAUA CACAGAUUGAAGGGAUA           
+NZ_NRCT01000001.1:294005     27  7.31e-05 UAAUauagAc ccCGUAAGCAAGAGGAC           
+SWJY01000010.1:56068-622     21  1.35e-04 AUAAUAUACA AuCAUAGCCAAGAGAUA           
+LFFN01000001.1:c49773-43     21  1.35e-04 AUAAUAUACA AuCAUAGCCAAGAGAUA           
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif YACMTMTTSAAKAKGTR MEME-2 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+BK033833.1:c33239-27036           5.8e-07  18_[+2]
+NZ_JBHRLI010000038.1:852          5.8e-07  18_[+2]
+NZ_NRCV01000003.1:c16443          1.2e-06  26_[+2]
+NZ_NRCU01000001.1:c12515          1.2e-06  26_[+2]
+NZ_AEWB02000040.1:32185-          1.2e-06  26_[+2]
+NZ_CABSSX010000006.1:1-5          1.2e-06  25_[+2]
+BK043938.1:c7256-1062             1.2e-06  26_[+2]
+NZ_NRCJ01000012.1:c80061          1.2e-06  26_[+2]
+NZ_CAUUFB010000027.1:1-4          1.3e-06  19_[+2]
+BK039812.1:c5212-1                1.3e-06  20_[+2]
+NZ_AEJM01000014.1:35314-          1.6e-06  36_[+2]
+NZ_AEJP02000016.1:c15684          1.6e-06  19_[+2]
+BK049871.1:c3758-1                1.6e-06  26_[+2]
+NZ_CAKQUF010000015.1:271          1.6e-06  26_[+2]
+NZ_JABKAI010000033.1:1-9          1.6e-06  26_[+2]
+NZ_JABJZX010000031.1:c82          1.6e-06  26_[+2]
+NZ_CP085091.1:c92937-867          1.6e-06  26_[+2]
+NC_013416.2:c2076484-207          1.6e-06  26_[+2]
+BK014699.1:c12644-6441            1.8e-06  18_[+2]
+BK051728.1:c38704-33098           1.8e-06  9_[+2]
+BK033324.1:12443-18634            1.8e-06  19_[+2]
+BK047857.1:12605-18811            1.8e-06  18_[+2]
+NZ_JABJYV010000013.1:366          1.8e-06  20_[+2]
+BK036971.1:23279-29470            1.8e-06  20_[+2]
+NZ_LCTI01000020.1:1-4920          1.8e-06  18_[+2]
+NZ_NRCS01000005.1:c75215          1.8e-06  18_[+2]
+NZ_NRCT01000005.1:c73922          1.8e-06  18_[+2]
+NZ_CALFOU010000059.1:170          1.8e-06  18_[+2]
+NZ_CAUQLS010000011.1:c33          1.8e-06  18_[+2]
+BK055255.1:c14477-8286            1.8e-06  20_[+2]
+JAWFHY010000001.1:224792          1.8e-06  20_[+2]
+NZ_CABTCR010000003.1:100          1.8e-06  20_[+2]
+BK040625.1:c32823-27109           2.8e-06  25_[+2]
+OR148981.1:497-6688               4.1e-06  20_[+2]
+NZ_AFQP01000006.1:c6402-          4.9e-06  18_[+2]
+BK015959.1:c49770-43564           1.4e-05  18_[+2]
+BK034509.1:c4081-1                1.4e-05  20_[+2]
+NZ_AEJP02000019.1:53044-          1.8e-05  26_[+2]
+JAWERN010000077.1:3098-6          2.2e-05  18_[+2]
+NC_002940.2:105611-11181          3.4e-05  21_[+2]
+VSDV01000022.1:1-3795             3.6e-05  20_[+2]
+NZ_JAVSKG010000002.1:c41          4.6e-05  18_[+2]
+JBHMPC010000003.1:207166          4.6e-05  18_[+2]
+JBHMMD010000002.1:c11074          4.6e-05  18_[+2]
+NZ_CP097618.1:1139597-11          4.6e-05  18_[+2]
+NZ_CP135196.1:c1216659-1          4.6e-05  18_[+2]
+NZ_NRCT01000001.1:294005          7.3e-05  26_[+2]
+SWJY01000010.1:56068-622          0.00013  20_[+2]
+LFFN01000001.1:c49773-43          0.00013  20_[+2]
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif YACMTMTTSAAKAKGTR MEME-2 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF YACMTMTTSAAKAKGTR width=17 seqs=49
+BK033833.1:c33239-27036  (   19) CACATAGCCAAGAGATG  1 
+NZ_JBHRLI010000038.1:852 (   19) CACATAGCCAAGAGATG  1 
+NZ_NRCV01000003.1:c16443 (   27) CCCGTAAGCAAGAGGGA  1 
+NZ_NRCU01000001.1:c12515 (   27) CCCGTAAGCAAGAGGGA  1 
+NZ_AEWB02000040.1:32185- (   27) CCCGTAAGCAAGAGGGA  1 
+NZ_CABSSX010000006.1:1-5 (   26) CCCGTAAGCAAGAGGGA  1 
+BK043938.1:c7256-1062    (   27) CCCGTAAGCAAGAGGGA  1 
+NZ_NRCJ01000012.1:c80061 (   27) CCCGTAAGCAAGAGGGA  1 
+NZ_CAUUFB010000027.1:1-4 (   20) CCCATAGCCAAGAGATA  1 
+BK039812.1:c5212-1       (   21) CCCATAGCCAAGAGATA  1 
+NZ_AEJM01000014.1:35314- (   37) CACGTAAGCAAGAGGGA  1 
+NZ_AEJP02000016.1:c15684 (   20) CACGTAAGCAAGAGGGA  1 
+BK049871.1:c3758-1       (   27) CACGTAAGCAAGAGGGA  1 
+NZ_CAKQUF010000015.1:271 (   27) CACGTAAGCAAGAGGGA  1 
+NZ_JABKAI010000033.1:1-9 (   27) CACGTAAGCAAGAGGGA  1 
+NZ_JABJZX010000031.1:c82 (   27) CACGTAAGCAAGAGGGA  1 
+NZ_CP085091.1:c92937-867 (   27) CACGTAAGCAAGAGGGA  1 
+NC_013416.2:c2076484-207 (   27) CACGTAAGCAAGAGGGA  1 
+BK014699.1:c12644-6441   (   19) CACATAGCCAAGAGATA  1 
+BK051728.1:c38704-33098  (   10) CACATAGCCAAGAGATA  1 
+BK033324.1:12443-18634   (   20) CACATAGCCAAGAGATA  1 
+BK047857.1:12605-18811   (   19) CACATAGCCAAGAGATA  1 
+NZ_JABJYV010000013.1:366 (   21) CACATAGCCAAGAGATA  1 
+BK036971.1:23279-29470   (   21) CACATAGCCAAGAGATA  1 
+NZ_LCTI01000020.1:1-4920 (   19) CACATAGCCAAGAGATA  1 
+NZ_NRCS01000005.1:c75215 (   19) CACATAGCCAAGAGATA  1 
+NZ_NRCT01000005.1:c73922 (   19) CACATAGCCAAGAGATA  1 
+NZ_CALFOU010000059.1:170 (   19) CACATAGCCAAGAGATA  1 
+NZ_CAUQLS010000011.1:c33 (   19) CACATAGCCAAGAGATA  1 
+BK055255.1:c14477-8286   (   21) CACATAGCCAAGAGATA  1 
+JAWFHY010000001.1:224792 (   21) CACATAGCCAAGAGATA  1 
+NZ_CABTCR010000003.1:100 (   21) CACATAGCCAAGAGATA  1 
+BK040625.1:c32823-27109  (   26) CACATAAGCAAGAGGGA  1 
+OR148981.1:497-6688      (   21) TACATAGCCAAGAGATA  1 
+NZ_AFQP01000006.1:c6402- (   19) CATGTAGCCAAGAGATA  1 
+BK015959.1:c49770-43564  (   19) CGCATAGCCAAGAGATA  1 
+BK034509.1:c4081-1       (   21) CGCATAGCCAAGAGATA  1 
+NZ_AEJP02000019.1:53044- (   27) CACGTAAGCAAGAGGAA  1 
+JAWERN010000077.1:3098-6 (   19) CACATAGCCAAGAGAAA  1 
+NC_002940.2:105611-11181 (   22) CACATAGACAAGACGGA  1 
+VSDV01000022.1:1-3795    (   21) ACCATAGCCAAGAGATA  1 
+NZ_JAVSKG010000002.1:c41 (   19) CACAGATTGAAGGGATA  1 
+JBHMPC010000003.1:207166 (   19) CACAGATTGAAGGGATA  1 
+JBHMMD010000002.1:c11074 (   19) CACAGATTGAAGGGATA  1 
+NZ_CP097618.1:1139597-11 (   19) CACAGATTGAAGGGATA  1 
+NZ_CP135196.1:c1216659-1 (   19) CACAGATTGAAGGGATA  1 
+NZ_NRCT01000001.1:294005 (   27) CCCGTAAGCAAGAGGAC  1 
+SWJY01000010.1:56068-622 (   21) ATCATAGCCAAGAGATA  1 
+LFFN01000001.1:c49773-43 (   21) ATCATAGCCAAGAGATA  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif YACMTMTTSAAKAKGTR MEME-2 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 17 n= 1582 bayes= 4.64007 E= 4.9e-115 
+  -384    191   -385     75 
+    59    106   -285   -248 
+ -1254    240  -1236     20 
+   -43    194     32  -1191 
+ -1254   -132   -153    166 
+    18    197  -1236  -1191 
+  -134  -1215     90     95 
+  -542    106     23     95 
+ -1257    197    176  -1192 
+    32     44     85   -479 
+    32    111  -1241    -71 
+ -1256  -1220    176     81 
+   103   -132   -153  -1193 
+ -1256     53    173     20 
+   -43  -1220    219  -1193 
+  -311   -264     85    122 
+    12   -364    170   -321 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif YACMTMTTSAAKAKGTR MEME-2 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 17 nsites= 49 E= 4.9e-115 
+ 0.030612  0.479592  0.010204  0.479592 
+ 0.663265  0.265306  0.020408  0.051020 
+ 0.000000  0.673469  0.000000  0.326531 
+ 0.326531  0.489796  0.183673  0.000000 
+ 0.000000  0.051020  0.051020  0.897959 
+ 0.500000  0.500000  0.000000  0.000000 
+ 0.173469  0.000000  0.275510  0.551020 
+ 0.010203  0.265305  0.173468  0.551019 
+ 0.000000  0.499999  0.500000  0.000000 
+ 0.551020  0.173469  0.265306  0.010204 
+ 0.551019  0.275509  0.000000  0.173468 
+ 0.000000  0.000000  0.499999  0.499999 
+ 0.897958  0.051019  0.051019  0.000000 
+ 0.000000  0.183672  0.489795  0.326530 
+ 0.326530  0.000000  0.673468  0.000000 
+ 0.051019  0.020407  0.265305  0.663264 
+ 0.479591  0.010203  0.479591  0.030611 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif YACMTMTTSAAKAKGTR MEME-2 regular expression
+--------------------------------------------------------------------------------
+[CT][AC][CT][CA]T[AC][TG][TC][GC][AG][AC][GT]A[GT][GA][TG][AG]
+--------------------------------------------------------------------------------
+
+
+
+
+Time  0.63 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+SUMMARY OF MOTIFS
+********************************************************************************
+
+--------------------------------------------------------------------------------
+	Combined block diagrams: non-overlapping sites with p-value < 0.0001
+--------------------------------------------------------------------------------
+SEQUENCE NAME            COMBINED P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+OR148981.1:497-6688              1.53e-08  2_[+1(3.67e-07)]_2_[+2(4.07e-06)]
+LFFN01000001.1:c49773-43         4.24e-07  2_[+1(3.67e-07)]_19
+SWJY01000010.1:56068-622         4.24e-07  2_[+1(3.67e-07)]_19
+BK034384.1:12335-16173           1.46e-06  28_[+2(5.85e-07)]
+NZ_CABTCR010000003.1:100         7.11e-09  2_[+1(3.67e-07)]_2_[+2(1.83e-06)]
+JAWFHY010000001.1:224792         7.11e-09  2_[+1(3.67e-07)]_2_[+2(1.83e-06)]
+BK055255.1:c14477-8286           7.11e-09  2_[+1(3.67e-07)]_2_[+2(1.83e-06)]
+NZ_CAUQLS010000011.1:c33         7.87e-10  2_[+1(4.48e-08)]_[+2(1.83e-06)]
+NZ_CALFOU010000059.1:170         7.87e-10  2_[+1(4.48e-08)]_[+2(1.83e-06)]
+NZ_NRCT01000005.1:c73922         7.87e-10  2_[+1(4.48e-08)]_[+2(1.83e-06)]
+NZ_NRCS01000005.1:c75215         7.87e-10  2_[+1(4.48e-08)]_[+2(1.83e-06)]
+VSDV01000022.1:1-3795            1.21e-07  2_[+1(3.67e-07)]_2_[+2(3.59e-05)]
+NZ_JBHRLI010000038.1:852         3.19e-09  2_[+1(6.06e-07)]_[+2(5.85e-07)]
+NZ_LCTI01000020.1:1-4920         3.56e-08  2_[+1(2.41e-06)]_[+2(1.83e-06)]
+BK033833.1:c33239-27036          2.62e-10  2_[+1(4.48e-08)]_[+2(5.85e-07)]
+BK036971.1:23279-29470           7.11e-09  2_[+1(3.67e-07)]_2_[+2(1.83e-06)]
+BK034509.1:c4081-1               5.11e-08  2_[+1(3.67e-07)]_2_[+2(1.45e-05)]
+NZ_JABJYV010000013.1:366         7.11e-09  2_[+1(3.67e-07)]_2_[+2(1.83e-06)]
+JAWERN010000077.1:3098-6         2.49e-08  2_[+1(1.35e-07)]_[+2(2.24e-05)]
+BK047857.1:12605-18811           1.82e-08  2_[+1(1.20e-06)]_[+2(1.83e-06)]
+BK033324.1:12443-18634           2.19e-07  1_[+1(1.47e-05)]_2_[+2(1.83e-06)]
+BK039812.1:c5212-1               5.21e-09  2_[+1(3.67e-07)]_2_[+2(1.33e-06)]
+NZ_CP135196.1:c1216659-1         4.46e-06  2_[+1(1.59e-05)]_[+2(4.60e-05)]
+NZ_CP097618.1:1139597-11         4.46e-06  2_[+1(1.59e-05)]_[+2(4.60e-05)]
+NC_013416.2:c2076484-207         1.03e-08  2_[+1(3.67e-07)]_8_[+2(1.65e-06)]
+NZ_CP085091.1:c92937-867         1.03e-08  2_[+1(3.67e-07)]_8_[+2(1.65e-06)]
+NZ_JABJZX010000031.1:c82         1.03e-08  2_[+1(3.67e-07)]_8_[+2(1.65e-06)]
+NZ_JABKAI010000033.1:1-9         1.03e-08  2_[+1(3.67e-07)]_8_[+2(1.65e-06)]
+NZ_CP187174.1:c1264031-1         1.94e-07  2_[+1(1.32e-08)]_15
+NZ_AEJP02000019.1:53044-         1.01e-07  2_[+1(3.67e-07)]_8_[+2(1.81e-05)]
+JBHMMD010000002.1:c11074         1.08e-06  2_[+1(3.49e-06)]_[+2(4.60e-05)]
+JBHMPC010000003.1:207166         1.08e-06  2_[+1(3.49e-06)]_[+2(4.60e-05)]
+NZ_CAKQUF010000015.1:271         4.24e-10  2_[+1(1.32e-08)]_8_[+2(1.65e-06)]
+NZ_NRCJ01000012.1:c80061         2.42e-08  2_[+1(1.25e-06)]_8_[+2(1.18e-06)]
+BK043938.1:c7256-1062            3.08e-10  2_[+1(1.32e-08)]_8_[+2(1.18e-06)]
+NZ_CABSSX010000006.1:1-5         2.87e-10  2_[+1(1.32e-08)]_7_[+2(1.18e-06)]
+NZ_AFQP01000006.1:c6402-         4.66e-08  2_[+1(1.20e-06)]_[+2(4.90e-06)]
+NZ_AEWB02000040.1:32185-         2.42e-08  2_[+1(1.25e-06)]_8_[+2(1.18e-06)]
+NZ_NRCU01000001.1:c12515         3.08e-10  2_[+1(1.32e-08)]_8_[+2(1.18e-06)]
+NZ_NRCV01000003.1:c16443         3.08e-10  2_[+1(1.32e-08)]_8_[+2(1.18e-06)]
+NZ_JAVSKG010000002.1:c41         1.08e-06  2_[+1(3.49e-06)]_[+2(4.60e-05)]
+DAOHFP010000061.1:1-3713         1.17e-04  2_[+1(1.59e-05)]_15
+NZ_CP082272.1:c300147-29         4.36e-07  1_[+1(4.02e-09)]_17
+NZ_JBEUYW010000004.1:234         4.36e-07  1_[+1(4.02e-09)]_17
+NZ_CP015567.1:c864937-85         4.36e-07  1_[+1(4.02e-09)]_17
+AFRS01000232.1:c539-1            4.36e-07  1_[+1(4.02e-09)]_17
+JBLUWM010000012.1:36875-         2.84e-04  2_[+1(1.89e-06)]_17
+JBHMMU010000003.1:284670         2.84e-04  2_[+1(1.89e-06)]_17
+NZ_JADMLK010000002.1:c10         1.00e-06  2_[+1(1.32e-08)]_20
+NZ_WUMP01000004.1:c93881         6.49e-06  1_[+1(7.08e-08)]_17
+NZ_JBEUXK010000003.1:c92         6.49e-06  1_[+1(7.08e-08)]_17
+NZ_JAMRYT010000005.1:c10         1.68e-05  1_[+1(7.08e-08)]_17
+JBLUWJ010000018.1:433-66         3.47e-05  2_[+1(3.67e-07)]_23
+DAOHAS010000037.1:1147-7         2.33e-07  1_[+1(4.02e-09)]_17
+NZ_NRCT01000001.1:294005         1.21e-06  2_[+1(1.25e-06)]_8_[+2(7.31e-05)]
+BK049871.1:c3758-1               1.03e-08  2_[+1(3.67e-07)]_8_[+2(1.65e-06)]
+NZ_AEJP02000016.1:c15684         1.07e-07  [+1(7.68e-06)]_3_[+2(1.65e-06)]
+NZ_AEJM01000014.1:35314-         1.86e-08  2_[+1(3.67e-07)]_18_[+2(1.65e-06)]
+NZ_CAUUFB010000027.1:1-4         3.01e-07  1_[+1(2.85e-05)]_2_[+2(1.33e-06)]
+DAOHBY010000026.1:1-1181         2.38e-07  1_[+1(4.02e-09)]_17
+DBHMBL010000010.1:c4542-         4.04e-07  1_[+1(4.02e-09)]_17
+JBHMPK010000014.1:c9805-         4.00e-05  2_[+1(3.67e-07)]_14
+NZ_AP025519.1:887026-893         4.00e-05  2_[+1(3.67e-07)]_14
+BK051728.1:c38704-33098          1.40e-04  9_[+2(1.83e-06)]
+NZ_CP187172.1:1182408-11         6.01e-06  1_[+1(7.08e-08)]_17
+BK040625.1:c32823-27109          7.37e-07  1_[+1(2.11e-05)]_8_[+2(2.76e-06)]
+NZ_CP097616.1:c584838-57         5.14e-05  2_[+1(1.89e-06)]_15
+JBHMLS010000007.1:c22496         2.72e-05  2_[+1(5.75e-07)]_17
+JBHMOJ010000001.1:11799-         5.14e-05  2_[+1(1.89e-06)]_15
+BK015959.1:c49770-43564          1.27e-06  2_[+1(1.33e-05)]_[+2(1.45e-05)]
+NZ_CP085873.1:c756969-75         1.58e-04  2_[+1(1.89e-06)]_26
+BK014699.1:c12644-6441           8.41e-07  [+1(6.76e-05)]_2_[+2(1.83e-06)]
+NZ_QQIB01000001.1:c49613         1.88e-05  2_[+1(1.35e-07)]_14
+NZ_CP085791.1:c236898-23         5.84e-05  2_[+1(3.67e-07)]_19
+NC_002940.2:105611-11181         1.69e-05  2_[+1(6.76e-05)]_3_[+2(3.36e-05)]
+--------------------------------------------------------------------------------
+
+********************************************************************************
+
+
+********************************************************************************
+Stopped because the next motif E-value > 1.00e-20.
+********************************************************************************
+
+CPU: maximilian-HP-ZBook
+
+********************************************************************************

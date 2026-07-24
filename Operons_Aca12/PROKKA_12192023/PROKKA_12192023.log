@@ -1,0 +1,1158 @@
+[11:59:21] This is prokka 1.14.6
+[11:59:21] Written by Torsten Seemann <torsten.seemann@gmail.com>
+[11:59:21] Homepage is https://github.com/tseemann/prokka
+[11:59:21] Local time is Tue Dec 19 11:59:21 2023
+[11:59:21] You are maximilian
+[11:59:21] Operating system is linux
+[11:59:21] You have BioPerl 1.7.8
+[11:59:21] System has 8 cores.
+[11:59:21] Will use maximum of 8 cores.
+[11:59:21] Annotating as >>> Bacteria <<<
+[11:59:21] Generating locus_tag from '/home/maximilian/PycharmProjects/CRISPR_ecrRNA/Aca_NZ/Aca12/Aca12_HMM_20/input.genome.op.opseq3p5p.fna' contents.
+[11:59:21] Setting --locustag MDFHDOPF from MD5 6df1d89fe49dd0085e1ffcc92e6e3cb9
+[11:59:21] Creating new output folder: PROKKA_12192023
+[11:59:21] Running: mkdir -p PROKKA_12192023
+[11:59:21] Using filename prefix: PROKKA_12192023.XXX
+[11:59:21] Setting HMMER_NCPU=1
+[11:59:21] Writing log to: PROKKA_12192023/PROKKA_12192023.log
+[11:59:21] Command: /home/maximilian/anaconda3/envs/prokka_env/bin/prokka /home/maximilian/PycharmProjects/CRISPR_ecrRNA/Aca_NZ/Aca12/Aca12_HMM_20/input.genome.op.opseq3p5p.fna
+[11:59:21] Appending to PATH: /home/maximilian/anaconda3/envs/prokka_env/bin
+[11:59:21] Looking for 'aragorn' - found /home/maximilian/anaconda3/envs/prokka_env/bin/aragorn
+[11:59:21] Determined aragorn version is 001002 from 'ARAGORN v1.2.41 Dean Laslett'
+[11:59:21] Looking for 'barrnap' - found /home/maximilian/anaconda3/envs/prokka_env/bin/barrnap
+[11:59:21] Determined barrnap version is 000009 from 'barrnap 0.9'
+[11:59:21] Looking for 'blastp' - found /home/maximilian/anaconda3/envs/prokka_env/bin/blastp
+[11:59:21] Determined blastp version is 002014 from 'blastp: 2.14.1+'
+[11:59:21] Looking for 'cmpress' - found /home/maximilian/anaconda3/envs/prokka_env/bin/cmpress
+[11:59:21] Determined cmpress version is 001001 from '# INFERNAL 1.1.4 (Dec 2020)'
+[11:59:21] Looking for 'cmscan' - found /home/maximilian/anaconda3/envs/prokka_env/bin/cmscan
+[11:59:21] Determined cmscan version is 001001 from '# INFERNAL 1.1.4 (Dec 2020)'
+[11:59:21] Looking for 'egrep' - found /usr/bin/egrep
+[11:59:21] Looking for 'find' - found /usr/bin/find
+[11:59:21] Looking for 'grep' - found /usr/bin/grep
+[11:59:21] Looking for 'hmmpress' - found /home/maximilian/anaconda3/envs/prokka_env/bin/hmmpress
+[11:59:21] Determined hmmpress version is 003003 from '# HMMER 3.3.2 (Nov 2020); http://hmmer.org/'
+[11:59:21] Looking for 'hmmscan' - found /home/maximilian/anaconda3/envs/prokka_env/bin/hmmscan
+[11:59:21] Determined hmmscan version is 003003 from '# HMMER 3.3.2 (Nov 2020); http://hmmer.org/'
+[11:59:21] Looking for 'java' - found /home/maximilian/anaconda3/envs/prokka_env/bin/java
+[11:59:21] Looking for 'makeblastdb' - found /home/maximilian/anaconda3/envs/prokka_env/bin/makeblastdb
+[11:59:21] Determined makeblastdb version is 002014 from 'makeblastdb: 2.14.1+'
+[11:59:21] Looking for 'minced' - found /home/maximilian/anaconda3/envs/prokka_env/bin/minced
+[11:59:21] Determined minced version is 004002 from 'minced 0.4.2'
+[11:59:21] Looking for 'parallel' - found /home/maximilian/anaconda3/envs/prokka_env/bin/parallel
+[11:59:21] Determined parallel version is 20230922 from 'GNU parallel 20230922'
+[11:59:21] Looking for 'prodigal' - found /home/maximilian/anaconda3/envs/prokka_env/bin/prodigal
+[11:59:21] Determined prodigal version is 002006 from 'Prodigal V2.6.3: February, 2016'
+[11:59:21] Looking for 'prokka-genbank_to_fasta_db' - found /home/maximilian/anaconda3/envs/prokka_env/bin/prokka-genbank_to_fasta_db
+[11:59:21] Looking for 'sed' - found /usr/bin/sed
+[11:59:21] Looking for 'tbl2asn' - found /home/maximilian/anaconda3/envs/prokka_env/bin/tbl2asn
+[11:59:21] Determined tbl2asn version is 025007 from 'tbl2asn 25.7   arguments:'
+[11:59:21] Using genetic code table 11.
+[11:59:21] Loading and checking input file: /home/maximilian/PycharmProjects/CRISPR_ecrRNA/Aca_NZ/Aca12/Aca12_HMM_20/input.genome.op.opseq3p5p.fna
+[11:59:21] Wrote 162 contigs totalling 660422 bp.
+[11:59:21] Predicting tRNAs and tmRNAs
+[11:59:21] Running: aragorn -l -gc11  -w PROKKA_12192023\/PROKKA_12192023\.fna
+[11:59:22] 1 tRNA-Ser [3002,3091] 36 (gga)
+[11:59:22] 1 tRNA-Ser [3129,3218] 36 (gga)
+[11:59:22] 1 tRNA-Ser [3427,3516] 36 (gga)
+[11:59:22] 1 tRNA-Ser [3191,3280] 36 (gga)
+[11:59:22] 1 tRNA-Arg [1173,1264] 33 (gcg)
+[11:59:22] Found 5 tRNAs
+[11:59:22] Predicting Ribosomal RNAs
+[11:59:22] Running Barrnap with 8 threads
+[11:59:22] Found 0 rRNAs
+[11:59:22] Skipping ncRNA search, enable with --rfam if desired.
+[11:59:22] Total of 5 tRNA + rRNA features
+[11:59:22] Searching for CRISPR repeats
+[11:59:22] Found 0 CRISPRs
+[11:59:22] Predicting coding sequences
+[11:59:22] Contigs total 660422 bp, so using single mode
+[11:59:22] Running: prodigal -i PROKKA_12192023\/PROKKA_12192023\.fna -c -m -g 11 -p single -f sco -q
+[11:59:22] Excluding CDS which overlaps existing RNA (tRNA) at Operon_1497:735..1721 on + strand
+[11:59:22] Found 1212 CDS
+[11:59:22] Connecting features back to sequences
+[11:59:22] Not using genus-specific database. Try --usegenus to enable it.
+[11:59:22] Annotating CDS, please be patient.
+[11:59:22] Will use 8 CPUs for similarity searching.
+[11:59:22] There are still 1212 unannotated CDS left (started with 1212)
+[11:59:22] Will use blast to search against /home/maximilian/anaconda3/envs/prokka_env/db/kingdom/Bacteria/IS with 8 CPUs
+[11:59:22] Running: cat PROKKA_12192023\/PROKKA_12192023\.IS\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 10753 --recstart '>' --pipe blastp -query - -db /home/maximilian/anaconda3/envs/prokka_env/db/kingdom/Bacteria/IS -evalue 1e-30 -qcov_hsp_perc 90 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > PROKKA_12192023\/PROKKA_12192023\.IS\.tmp\.159195\.blast 2> /dev/null
+[11:59:24] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.IS.tmp.159195.faa
+[11:59:24] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.IS.tmp.159195.blast
+[11:59:24] There are still 1209 unannotated CDS left (started with 1212)
+[11:59:24] Will use blast to search against /home/maximilian/anaconda3/envs/prokka_env/db/kingdom/Bacteria/AMR with 8 CPUs
+[11:59:24] Running: cat PROKKA_12192023\/PROKKA_12192023\.AMR\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 10734 --recstart '>' --pipe blastp -query - -db /home/maximilian/anaconda3/envs/prokka_env/db/kingdom/Bacteria/AMR -evalue 1e-300 -qcov_hsp_perc 90 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > PROKKA_12192023\/PROKKA_12192023\.AMR\.tmp\.159195\.blast 2> /dev/null
+[11:59:26] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.AMR.tmp.159195.faa
+[11:59:26] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.AMR.tmp.159195.blast
+[11:59:26] There are still 1209 unannotated CDS left (started with 1212)
+[11:59:26] Will use blast to search against /home/maximilian/anaconda3/envs/prokka_env/db/kingdom/Bacteria/sprot with 8 CPUs
+[11:59:26] Running: cat PROKKA_12192023\/PROKKA_12192023\.sprot\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 10734 --recstart '>' --pipe blastp -query - -db /home/maximilian/anaconda3/envs/prokka_env/db/kingdom/Bacteria/sprot -evalue 1e-09 -qcov_hsp_perc 80 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > PROKKA_12192023\/PROKKA_12192023\.sprot\.tmp\.159195\.blast 2> /dev/null
+[11:59:32] Modify product: Probable transcription repressor NiaR => putative transcription repressor NiaR
+[11:59:32] Modify product: Probable transcription repressor NiaR => putative transcription repressor NiaR
+[11:59:32] Modify product: Probable transcription repressor NiaR => putative transcription repressor NiaR
+[11:59:32] Cleaned 3 /product names
+[11:59:32] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.sprot.tmp.159195.faa
+[11:59:32] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.sprot.tmp.159195.blast
+[11:59:32] There are still 1172 unannotated CDS left (started with 1212)
+[11:59:32] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/1Aca.hmm with 8 CPUs
+[11:59:32] Running: cat PROKKA_12192023\/PROKKA_12192023\.1Aca\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 10031 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/1Aca.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.1Aca\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:32] Modify product:  => hypothetical protein
+[11:59:32] Modify product:  => hypothetical protein
+[11:59:33] Cleaned 2 /product names
+[11:59:33] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.1Aca.hmm.tmp.159195.faa
+[11:59:33] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.1Aca.hmm.tmp.159195.hmmer3
+[11:59:33] There are still 1170 unannotated CDS left (started with 1212)
+[11:59:33] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Aca12.hmm with 8 CPUs
+[11:59:33] Running: cat PROKKA_12192023\/PROKKA_12192023\.Aca12\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 10001 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Aca12.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Aca12\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Modify product:  => hypothetical protein
+[11:59:33] Cleaned 161 /product names
+[11:59:33] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Aca12.hmm.tmp.159195.faa
+[11:59:33] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Aca12.hmm.tmp.159195.hmmer3
+[11:59:33] There are still 1009 unannotated CDS left (started with 1212)
+[11:59:33] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Aca13.hmm with 8 CPUs
+[11:59:33] Running: cat PROKKA_12192023\/PROKKA_12192023\.Aca13\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8521 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Aca13.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Aca13\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:34] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Aca13.hmm.tmp.159195.faa
+[11:59:34] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Aca13.hmm.tmp.159195.hmmer3
+[11:59:34] There are still 1009 unannotated CDS left (started with 1212)
+[11:59:34] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/DUF1804.hmm with 8 CPUs
+[11:59:34] Running: cat PROKKA_12192023\/PROKKA_12192023\.DUF1804\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8521 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/DUF1804.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.DUF1804\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:34] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.DUF1804.hmm.tmp.159195.faa
+[11:59:34] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.DUF1804.hmm.tmp.159195.hmmer3
+[11:59:34] There are still 1009 unannotated CDS left (started with 1212)
+[11:59:34] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HAMAP.hmm with 8 CPUs
+[11:59:34] Running: cat PROKKA_12192023\/PROKKA_12192023\.HAMAP\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8521 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HAMAP.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HAMAP\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:41] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HAMAP.hmm.tmp.159195.faa
+[11:59:41] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HAMAP.hmm.tmp.159195.hmmer3
+[11:59:41] There are still 996 unannotated CDS left (started with 1212)
+[11:59:41] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_16.hmm with 8 CPUs
+[11:59:41] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_16\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_16.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_16\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:42] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_16.hmm.tmp.159195.faa
+[11:59:42] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_16.hmm.tmp.159195.hmmer3
+[11:59:42] There are still 996 unannotated CDS left (started with 1212)
+[11:59:42] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_20.hmm with 8 CPUs
+[11:59:42] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_20\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_20.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_20\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:42] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_20.hmm.tmp.159195.faa
+[11:59:42] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_20.hmm.tmp.159195.hmmer3
+[11:59:42] There are still 996 unannotated CDS left (started with 1212)
+[11:59:42] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_35.hmm with 8 CPUs
+[11:59:42] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_35\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_35.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_35\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:43] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_35.hmm.tmp.159195.faa
+[11:59:43] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_35.hmm.tmp.159195.hmmer3
+[11:59:43] There are still 996 unannotated CDS left (started with 1212)
+[11:59:43] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_micro.hmm with 8 CPUs
+[11:59:43] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_micro\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_micro.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_micro\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:43] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_micro.hmm.tmp.159195.faa
+[11:59:43] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_micro.hmm.tmp.159195.hmmer3
+[11:59:43] There are still 996 unannotated CDS left (started with 1212)
+[11:59:43] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_OrfB_IS605.hmm with 8 CPUs
+[11:59:43] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_OrfB_IS605\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_OrfB_IS605.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_OrfB_IS605\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:43] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_OrfB_IS605.hmm.tmp.159195.faa
+[11:59:43] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_OrfB_IS605.hmm.tmp.159195.hmmer3
+[11:59:44] There are still 996 unannotated CDS left (started with 1212)
+[11:59:44] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_ParB.hmm with 8 CPUs
+[11:59:44] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_ParB\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_ParB.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_ParB\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:44] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_ParB.hmm.tmp.159195.faa
+[11:59:44] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_ParB.hmm.tmp.159195.hmmer3
+[11:59:44] There are still 996 unannotated CDS left (started with 1212)
+[11:59:44] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_psq.hmm with 8 CPUs
+[11:59:44] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_psq\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_psq.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_psq\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:44] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_psq.hmm.tmp.159195.faa
+[11:59:44] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_psq.hmm.tmp.159195.hmmer3
+[11:59:45] There are still 996 unannotated CDS left (started with 1212)
+[11:59:45] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_SUN2.hmm with 8 CPUs
+[11:59:45] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_SUN2\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_SUN2.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_SUN2\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:45] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_SUN2.hmm.tmp.159195.faa
+[11:59:45] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_SUN2.hmm.tmp.159195.hmmer3
+[11:59:45] There are still 996 unannotated CDS left (started with 1212)
+[11:59:45] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_1.hmm with 8 CPUs
+[11:59:45] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_1\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_1.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_1\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:45] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_1.hmm.tmp.159195.faa
+[11:59:45] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_1.hmm.tmp.159195.hmmer3
+[11:59:45] There are still 996 unannotated CDS left (started with 1212)
+[11:59:45] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_1_2.hmm with 8 CPUs
+[11:59:45] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_1_2\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_1_2.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_1_2\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:46] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_1_2.hmm.tmp.159195.faa
+[11:59:46] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_1_2.hmm.tmp.159195.hmmer3
+[11:59:46] There are still 996 unannotated CDS left (started with 1212)
+[11:59:46] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_4.hmm with 8 CPUs
+[11:59:46] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_4\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_4.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_4\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:46] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_4.hmm.tmp.159195.faa
+[11:59:46] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_4.hmm.tmp.159195.hmmer3
+[11:59:46] There are still 996 unannotated CDS left (started with 1212)
+[11:59:46] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_IS1.hmm with 8 CPUs
+[11:59:46] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_IS1\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_IS1.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_IS1\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:47] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_IS1.hmm.tmp.159195.faa
+[11:59:47] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_IS1.hmm.tmp.159195.hmmer3
+[11:59:47] There are still 996 unannotated CDS left (started with 1212)
+[11:59:47] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_IS630.hmm with 8 CPUs
+[11:59:47] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_IS630\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_IS630.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_IS630\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:47] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_IS630.hmm.tmp.159195.faa
+[11:59:47] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_IS630.hmm.tmp.159195.hmmer3
+[11:59:47] There are still 996 unannotated CDS left (started with 1212)
+[11:59:47] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_ISL3.hmm with 8 CPUs
+[11:59:47] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_ISL3\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_ISL3.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_ISL3\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:47] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_ISL3.hmm.tmp.159195.faa
+[11:59:47] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_ISL3.hmm.tmp.159195.hmmer3
+[11:59:48] There are still 996 unannotated CDS left (started with 1212)
+[11:59:48] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_Mu_1.hmm with 8 CPUs
+[11:59:48] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_Mu_1\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_Mu_1.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_Mu_1\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:48] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_Mu_1.hmm.tmp.159195.faa
+[11:59:48] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_Mu_1.hmm.tmp.159195.hmmer3
+[11:59:48] There are still 996 unannotated CDS left (started with 1212)
+[11:59:48] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_Mu_2.hmm with 8 CPUs
+[11:59:48] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_Mu_2\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_Mu_2.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_Mu_2\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:48] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_Mu_2.hmm.tmp.159195.faa
+[11:59:48] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_Mu_2.hmm.tmp.159195.hmmer3
+[11:59:48] There are still 996 unannotated CDS left (started with 1212)
+[11:59:48] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_Tc3_1.hmm with 8 CPUs
+[11:59:48] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_Tc3_1\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_Tc3_1.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_Tc3_1\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:49] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_Tc3_1.hmm.tmp.159195.faa
+[11:59:49] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_Tc3_1.hmm.tmp.159195.hmmer3
+[11:59:49] There are still 996 unannotated CDS left (started with 1212)
+[11:59:49] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_Tc3_2.hmm with 8 CPUs
+[11:59:49] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_Tc3_2\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_Tc3_2.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_Tc3_2\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:49] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_Tc3_2.hmm.tmp.159195.faa
+[11:59:49] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_Tc3_2.hmm.tmp.159195.hmmer3
+[11:59:49] There are still 996 unannotated CDS left (started with 1212)
+[11:59:49] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_Tc5.hmm with 8 CPUs
+[11:59:49] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_Tc5\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_Tnp_Tc5.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_Tnp_Tc5\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:50] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_Tc5.hmm.tmp.159195.faa
+[11:59:50] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_Tnp_Tc5.hmm.tmp.159195.hmmer3
+[11:59:50] There are still 996 unannotated CDS left (started with 1212)
+[11:59:50] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_WhiA.hmm with 8 CPUs
+[11:59:50] Running: cat PROKKA_12192023\/PROKKA_12192023\.HTH_WhiA\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HTH_WhiA.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HTH_WhiA\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:50] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_WhiA.hmm.tmp.159195.faa
+[11:59:50] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HTH_WhiA.hmm.tmp.159195.hmmer3
+[11:59:50] There are still 996 unannotated CDS left (started with 1212)
+[11:59:50] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HxlR.hmm with 8 CPUs
+[11:59:50] Running: cat PROKKA_12192023\/PROKKA_12192023\.HxlR\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/HxlR.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.HxlR\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:50] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HxlR.hmm.tmp.159195.faa
+[11:59:50] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.HxlR.hmm.tmp.159195.hmmer3
+[11:59:51] There are still 996 unannotated CDS left (started with 1212)
+[11:59:51] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/IBD.hmm with 8 CPUs
+[11:59:51] Running: cat PROKKA_12192023\/PROKKA_12192023\.IBD\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/IBD.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.IBD\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:51] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.IBD.hmm.tmp.159195.faa
+[11:59:51] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.IBD.hmm.tmp.159195.hmmer3
+[11:59:51] There are still 996 unannotated CDS left (started with 1212)
+[11:59:51] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/IF2_N.hmm with 8 CPUs
+[11:59:51] Running: cat PROKKA_12192023\/PROKKA_12192023\.IF2_N\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/IF2_N.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.IF2_N\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:51] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.IF2_N.hmm.tmp.159195.faa
+[11:59:51] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.IF2_N.hmm.tmp.159195.hmmer3
+[11:59:52] There are still 996 unannotated CDS left (started with 1212)
+[11:59:52] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/IRF.hmm with 8 CPUs
+[11:59:52] Running: cat PROKKA_12192023\/PROKKA_12192023\.IRF\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/IRF.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.IRF\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:52] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.IRF.hmm.tmp.159195.faa
+[11:59:52] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.IRF.hmm.tmp.159195.hmmer3
+[11:59:52] There are still 996 unannotated CDS left (started with 1212)
+[11:59:52] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/KicB.hmm with 8 CPUs
+[11:59:52] Running: cat PROKKA_12192023\/PROKKA_12192023\.KicB\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/KicB.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.KicB\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:52] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.KicB.hmm.tmp.159195.faa
+[11:59:52] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.KicB.hmm.tmp.159195.hmmer3
+[11:59:52] There are still 996 unannotated CDS left (started with 1212)
+[11:59:52] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/KilA-N.hmm with 8 CPUs
+[11:59:52] Running: cat PROKKA_12192023\/PROKKA_12192023\.KilA\-N\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/KilA-N.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.KilA\-N\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:53] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.KilA-N.hmm.tmp.159195.faa
+[11:59:53] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.KilA-N.hmm.tmp.159195.hmmer3
+[11:59:53] There are still 996 unannotated CDS left (started with 1212)
+[11:59:53] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Kin17_mid.hmm with 8 CPUs
+[11:59:53] Running: cat PROKKA_12192023\/PROKKA_12192023\.Kin17_mid\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Kin17_mid.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Kin17_mid\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:53] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Kin17_mid.hmm.tmp.159195.faa
+[11:59:53] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Kin17_mid.hmm.tmp.159195.hmmer3
+[11:59:53] There are still 996 unannotated CDS left (started with 1212)
+[11:59:53] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/KORA.hmm with 8 CPUs
+[11:59:53] Running: cat PROKKA_12192023\/PROKKA_12192023\.KORA\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/KORA.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.KORA\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:54] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.KORA.hmm.tmp.159195.faa
+[11:59:54] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.KORA.hmm.tmp.159195.hmmer3
+[11:59:54] There are still 996 unannotated CDS left (started with 1212)
+[11:59:54] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/KorB.hmm with 8 CPUs
+[11:59:54] Running: cat PROKKA_12192023\/PROKKA_12192023\.KorB\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/KorB.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.KorB\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:54] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.KorB.hmm.tmp.159195.faa
+[11:59:54] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.KorB.hmm.tmp.159195.hmmer3
+[11:59:54] There are still 996 unannotated CDS left (started with 1212)
+[11:59:54] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/La.hmm with 8 CPUs
+[11:59:54] Running: cat PROKKA_12192023\/PROKKA_12192023\.La\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/La.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.La\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:55] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.La.hmm.tmp.159195.faa
+[11:59:55] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.La.hmm.tmp.159195.hmmer3
+[11:59:55] There are still 996 unannotated CDS left (started with 1212)
+[11:59:55] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/LacI.hmm with 8 CPUs
+[11:59:55] Running: cat PROKKA_12192023\/PROKKA_12192023\.LacI\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/LacI.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.LacI\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:55] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.LacI.hmm.tmp.159195.faa
+[11:59:55] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.LacI.hmm.tmp.159195.hmmer3
+[11:59:55] There are still 996 unannotated CDS left (started with 1212)
+[11:59:55] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/LexA_DNA_bind.hmm with 8 CPUs
+[11:59:55] Running: cat PROKKA_12192023\/PROKKA_12192023\.LexA_DNA_bind\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/LexA_DNA_bind.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.LexA_DNA_bind\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:55] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.LexA_DNA_bind.hmm.tmp.159195.faa
+[11:59:55] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.LexA_DNA_bind.hmm.tmp.159195.hmmer3
+[11:59:56] There are still 996 unannotated CDS left (started with 1212)
+[11:59:56] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Linker_histone.hmm with 8 CPUs
+[11:59:56] Running: cat PROKKA_12192023\/PROKKA_12192023\.Linker_histone\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Linker_histone.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Linker_histone\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:56] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Linker_histone.hmm.tmp.159195.faa
+[11:59:56] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Linker_histone.hmm.tmp.159195.hmmer3
+[11:59:56] There are still 996 unannotated CDS left (started with 1212)
+[11:59:56] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/LZ_Tnp_IS481.hmm with 8 CPUs
+[11:59:56] Running: cat PROKKA_12192023\/PROKKA_12192023\.LZ_Tnp_IS481\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/LZ_Tnp_IS481.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.LZ_Tnp_IS481\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:56] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.LZ_Tnp_IS481.hmm.tmp.159195.faa
+[11:59:56] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.LZ_Tnp_IS481.hmm.tmp.159195.hmmer3
+[11:59:57] There are still 996 unannotated CDS left (started with 1212)
+[11:59:57] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MADF_DNA_bdg.hmm with 8 CPUs
+[11:59:57] Running: cat PROKKA_12192023\/PROKKA_12192023\.MADF_DNA_bdg\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MADF_DNA_bdg.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.MADF_DNA_bdg\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:57] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MADF_DNA_bdg.hmm.tmp.159195.faa
+[11:59:57] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MADF_DNA_bdg.hmm.tmp.159195.hmmer3
+[11:59:57] There are still 996 unannotated CDS left (started with 1212)
+[11:59:57] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MAGE.hmm with 8 CPUs
+[11:59:57] Running: cat PROKKA_12192023\/PROKKA_12192023\.MAGE\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MAGE.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.MAGE\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:57] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MAGE.hmm.tmp.159195.faa
+[11:59:57] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MAGE.hmm.tmp.159195.hmmer3
+[11:59:57] There are still 996 unannotated CDS left (started with 1212)
+[11:59:57] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MarR.hmm with 8 CPUs
+[11:59:57] Running: cat PROKKA_12192023\/PROKKA_12192023\.MarR\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MarR.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.MarR\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:58] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MarR.hmm.tmp.159195.faa
+[11:59:58] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MarR.hmm.tmp.159195.hmmer3
+[11:59:58] There are still 996 unannotated CDS left (started with 1212)
+[11:59:58] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MarR_2.hmm with 8 CPUs
+[11:59:58] Running: cat PROKKA_12192023\/PROKKA_12192023\.MarR_2\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MarR_2.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.MarR_2\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:58] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MarR_2.hmm.tmp.159195.faa
+[11:59:58] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MarR_2.hmm.tmp.159195.hmmer3
+[11:59:58] There are still 996 unannotated CDS left (started with 1212)
+[11:59:58] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MerR-DNA-bind.hmm with 8 CPUs
+[11:59:58] Running: cat PROKKA_12192023\/PROKKA_12192023\.MerR\-DNA\-bind\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MerR-DNA-bind.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.MerR\-DNA\-bind\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:58] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MerR-DNA-bind.hmm.tmp.159195.faa
+[11:59:58] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MerR-DNA-bind.hmm.tmp.159195.hmmer3
+[11:59:59] There are still 996 unannotated CDS left (started with 1212)
+[11:59:59] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MerR.hmm with 8 CPUs
+[11:59:59] Running: cat PROKKA_12192023\/PROKKA_12192023\.MerR\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MerR.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.MerR\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:59] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MerR.hmm.tmp.159195.faa
+[11:59:59] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MerR.hmm.tmp.159195.hmmer3
+[11:59:59] There are still 996 unannotated CDS left (started with 1212)
+[11:59:59] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MerR_1.hmm with 8 CPUs
+[11:59:59] Running: cat PROKKA_12192023\/PROKKA_12192023\.MerR_1\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MerR_1.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.MerR_1\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[11:59:59] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MerR_1.hmm.tmp.159195.faa
+[11:59:59] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MerR_1.hmm.tmp.159195.hmmer3
+[11:59:59] There are still 996 unannotated CDS left (started with 1212)
+[11:59:59] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MerR_2.hmm with 8 CPUs
+[11:59:59] Running: cat PROKKA_12192023\/PROKKA_12192023\.MerR_2\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MerR_2.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.MerR_2\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:00] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MerR_2.hmm.tmp.159195.faa
+[12:00:00] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MerR_2.hmm.tmp.159195.hmmer3
+[12:00:00] There are still 996 unannotated CDS left (started with 1212)
+[12:00:00] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Mga.hmm with 8 CPUs
+[12:00:00] Running: cat PROKKA_12192023\/PROKKA_12192023\.Mga\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Mga.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Mga\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:00] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Mga.hmm.tmp.159195.faa
+[12:00:00] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Mga.hmm.tmp.159195.hmmer3
+[12:00:00] There are still 996 unannotated CDS left (started with 1212)
+[12:00:00] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Mnd1.hmm with 8 CPUs
+[12:00:00] Running: cat PROKKA_12192023\/PROKKA_12192023\.Mnd1\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Mnd1.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Mnd1\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:00] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Mnd1.hmm.tmp.159195.faa
+[12:00:00] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Mnd1.hmm.tmp.159195.hmmer3
+[12:00:00] There are still 996 unannotated CDS left (started with 1212)
+[12:00:00] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MogR_DNAbind.hmm with 8 CPUs
+[12:00:00] Running: cat PROKKA_12192023\/PROKKA_12192023\.MogR_DNAbind\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MogR_DNAbind.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.MogR_DNAbind\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:01] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MogR_DNAbind.hmm.tmp.159195.faa
+[12:00:01] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MogR_DNAbind.hmm.tmp.159195.hmmer3
+[12:00:01] There are still 996 unannotated CDS left (started with 1212)
+[12:00:01] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Mor.hmm with 8 CPUs
+[12:00:01] Running: cat PROKKA_12192023\/PROKKA_12192023\.Mor\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Mor.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Mor\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:01] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Mor.hmm.tmp.159195.faa
+[12:00:01] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Mor.hmm.tmp.159195.hmmer3
+[12:00:01] There are still 996 unannotated CDS left (started with 1212)
+[12:00:01] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MotA_activ.hmm with 8 CPUs
+[12:00:01] Running: cat PROKKA_12192023\/PROKKA_12192023\.MotA_activ\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MotA_activ.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.MotA_activ\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:01] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MotA_activ.hmm.tmp.159195.faa
+[12:00:01] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MotA_activ.hmm.tmp.159195.hmmer3
+[12:00:01] There are still 996 unannotated CDS left (started with 1212)
+[12:00:01] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MqsA_antitoxin.hmm with 8 CPUs
+[12:00:01] Running: cat PROKKA_12192023\/PROKKA_12192023\.MqsA_antitoxin\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MqsA_antitoxin.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.MqsA_antitoxin\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:02] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MqsA_antitoxin.hmm.tmp.159195.faa
+[12:00:02] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MqsA_antitoxin.hmm.tmp.159195.hmmer3
+[12:00:02] There are still 996 unannotated CDS left (started with 1212)
+[12:00:02] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MRP-L20.hmm with 8 CPUs
+[12:00:02] Running: cat PROKKA_12192023\/PROKKA_12192023\.MRP\-L20\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MRP-L20.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.MRP\-L20\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:02] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MRP-L20.hmm.tmp.159195.faa
+[12:00:02] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MRP-L20.hmm.tmp.159195.hmmer3
+[12:00:02] There are still 996 unannotated CDS left (started with 1212)
+[12:00:02] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MukE.hmm with 8 CPUs
+[12:00:02] Running: cat PROKKA_12192023\/PROKKA_12192023\.MukE\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/MukE.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.MukE\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:02] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MukE.hmm.tmp.159195.faa
+[12:00:02] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.MukE.hmm.tmp.159195.hmmer3
+[12:00:03] There are still 996 unannotated CDS left (started with 1212)
+[12:00:03] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Myb_DNA-bind_2.hmm with 8 CPUs
+[12:00:03] Running: cat PROKKA_12192023\/PROKKA_12192023\.Myb_DNA\-bind_2\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Myb_DNA-bind_2.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Myb_DNA\-bind_2\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:03] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Myb_DNA-bind_2.hmm.tmp.159195.faa
+[12:00:03] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Myb_DNA-bind_2.hmm.tmp.159195.hmmer3
+[12:00:03] There are still 996 unannotated CDS left (started with 1212)
+[12:00:03] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Myb_DNA-bind_3.hmm with 8 CPUs
+[12:00:03] Running: cat PROKKA_12192023\/PROKKA_12192023\.Myb_DNA\-bind_3\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Myb_DNA-bind_3.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Myb_DNA\-bind_3\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:03] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Myb_DNA-bind_3.hmm.tmp.159195.faa
+[12:00:03] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Myb_DNA-bind_3.hmm.tmp.159195.hmmer3
+[12:00:03] There are still 996 unannotated CDS left (started with 1212)
+[12:00:03] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Myb_DNA-bind_4.hmm with 8 CPUs
+[12:00:03] Running: cat PROKKA_12192023\/PROKKA_12192023\.Myb_DNA\-bind_4\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Myb_DNA-bind_4.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Myb_DNA\-bind_4\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:03] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Myb_DNA-bind_4.hmm.tmp.159195.faa
+[12:00:03] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Myb_DNA-bind_4.hmm.tmp.159195.hmmer3
+[12:00:04] There are still 996 unannotated CDS left (started with 1212)
+[12:00:04] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Myb_DNA-bind_5.hmm with 8 CPUs
+[12:00:04] Running: cat PROKKA_12192023\/PROKKA_12192023\.Myb_DNA\-bind_5\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Myb_DNA-bind_5.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Myb_DNA\-bind_5\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:04] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Myb_DNA-bind_5.hmm.tmp.159195.faa
+[12:00:04] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Myb_DNA-bind_5.hmm.tmp.159195.hmmer3
+[12:00:04] There are still 996 unannotated CDS left (started with 1212)
+[12:00:04] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Myb_DNA-bind_6.hmm with 8 CPUs
+[12:00:04] Running: cat PROKKA_12192023\/PROKKA_12192023\.Myb_DNA\-bind_6\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Myb_DNA-bind_6.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Myb_DNA\-bind_6\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:04] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Myb_DNA-bind_6.hmm.tmp.159195.faa
+[12:00:04] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Myb_DNA-bind_6.hmm.tmp.159195.hmmer3
+[12:00:04] There are still 996 unannotated CDS left (started with 1212)
+[12:00:04] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Myb_DNA-bind_7.hmm with 8 CPUs
+[12:00:04] Running: cat PROKKA_12192023\/PROKKA_12192023\.Myb_DNA\-bind_7\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Myb_DNA-bind_7.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Myb_DNA\-bind_7\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:05] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Myb_DNA-bind_7.hmm.tmp.159195.faa
+[12:00:05] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Myb_DNA-bind_7.hmm.tmp.159195.hmmer3
+[12:00:05] There are still 996 unannotated CDS left (started with 1212)
+[12:00:05] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Myb_DNA-binding.hmm with 8 CPUs
+[12:00:05] Running: cat PROKKA_12192023\/PROKKA_12192023\.Myb_DNA\-binding\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Myb_DNA-binding.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Myb_DNA\-binding\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:05] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Myb_DNA-binding.hmm.tmp.159195.faa
+[12:00:05] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Myb_DNA-binding.hmm.tmp.159195.hmmer3
+[12:00:05] There are still 996 unannotated CDS left (started with 1212)
+[12:00:05] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Neugrin.hmm with 8 CPUs
+[12:00:05] Running: cat PROKKA_12192023\/PROKKA_12192023\.Neugrin\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Neugrin.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Neugrin\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:05] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Neugrin.hmm.tmp.159195.faa
+[12:00:05] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Neugrin.hmm.tmp.159195.hmmer3
+[12:00:05] There are still 996 unannotated CDS left (started with 1212)
+[12:00:05] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/NFRKB_winged.hmm with 8 CPUs
+[12:00:05] Running: cat PROKKA_12192023\/PROKKA_12192023\.NFRKB_winged\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/NFRKB_winged.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.NFRKB_winged\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:06] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.NFRKB_winged.hmm.tmp.159195.faa
+[12:00:06] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.NFRKB_winged.hmm.tmp.159195.hmmer3
+[12:00:06] There are still 996 unannotated CDS left (started with 1212)
+[12:00:06] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/NOD2_WH.hmm with 8 CPUs
+[12:00:06] Running: cat PROKKA_12192023\/PROKKA_12192023\.NOD2_WH\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/NOD2_WH.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.NOD2_WH\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:06] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.NOD2_WH.hmm.tmp.159195.faa
+[12:00:06] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.NOD2_WH.hmm.tmp.159195.hmmer3
+[12:00:06] There are still 996 unannotated CDS left (started with 1212)
+[12:00:06] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/NUMOD1.hmm with 8 CPUs
+[12:00:06] Running: cat PROKKA_12192023\/PROKKA_12192023\.NUMOD1\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/NUMOD1.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.NUMOD1\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:06] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.NUMOD1.hmm.tmp.159195.faa
+[12:00:06] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.NUMOD1.hmm.tmp.159195.hmmer3
+[12:00:06] There are still 996 unannotated CDS left (started with 1212)
+[12:00:06] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/ORC_WH_C.hmm with 8 CPUs
+[12:00:06] Running: cat PROKKA_12192023\/PROKKA_12192023\.ORC_WH_C\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/ORC_WH_C.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.ORC_WH_C\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:07] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.ORC_WH_C.hmm.tmp.159195.faa
+[12:00:07] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.ORC_WH_C.hmm.tmp.159195.hmmer3
+[12:00:07] There are still 996 unannotated CDS left (started with 1212)
+[12:00:07] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/OST-HTH.hmm with 8 CPUs
+[12:00:07] Running: cat PROKKA_12192023\/PROKKA_12192023\.OST\-HTH\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/OST-HTH.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.OST\-HTH\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:07] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.OST-HTH.hmm.tmp.159195.faa
+[12:00:07] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.OST-HTH.hmm.tmp.159195.hmmer3
+[12:00:07] There are still 996 unannotated CDS left (started with 1212)
+[12:00:07] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/P22_Cro.hmm with 8 CPUs
+[12:00:07] Running: cat PROKKA_12192023\/PROKKA_12192023\.P22_Cro\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/P22_Cro.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.P22_Cro\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:07] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.P22_Cro.hmm.tmp.159195.faa
+[12:00:07] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.P22_Cro.hmm.tmp.159195.hmmer3
+[12:00:08] There are still 996 unannotated CDS left (started with 1212)
+[12:00:08] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PaaX.hmm with 8 CPUs
+[12:00:08] Running: cat PROKKA_12192023\/PROKKA_12192023\.PaaX\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PaaX.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.PaaX\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:08] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PaaX.hmm.tmp.159195.faa
+[12:00:08] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PaaX.hmm.tmp.159195.hmmer3
+[12:00:08] There are still 996 unannotated CDS left (started with 1212)
+[12:00:08] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PadR.hmm with 8 CPUs
+[12:00:08] Running: cat PROKKA_12192023\/PROKKA_12192023\.PadR\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PadR.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.PadR\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:08] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PadR.hmm.tmp.159195.faa
+[12:00:08] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PadR.hmm.tmp.159195.hmmer3
+[12:00:08] There are still 996 unannotated CDS left (started with 1212)
+[12:00:08] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PapB.hmm with 8 CPUs
+[12:00:08] Running: cat PROKKA_12192023\/PROKKA_12192023\.PapB\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PapB.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.PapB\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:09] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PapB.hmm.tmp.159195.faa
+[12:00:09] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PapB.hmm.tmp.159195.hmmer3
+[12:00:09] There are still 996 unannotated CDS left (started with 1212)
+[12:00:09] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PAX.hmm with 8 CPUs
+[12:00:09] Running: cat PROKKA_12192023\/PROKKA_12192023\.PAX\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PAX.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.PAX\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:09] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PAX.hmm.tmp.159195.faa
+[12:00:09] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PAX.hmm.tmp.159195.hmmer3
+[12:00:09] There are still 996 unannotated CDS left (started with 1212)
+[12:00:09] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PCI.hmm with 8 CPUs
+[12:00:09] Running: cat PROKKA_12192023\/PROKKA_12192023\.PCI\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PCI.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.PCI\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:09] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PCI.hmm.tmp.159195.faa
+[12:00:09] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PCI.hmm.tmp.159195.hmmer3
+[12:00:09] There are still 996 unannotated CDS left (started with 1212)
+[12:00:09] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Penicillinase_R.hmm with 8 CPUs
+[12:00:09] Running: cat PROKKA_12192023\/PROKKA_12192023\.Penicillinase_R\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Penicillinase_R.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Penicillinase_R\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:10] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Penicillinase_R.hmm.tmp.159195.faa
+[12:00:10] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Penicillinase_R.hmm.tmp.159195.hmmer3
+[12:00:10] There are still 996 unannotated CDS left (started with 1212)
+[12:00:10] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_AlpA.hmm with 8 CPUs
+[12:00:10] Running: cat PROKKA_12192023\/PROKKA_12192023\.Phage_AlpA\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_AlpA.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Phage_AlpA\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:10] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_AlpA.hmm.tmp.159195.faa
+[12:00:10] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_AlpA.hmm.tmp.159195.hmmer3
+[12:00:10] There are still 996 unannotated CDS left (started with 1212)
+[12:00:10] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_antitermQ.hmm with 8 CPUs
+[12:00:10] Running: cat PROKKA_12192023\/PROKKA_12192023\.Phage_antitermQ\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_antitermQ.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Phage_antitermQ\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:10] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_antitermQ.hmm.tmp.159195.faa
+[12:00:10] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_antitermQ.hmm.tmp.159195.hmmer3
+[12:00:11] There are still 996 unannotated CDS left (started with 1212)
+[12:00:11] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_CI_repr.hmm with 8 CPUs
+[12:00:11] Running: cat PROKKA_12192023\/PROKKA_12192023\.Phage_CI_repr\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_CI_repr.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Phage_CI_repr\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:11] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_CI_repr.hmm.tmp.159195.faa
+[12:00:11] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_CI_repr.hmm.tmp.159195.hmmer3
+[12:00:11] There are still 996 unannotated CDS left (started with 1212)
+[12:00:11] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_CII.hmm with 8 CPUs
+[12:00:11] Running: cat PROKKA_12192023\/PROKKA_12192023\.Phage_CII\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_CII.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Phage_CII\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:11] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_CII.hmm.tmp.159195.faa
+[12:00:11] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_CII.hmm.tmp.159195.hmmer3
+[12:00:11] There are still 996 unannotated CDS left (started with 1212)
+[12:00:11] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_NinH.hmm with 8 CPUs
+[12:00:11] Running: cat PROKKA_12192023\/PROKKA_12192023\.Phage_NinH\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_NinH.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Phage_NinH\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:12] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_NinH.hmm.tmp.159195.faa
+[12:00:12] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_NinH.hmm.tmp.159195.hmmer3
+[12:00:12] There are still 996 unannotated CDS left (started with 1212)
+[12:00:12] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_Nu1.hmm with 8 CPUs
+[12:00:12] Running: cat PROKKA_12192023\/PROKKA_12192023\.Phage_Nu1\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_Nu1.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Phage_Nu1\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:12] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_Nu1.hmm.tmp.159195.faa
+[12:00:12] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_Nu1.hmm.tmp.159195.hmmer3
+[12:00:12] There are still 996 unannotated CDS left (started with 1212)
+[12:00:12] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_rep_O.hmm with 8 CPUs
+[12:00:12] Running: cat PROKKA_12192023\/PROKKA_12192023\.Phage_rep_O\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_rep_O.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Phage_rep_O\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:12] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_rep_O.hmm.tmp.159195.faa
+[12:00:12] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_rep_O.hmm.tmp.159195.hmmer3
+[12:00:12] There are still 996 unannotated CDS left (started with 1212)
+[12:00:12] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_rep_org_N.hmm with 8 CPUs
+[12:00:12] Running: cat PROKKA_12192023\/PROKKA_12192023\.Phage_rep_org_N\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_rep_org_N.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Phage_rep_org_N\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:13] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_rep_org_N.hmm.tmp.159195.faa
+[12:00:13] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_rep_org_N.hmm.tmp.159195.hmmer3
+[12:00:13] There are still 996 unannotated CDS left (started with 1212)
+[12:00:13] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_terminase.hmm with 8 CPUs
+[12:00:13] Running: cat PROKKA_12192023\/PROKKA_12192023\.Phage_terminase\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Phage_terminase.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Phage_terminase\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:13] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_terminase.hmm.tmp.159195.faa
+[12:00:13] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Phage_terminase.hmm.tmp.159195.hmmer3
+[12:00:13] There are still 996 unannotated CDS left (started with 1212)
+[12:00:13] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PheRS_DBD1.hmm with 8 CPUs
+[12:00:13] Running: cat PROKKA_12192023\/PROKKA_12192023\.PheRS_DBD1\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PheRS_DBD1.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.PheRS_DBD1\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:13] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PheRS_DBD1.hmm.tmp.159195.faa
+[12:00:13] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PheRS_DBD1.hmm.tmp.159195.hmmer3
+[12:00:13] There are still 996 unannotated CDS left (started with 1212)
+[12:00:13] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PheRS_DBD2.hmm with 8 CPUs
+[12:00:13] Running: cat PROKKA_12192023\/PROKKA_12192023\.PheRS_DBD2\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PheRS_DBD2.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.PheRS_DBD2\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:14] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PheRS_DBD2.hmm.tmp.159195.faa
+[12:00:14] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PheRS_DBD2.hmm.tmp.159195.hmmer3
+[12:00:14] There are still 996 unannotated CDS left (started with 1212)
+[12:00:14] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PheRS_DBD3.hmm with 8 CPUs
+[12:00:14] Running: cat PROKKA_12192023\/PROKKA_12192023\.PheRS_DBD3\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PheRS_DBD3.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.PheRS_DBD3\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:14] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PheRS_DBD3.hmm.tmp.159195.faa
+[12:00:14] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PheRS_DBD3.hmm.tmp.159195.hmmer3
+[12:00:14] There are still 996 unannotated CDS left (started with 1212)
+[12:00:14] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Pou.hmm with 8 CPUs
+[12:00:14] Running: cat PROKKA_12192023\/PROKKA_12192023\.Pou\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Pou.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Pou\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:14] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Pou.hmm.tmp.159195.faa
+[12:00:14] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Pou.hmm.tmp.159195.hmmer3
+[12:00:15] There are still 996 unannotated CDS left (started with 1212)
+[12:00:15] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Pox_D5.hmm with 8 CPUs
+[12:00:15] Running: cat PROKKA_12192023\/PROKKA_12192023\.Pox_D5\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Pox_D5.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Pox_D5\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:15] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Pox_D5.hmm.tmp.159195.faa
+[12:00:15] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Pox_D5.hmm.tmp.159195.hmmer3
+[12:00:15] There are still 996 unannotated CDS left (started with 1212)
+[12:00:15] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PqqD.hmm with 8 CPUs
+[12:00:15] Running: cat PROKKA_12192023\/PROKKA_12192023\.PqqD\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PqqD.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.PqqD\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:15] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PqqD.hmm.tmp.159195.faa
+[12:00:15] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PqqD.hmm.tmp.159195.hmmer3
+[12:00:15] There are still 996 unannotated CDS left (started with 1212)
+[12:00:15] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PRC2_HTH_1.hmm with 8 CPUs
+[12:00:15] Running: cat PROKKA_12192023\/PROKKA_12192023\.PRC2_HTH_1\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PRC2_HTH_1.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.PRC2_HTH_1\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:16] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PRC2_HTH_1.hmm.tmp.159195.faa
+[12:00:16] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PRC2_HTH_1.hmm.tmp.159195.hmmer3
+[12:00:16] There are still 996 unannotated CDS left (started with 1212)
+[12:00:16] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PUFD.hmm with 8 CPUs
+[12:00:16] Running: cat PROKKA_12192023\/PROKKA_12192023\.PUFD\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PUFD.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.PUFD\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:16] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PUFD.hmm.tmp.159195.faa
+[12:00:16] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PUFD.hmm.tmp.159195.hmmer3
+[12:00:16] There are still 996 unannotated CDS left (started with 1212)
+[12:00:16] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PuR_N.hmm with 8 CPUs
+[12:00:16] Running: cat PROKKA_12192023\/PROKKA_12192023\.PuR_N\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/PuR_N.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.PuR_N\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:16] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PuR_N.hmm.tmp.159195.faa
+[12:00:16] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.PuR_N.hmm.tmp.159195.hmmer3
+[12:00:16] There are still 996 unannotated CDS left (started with 1212)
+[12:00:16] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Put_DNA-bind_N.hmm with 8 CPUs
+[12:00:16] Running: cat PROKKA_12192023\/PROKKA_12192023\.Put_DNA\-bind_N\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Put_DNA-bind_N.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Put_DNA\-bind_N\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:17] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Put_DNA-bind_N.hmm.tmp.159195.faa
+[12:00:17] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Put_DNA-bind_N.hmm.tmp.159195.hmmer3
+[12:00:17] There are still 996 unannotated CDS left (started with 1212)
+[12:00:17] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Raf1_HTH.hmm with 8 CPUs
+[12:00:17] Running: cat PROKKA_12192023\/PROKKA_12192023\.Raf1_HTH\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Raf1_HTH.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Raf1_HTH\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:17] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Raf1_HTH.hmm.tmp.159195.faa
+[12:00:17] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Raf1_HTH.hmm.tmp.159195.hmmer3
+[12:00:17] There are still 996 unannotated CDS left (started with 1212)
+[12:00:17] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Rap1-DNA-bind.hmm with 8 CPUs
+[12:00:17] Running: cat PROKKA_12192023\/PROKKA_12192023\.Rap1\-DNA\-bind\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Rap1-DNA-bind.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Rap1\-DNA\-bind\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:17] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Rap1-DNA-bind.hmm.tmp.159195.faa
+[12:00:17] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Rap1-DNA-bind.hmm.tmp.159195.hmmer3
+[12:00:18] There are still 996 unannotated CDS left (started with 1212)
+[12:00:18] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Rep_3.hmm with 8 CPUs
+[12:00:18] Running: cat PROKKA_12192023\/PROKKA_12192023\.Rep_3\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Rep_3.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Rep_3\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:18] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Rep_3.hmm.tmp.159195.faa
+[12:00:18] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Rep_3.hmm.tmp.159195.hmmer3
+[12:00:18] There are still 996 unannotated CDS left (started with 1212)
+[12:00:18] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RepA_C.hmm with 8 CPUs
+[12:00:18] Running: cat PROKKA_12192023\/PROKKA_12192023\.RepA_C\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RepA_C.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.RepA_C\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:18] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RepA_C.hmm.tmp.159195.faa
+[12:00:18] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RepA_C.hmm.tmp.159195.hmmer3
+[12:00:18] There are still 996 unannotated CDS left (started with 1212)
+[12:00:18] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RepA_N.hmm with 8 CPUs
+[12:00:18] Running: cat PROKKA_12192023\/PROKKA_12192023\.RepA_N\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RepA_N.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.RepA_N\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:19] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RepA_N.hmm.tmp.159195.faa
+[12:00:19] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RepA_N.hmm.tmp.159195.hmmer3
+[12:00:19] There are still 996 unannotated CDS left (started with 1212)
+[12:00:19] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RepC.hmm with 8 CPUs
+[12:00:19] Running: cat PROKKA_12192023\/PROKKA_12192023\.RepC\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RepC.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.RepC\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:19] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RepC.hmm.tmp.159195.faa
+[12:00:19] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RepC.hmm.tmp.159195.hmmer3
+[12:00:19] There are still 996 unannotated CDS left (started with 1212)
+[12:00:19] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RepL.hmm with 8 CPUs
+[12:00:19] Running: cat PROKKA_12192023\/PROKKA_12192023\.RepL\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RepL.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.RepL\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:19] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RepL.hmm.tmp.159195.faa
+[12:00:19] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RepL.hmm.tmp.159195.hmmer3
+[12:00:19] There are still 996 unannotated CDS left (started with 1212)
+[12:00:19] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Replic_Relax.hmm with 8 CPUs
+[12:00:19] Running: cat PROKKA_12192023\/PROKKA_12192023\.Replic_Relax\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Replic_Relax.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Replic_Relax\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:20] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Replic_Relax.hmm.tmp.159195.faa
+[12:00:20] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Replic_Relax.hmm.tmp.159195.hmmer3
+[12:00:20] There are still 996 unannotated CDS left (started with 1212)
+[12:00:20] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RFX_DNA_binding.hmm with 8 CPUs
+[12:00:20] Running: cat PROKKA_12192023\/PROKKA_12192023\.RFX_DNA_binding\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RFX_DNA_binding.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.RFX_DNA_binding\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:20] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RFX_DNA_binding.hmm.tmp.159195.faa
+[12:00:20] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RFX_DNA_binding.hmm.tmp.159195.hmmer3
+[12:00:20] There are still 996 unannotated CDS left (started with 1212)
+[12:00:20] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Ribosomal_S18.hmm with 8 CPUs
+[12:00:20] Running: cat PROKKA_12192023\/PROKKA_12192023\.Ribosomal_S18\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Ribosomal_S18.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Ribosomal_S18\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:20] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Ribosomal_S18.hmm.tmp.159195.faa
+[12:00:20] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Ribosomal_S18.hmm.tmp.159195.hmmer3
+[12:00:21] There are still 996 unannotated CDS left (started with 1212)
+[12:00:21] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Ribosomal_S19e.hmm with 8 CPUs
+[12:00:21] Running: cat PROKKA_12192023\/PROKKA_12192023\.Ribosomal_S19e\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Ribosomal_S19e.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Ribosomal_S19e\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:21] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Ribosomal_S19e.hmm.tmp.159195.faa
+[12:00:21] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Ribosomal_S19e.hmm.tmp.159195.hmmer3
+[12:00:21] There are still 996 unannotated CDS left (started with 1212)
+[12:00:21] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Ribosomal_S25.hmm with 8 CPUs
+[12:00:21] Running: cat PROKKA_12192023\/PROKKA_12192023\.Ribosomal_S25\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Ribosomal_S25.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Ribosomal_S25\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:21] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Ribosomal_S25.hmm.tmp.159195.faa
+[12:00:21] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Ribosomal_S25.hmm.tmp.159195.hmmer3
+[12:00:21] There are still 996 unannotated CDS left (started with 1212)
+[12:00:21] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RNA_pol_Rpc34.hmm with 8 CPUs
+[12:00:21] Running: cat PROKKA_12192023\/PROKKA_12192023\.RNA_pol_Rpc34\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RNA_pol_Rpc34.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.RNA_pol_Rpc34\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:22] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RNA_pol_Rpc34.hmm.tmp.159195.faa
+[12:00:22] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RNA_pol_Rpc34.hmm.tmp.159195.hmmer3
+[12:00:22] There are still 996 unannotated CDS left (started with 1212)
+[12:00:22] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RNA_pol_Rpc82.hmm with 8 CPUs
+[12:00:22] Running: cat PROKKA_12192023\/PROKKA_12192023\.RNA_pol_Rpc82\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RNA_pol_Rpc82.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.RNA_pol_Rpc82\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:22] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RNA_pol_Rpc82.hmm.tmp.159195.faa
+[12:00:22] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RNA_pol_Rpc82.hmm.tmp.159195.hmmer3
+[12:00:22] There are still 996 unannotated CDS left (started with 1212)
+[12:00:22] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RNase_H2-Ydr279.hmm with 8 CPUs
+[12:00:22] Running: cat PROKKA_12192023\/PROKKA_12192023\.RNase_H2\-Ydr279\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RNase_H2-Ydr279.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.RNase_H2\-Ydr279\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:22] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RNase_H2-Ydr279.hmm.tmp.159195.faa
+[12:00:22] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RNase_H2-Ydr279.hmm.tmp.159195.hmmer3
+[12:00:22] There are still 996 unannotated CDS left (started with 1212)
+[12:00:22] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/ROQ_II.hmm with 8 CPUs
+[12:00:22] Running: cat PROKKA_12192023\/PROKKA_12192023\.ROQ_II\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/ROQ_II.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.ROQ_II\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:23] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.ROQ_II.hmm.tmp.159195.faa
+[12:00:23] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.ROQ_II.hmm.tmp.159195.hmmer3
+[12:00:23] There are still 996 unannotated CDS left (started with 1212)
+[12:00:23] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RP-C.hmm with 8 CPUs
+[12:00:23] Running: cat PROKKA_12192023\/PROKKA_12192023\.RP\-C\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RP-C.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.RP\-C\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:23] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RP-C.hmm.tmp.159195.faa
+[12:00:23] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RP-C.hmm.tmp.159195.hmmer3
+[12:00:23] There are still 996 unannotated CDS left (started with 1212)
+[12:00:23] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RPA.hmm with 8 CPUs
+[12:00:23] Running: cat PROKKA_12192023\/PROKKA_12192023\.RPA\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RPA.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.RPA\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:23] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RPA.hmm.tmp.159195.faa
+[12:00:23] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RPA.hmm.tmp.159195.hmmer3
+[12:00:23] There are still 996 unannotated CDS left (started with 1212)
+[12:00:23] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RPA_C.hmm with 8 CPUs
+[12:00:23] Running: cat PROKKA_12192023\/PROKKA_12192023\.RPA_C\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RPA_C.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.RPA_C\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:24] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RPA_C.hmm.tmp.159195.faa
+[12:00:24] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RPA_C.hmm.tmp.159195.hmmer3
+[12:00:24] There are still 996 unannotated CDS left (started with 1212)
+[12:00:24] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RQC.hmm with 8 CPUs
+[12:00:24] Running: cat PROKKA_12192023\/PROKKA_12192023\.RQC\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RQC.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.RQC\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:24] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RQC.hmm.tmp.159195.faa
+[12:00:24] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RQC.hmm.tmp.159195.hmmer3
+[12:00:24] There are still 996 unannotated CDS left (started with 1212)
+[12:00:24] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RTP.hmm with 8 CPUs
+[12:00:24] Running: cat PROKKA_12192023\/PROKKA_12192023\.RTP\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/RTP.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.RTP\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:24] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RTP.hmm.tmp.159195.faa
+[12:00:24] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.RTP.hmm.tmp.159195.hmmer3
+[12:00:25] There are still 996 unannotated CDS left (started with 1212)
+[12:00:25] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/S10_plectin.hmm with 8 CPUs
+[12:00:25] Running: cat PROKKA_12192023\/PROKKA_12192023\.S10_plectin\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/S10_plectin.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.S10_plectin\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:25] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.S10_plectin.hmm.tmp.159195.faa
+[12:00:25] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.S10_plectin.hmm.tmp.159195.hmmer3
+[12:00:25] There are still 996 unannotated CDS left (started with 1212)
+[12:00:25] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SAC3_GANP.hmm with 8 CPUs
+[12:00:25] Running: cat PROKKA_12192023\/PROKKA_12192023\.SAC3_GANP\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SAC3_GANP.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.SAC3_GANP\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:25] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SAC3_GANP.hmm.tmp.159195.faa
+[12:00:25] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SAC3_GANP.hmm.tmp.159195.hmmer3
+[12:00:25] There are still 996 unannotated CDS left (started with 1212)
+[12:00:25] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SANT_DAMP1_like.hmm with 8 CPUs
+[12:00:25] Running: cat PROKKA_12192023\/PROKKA_12192023\.SANT_DAMP1_like\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SANT_DAMP1_like.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.SANT_DAMP1_like\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:26] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SANT_DAMP1_like.hmm.tmp.159195.faa
+[12:00:26] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SANT_DAMP1_like.hmm.tmp.159195.hmmer3
+[12:00:26] There are still 996 unannotated CDS left (started with 1212)
+[12:00:26] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SatD.hmm with 8 CPUs
+[12:00:26] Running: cat PROKKA_12192023\/PROKKA_12192023\.SatD\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SatD.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.SatD\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:26] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SatD.hmm.tmp.159195.faa
+[12:00:26] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SatD.hmm.tmp.159195.hmmer3
+[12:00:26] There are still 996 unannotated CDS left (started with 1212)
+[12:00:26] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SelB-wing_1.hmm with 8 CPUs
+[12:00:26] Running: cat PROKKA_12192023\/PROKKA_12192023\.SelB\-wing_1\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SelB-wing_1.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.SelB\-wing_1\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:26] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SelB-wing_1.hmm.tmp.159195.faa
+[12:00:26] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SelB-wing_1.hmm.tmp.159195.hmmer3
+[12:00:26] There are still 996 unannotated CDS left (started with 1212)
+[12:00:26] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SelB-wing_2.hmm with 8 CPUs
+[12:00:26] Running: cat PROKKA_12192023\/PROKKA_12192023\.SelB\-wing_2\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SelB-wing_2.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.SelB\-wing_2\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:27] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SelB-wing_2.hmm.tmp.159195.faa
+[12:00:27] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SelB-wing_2.hmm.tmp.159195.hmmer3
+[12:00:27] There are still 996 unannotated CDS left (started with 1212)
+[12:00:27] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SelB-wing_3.hmm with 8 CPUs
+[12:00:27] Running: cat PROKKA_12192023\/PROKKA_12192023\.SelB\-wing_3\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SelB-wing_3.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.SelB\-wing_3\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:27] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SelB-wing_3.hmm.tmp.159195.faa
+[12:00:27] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SelB-wing_3.hmm.tmp.159195.hmmer3
+[12:00:27] There are still 996 unannotated CDS left (started with 1212)
+[12:00:27] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SgrR_N.hmm with 8 CPUs
+[12:00:27] Running: cat PROKKA_12192023\/PROKKA_12192023\.SgrR_N\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SgrR_N.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.SgrR_N\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:27] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SgrR_N.hmm.tmp.159195.faa
+[12:00:27] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SgrR_N.hmm.tmp.159195.hmmer3
+[12:00:27] There are still 996 unannotated CDS left (started with 1212)
+[12:00:27] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sigma54_CBD.hmm with 8 CPUs
+[12:00:27] Running: cat PROKKA_12192023\/PROKKA_12192023\.Sigma54_CBD\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sigma54_CBD.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Sigma54_CBD\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:28] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sigma54_CBD.hmm.tmp.159195.faa
+[12:00:28] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sigma54_CBD.hmm.tmp.159195.hmmer3
+[12:00:28] There are still 996 unannotated CDS left (started with 1212)
+[12:00:28] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sigma54_DBD.hmm with 8 CPUs
+[12:00:28] Running: cat PROKKA_12192023\/PROKKA_12192023\.Sigma54_DBD\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sigma54_DBD.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Sigma54_DBD\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:28] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sigma54_DBD.hmm.tmp.159195.faa
+[12:00:28] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sigma54_DBD.hmm.tmp.159195.hmmer3
+[12:00:28] There are still 996 unannotated CDS left (started with 1212)
+[12:00:28] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sigma70_ECF.hmm with 8 CPUs
+[12:00:28] Running: cat PROKKA_12192023\/PROKKA_12192023\.Sigma70_ECF\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sigma70_ECF.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Sigma70_ECF\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:28] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sigma70_ECF.hmm.tmp.159195.faa
+[12:00:28] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sigma70_ECF.hmm.tmp.159195.hmmer3
+[12:00:29] There are still 996 unannotated CDS left (started with 1212)
+[12:00:29] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sigma70_ner.hmm with 8 CPUs
+[12:00:29] Running: cat PROKKA_12192023\/PROKKA_12192023\.Sigma70_ner\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sigma70_ner.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Sigma70_ner\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:29] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sigma70_ner.hmm.tmp.159195.faa
+[12:00:29] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sigma70_ner.hmm.tmp.159195.hmmer3
+[12:00:29] There are still 996 unannotated CDS left (started with 1212)
+[12:00:29] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sigma70_r2.hmm with 8 CPUs
+[12:00:29] Running: cat PROKKA_12192023\/PROKKA_12192023\.Sigma70_r2\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sigma70_r2.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Sigma70_r2\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:29] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sigma70_r2.hmm.tmp.159195.faa
+[12:00:29] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sigma70_r2.hmm.tmp.159195.hmmer3
+[12:00:29] There are still 996 unannotated CDS left (started with 1212)
+[12:00:29] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sigma70_r3.hmm with 8 CPUs
+[12:00:29] Running: cat PROKKA_12192023\/PROKKA_12192023\.Sigma70_r3\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sigma70_r3.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Sigma70_r3\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:30] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sigma70_r3.hmm.tmp.159195.faa
+[12:00:30] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sigma70_r3.hmm.tmp.159195.hmmer3
+[12:00:30] There are still 996 unannotated CDS left (started with 1212)
+[12:00:30] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sigma70_r4.hmm with 8 CPUs
+[12:00:30] Running: cat PROKKA_12192023\/PROKKA_12192023\.Sigma70_r4\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sigma70_r4.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Sigma70_r4\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:30] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sigma70_r4.hmm.tmp.159195.faa
+[12:00:30] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sigma70_r4.hmm.tmp.159195.hmmer3
+[12:00:30] There are still 996 unannotated CDS left (started with 1212)
+[12:00:30] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sigma70_r4_2.hmm with 8 CPUs
+[12:00:30] Running: cat PROKKA_12192023\/PROKKA_12192023\.Sigma70_r4_2\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sigma70_r4_2.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Sigma70_r4_2\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:30] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sigma70_r4_2.hmm.tmp.159195.faa
+[12:00:30] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sigma70_r4_2.hmm.tmp.159195.hmmer3
+[12:00:30] There are still 996 unannotated CDS left (started with 1212)
+[12:00:30] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Ski_Sno.hmm with 8 CPUs
+[12:00:30] Running: cat PROKKA_12192023\/PROKKA_12192023\.Ski_Sno\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Ski_Sno.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Ski_Sno\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:31] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Ski_Sno.hmm.tmp.159195.faa
+[12:00:31] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Ski_Sno.hmm.tmp.159195.hmmer3
+[12:00:31] There are still 996 unannotated CDS left (started with 1212)
+[12:00:31] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SLIDE.hmm with 8 CPUs
+[12:00:31] Running: cat PROKKA_12192023\/PROKKA_12192023\.SLIDE\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SLIDE.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.SLIDE\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:31] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SLIDE.hmm.tmp.159195.faa
+[12:00:31] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SLIDE.hmm.tmp.159195.hmmer3
+[12:00:31] There are still 996 unannotated CDS left (started with 1212)
+[12:00:31] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Slx4.hmm with 8 CPUs
+[12:00:31] Running: cat PROKKA_12192023\/PROKKA_12192023\.Slx4\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Slx4.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Slx4\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:31] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Slx4.hmm.tmp.159195.faa
+[12:00:31] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Slx4.hmm.tmp.159195.hmmer3
+[12:00:32] There are still 996 unannotated CDS left (started with 1212)
+[12:00:32] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SMC_Nse1.hmm with 8 CPUs
+[12:00:32] Running: cat PROKKA_12192023\/PROKKA_12192023\.SMC_Nse1\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SMC_Nse1.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.SMC_Nse1\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:32] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SMC_Nse1.hmm.tmp.159195.faa
+[12:00:32] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SMC_Nse1.hmm.tmp.159195.hmmer3
+[12:00:32] There are still 996 unannotated CDS left (started with 1212)
+[12:00:32] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SMC_ScpB.hmm with 8 CPUs
+[12:00:32] Running: cat PROKKA_12192023\/PROKKA_12192023\.SMC_ScpB\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SMC_ScpB.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.SMC_ScpB\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:32] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SMC_ScpB.hmm.tmp.159195.faa
+[12:00:32] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SMC_ScpB.hmm.tmp.159195.hmmer3
+[12:00:32] There are still 996 unannotated CDS left (started with 1212)
+[12:00:32] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SoPB_HTH.hmm with 8 CPUs
+[12:00:32] Running: cat PROKKA_12192023\/PROKKA_12192023\.SoPB_HTH\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SoPB_HTH.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.SoPB_HTH\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:32] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SoPB_HTH.hmm.tmp.159195.faa
+[12:00:32] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SoPB_HTH.hmm.tmp.159195.hmmer3
+[12:00:33] There are still 996 unannotated CDS left (started with 1212)
+[12:00:33] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SpoIIID.hmm with 8 CPUs
+[12:00:33] Running: cat PROKKA_12192023\/PROKKA_12192023\.SpoIIID\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SpoIIID.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.SpoIIID\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:33] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SpoIIID.hmm.tmp.159195.faa
+[12:00:33] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SpoIIID.hmm.tmp.159195.hmmer3
+[12:00:33] There are still 996 unannotated CDS left (started with 1212)
+[12:00:33] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SRP19.hmm with 8 CPUs
+[12:00:33] Running: cat PROKKA_12192023\/PROKKA_12192023\.SRP19\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SRP19.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.SRP19\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:33] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SRP19.hmm.tmp.159195.faa
+[12:00:33] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SRP19.hmm.tmp.159195.hmmer3
+[12:00:33] There are still 996 unannotated CDS left (started with 1212)
+[12:00:33] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SRP_SPB.hmm with 8 CPUs
+[12:00:33] Running: cat PROKKA_12192023\/PROKKA_12192023\.SRP_SPB\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SRP_SPB.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.SRP_SPB\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:34] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SRP_SPB.hmm.tmp.159195.faa
+[12:00:34] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SRP_SPB.hmm.tmp.159195.hmmer3
+[12:00:34] There are still 996 unannotated CDS left (started with 1212)
+[12:00:34] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/STN1_2.hmm with 8 CPUs
+[12:00:34] Running: cat PROKKA_12192023\/PROKKA_12192023\.STN1_2\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/STN1_2.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.STN1_2\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:34] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.STN1_2.hmm.tmp.159195.faa
+[12:00:34] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.STN1_2.hmm.tmp.159195.hmmer3
+[12:00:34] There are still 996 unannotated CDS left (started with 1212)
+[12:00:34] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sulfolobus_pRN.hmm with 8 CPUs
+[12:00:34] Running: cat PROKKA_12192023\/PROKKA_12192023\.Sulfolobus_pRN\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Sulfolobus_pRN.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Sulfolobus_pRN\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:34] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sulfolobus_pRN.hmm.tmp.159195.faa
+[12:00:34] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Sulfolobus_pRN.hmm.tmp.159195.hmmer3
+[12:00:34] There are still 996 unannotated CDS left (started with 1212)
+[12:00:34] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Suv3_N.hmm with 8 CPUs
+[12:00:34] Running: cat PROKKA_12192023\/PROKKA_12192023\.Suv3_N\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Suv3_N.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Suv3_N\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:35] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Suv3_N.hmm.tmp.159195.faa
+[12:00:35] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Suv3_N.hmm.tmp.159195.hmmer3
+[12:00:35] There are still 996 unannotated CDS left (started with 1212)
+[12:00:35] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Swi6_N.hmm with 8 CPUs
+[12:00:35] Running: cat PROKKA_12192023\/PROKKA_12192023\.Swi6_N\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Swi6_N.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Swi6_N\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:35] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Swi6_N.hmm.tmp.159195.faa
+[12:00:35] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Swi6_N.hmm.tmp.159195.hmmer3
+[12:00:35] There are still 996 unannotated CDS left (started with 1212)
+[12:00:35] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SWIRM.hmm with 8 CPUs
+[12:00:35] Running: cat PROKKA_12192023\/PROKKA_12192023\.SWIRM\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/SWIRM.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.SWIRM\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:35] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SWIRM.hmm.tmp.159195.faa
+[12:00:35] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.SWIRM.hmm.tmp.159195.hmmer3
+[12:00:36] There are still 996 unannotated CDS left (started with 1212)
+[12:00:36] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Tau95.hmm with 8 CPUs
+[12:00:36] Running: cat PROKKA_12192023\/PROKKA_12192023\.Tau95\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Tau95.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Tau95\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:36] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Tau95.hmm.tmp.159195.faa
+[12:00:36] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Tau95.hmm.tmp.159195.hmmer3
+[12:00:36] There are still 996 unannotated CDS left (started with 1212)
+[12:00:36] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TBPIP.hmm with 8 CPUs
+[12:00:36] Running: cat PROKKA_12192023\/PROKKA_12192023\.TBPIP\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TBPIP.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.TBPIP\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:36] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TBPIP.hmm.tmp.159195.faa
+[12:00:36] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TBPIP.hmm.tmp.159195.hmmer3
+[12:00:36] There are still 996 unannotated CDS left (started with 1212)
+[12:00:36] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TEA.hmm with 8 CPUs
+[12:00:36] Running: cat PROKKA_12192023\/PROKKA_12192023\.TEA\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TEA.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.TEA\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:37] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TEA.hmm.tmp.159195.faa
+[12:00:37] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TEA.hmm.tmp.159195.hmmer3
+[12:00:37] There are still 996 unannotated CDS left (started with 1212)
+[12:00:37] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Terminase_5.hmm with 8 CPUs
+[12:00:37] Running: cat PROKKA_12192023\/PROKKA_12192023\.Terminase_5\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Terminase_5.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Terminase_5\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:37] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Terminase_5.hmm.tmp.159195.faa
+[12:00:37] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Terminase_5.hmm.tmp.159195.hmmer3
+[12:00:37] There are still 996 unannotated CDS left (started with 1212)
+[12:00:37] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TetR_N.hmm with 8 CPUs
+[12:00:37] Running: cat PROKKA_12192023\/PROKKA_12192023\.TetR_N\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TetR_N.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.TetR_N\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:37] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TetR_N.hmm.tmp.159195.faa
+[12:00:37] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TetR_N.hmm.tmp.159195.hmmer3
+[12:00:37] There are still 996 unannotated CDS left (started with 1212)
+[12:00:37] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TFA2_Winged_2.hmm with 8 CPUs
+[12:00:37] Running: cat PROKKA_12192023\/PROKKA_12192023\.TFA2_Winged_2\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TFA2_Winged_2.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.TFA2_Winged_2\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:38] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TFA2_Winged_2.hmm.tmp.159195.faa
+[12:00:38] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TFA2_Winged_2.hmm.tmp.159195.hmmer3
+[12:00:38] There are still 996 unannotated CDS left (started with 1212)
+[12:00:38] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TFIIE_alpha.hmm with 8 CPUs
+[12:00:38] Running: cat PROKKA_12192023\/PROKKA_12192023\.TFIIE_alpha\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TFIIE_alpha.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.TFIIE_alpha\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:38] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TFIIE_alpha.hmm.tmp.159195.faa
+[12:00:38] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TFIIE_alpha.hmm.tmp.159195.hmmer3
+[12:00:38] There are still 996 unannotated CDS left (started with 1212)
+[12:00:38] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TFIIE_beta.hmm with 8 CPUs
+[12:00:38] Running: cat PROKKA_12192023\/PROKKA_12192023\.TFIIE_beta\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TFIIE_beta.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.TFIIE_beta\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:38] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TFIIE_beta.hmm.tmp.159195.faa
+[12:00:38] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TFIIE_beta.hmm.tmp.159195.hmmer3
+[12:00:39] There are still 996 unannotated CDS left (started with 1212)
+[12:00:39] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TFIIF_alpha.hmm with 8 CPUs
+[12:00:39] Running: cat PROKKA_12192023\/PROKKA_12192023\.TFIIF_alpha\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TFIIF_alpha.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.TFIIF_alpha\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:39] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TFIIF_alpha.hmm.tmp.159195.faa
+[12:00:39] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TFIIF_alpha.hmm.tmp.159195.hmmer3
+[12:00:39] There are still 996 unannotated CDS left (started with 1212)
+[12:00:39] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TFIIF_beta.hmm with 8 CPUs
+[12:00:39] Running: cat PROKKA_12192023\/PROKKA_12192023\.TFIIF_beta\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TFIIF_beta.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.TFIIF_beta\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:39] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TFIIF_beta.hmm.tmp.159195.faa
+[12:00:39] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TFIIF_beta.hmm.tmp.159195.hmmer3
+[12:00:39] There are still 996 unannotated CDS left (started with 1212)
+[12:00:39] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Tn7_Tnp_TnsA_C.hmm with 8 CPUs
+[12:00:39] Running: cat PROKKA_12192023\/PROKKA_12192023\.Tn7_Tnp_TnsA_C\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Tn7_Tnp_TnsA_C.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Tn7_Tnp_TnsA_C\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:40] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Tn7_Tnp_TnsA_C.hmm.tmp.159195.faa
+[12:00:40] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Tn7_Tnp_TnsA_C.hmm.tmp.159195.hmmer3
+[12:00:40] There are still 996 unannotated CDS left (started with 1212)
+[12:00:40] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Tn916-Xis.hmm with 8 CPUs
+[12:00:40] Running: cat PROKKA_12192023\/PROKKA_12192023\.Tn916\-Xis\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Tn916-Xis.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Tn916\-Xis\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:40] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Tn916-Xis.hmm.tmp.159195.faa
+[12:00:40] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Tn916-Xis.hmm.tmp.159195.hmmer3
+[12:00:40] There are still 996 unannotated CDS left (started with 1212)
+[12:00:40] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TraI_2_C.hmm with 8 CPUs
+[12:00:40] Running: cat PROKKA_12192023\/PROKKA_12192023\.TraI_2_C\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TraI_2_C.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.TraI_2_C\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:40] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TraI_2_C.hmm.tmp.159195.faa
+[12:00:40] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TraI_2_C.hmm.tmp.159195.hmmer3
+[12:00:40] There are still 996 unannotated CDS left (started with 1212)
+[12:00:40] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Trans_reg_C.hmm with 8 CPUs
+[12:00:40] Running: cat PROKKA_12192023\/PROKKA_12192023\.Trans_reg_C\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Trans_reg_C.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Trans_reg_C\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:41] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Trans_reg_C.hmm.tmp.159195.faa
+[12:00:41] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Trans_reg_C.hmm.tmp.159195.hmmer3
+[12:00:41] There are still 996 unannotated CDS left (started with 1212)
+[12:00:41] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TrfA.hmm with 8 CPUs
+[12:00:41] Running: cat PROKKA_12192023\/PROKKA_12192023\.TrfA\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TrfA.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.TrfA\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:41] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TrfA.hmm.tmp.159195.faa
+[12:00:41] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TrfA.hmm.tmp.159195.hmmer3
+[12:00:41] There are still 996 unannotated CDS left (started with 1212)
+[12:00:41] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TrmB.hmm with 8 CPUs
+[12:00:41] Running: cat PROKKA_12192023\/PROKKA_12192023\.TrmB\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/TrmB.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.TrmB\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:41] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TrmB.hmm.tmp.159195.faa
+[12:00:41] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.TrmB.hmm.tmp.159195.hmmer3
+[12:00:42] There are still 996 unannotated CDS left (started with 1212)
+[12:00:42] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/tRNA_bind_2.hmm with 8 CPUs
+[12:00:42] Running: cat PROKKA_12192023\/PROKKA_12192023\.tRNA_bind_2\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/tRNA_bind_2.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.tRNA_bind_2\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:42] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.tRNA_bind_2.hmm.tmp.159195.faa
+[12:00:42] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.tRNA_bind_2.hmm.tmp.159195.hmmer3
+[12:00:42] There are still 996 unannotated CDS left (started with 1212)
+[12:00:42] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/tRNA_bind_3.hmm with 8 CPUs
+[12:00:42] Running: cat PROKKA_12192023\/PROKKA_12192023\.tRNA_bind_3\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/tRNA_bind_3.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.tRNA_bind_3\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:42] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.tRNA_bind_3.hmm.tmp.159195.faa
+[12:00:42] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.tRNA_bind_3.hmm.tmp.159195.hmmer3
+[12:00:42] There are still 996 unannotated CDS left (started with 1212)
+[12:00:42] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Trp_repressor.hmm with 8 CPUs
+[12:00:42] Running: cat PROKKA_12192023\/PROKKA_12192023\.Trp_repressor\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Trp_repressor.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Trp_repressor\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:43] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Trp_repressor.hmm.tmp.159195.faa
+[12:00:43] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Trp_repressor.hmm.tmp.159195.hmmer3
+[12:00:43] There are still 996 unannotated CDS left (started with 1212)
+[12:00:43] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/UPF0122.hmm with 8 CPUs
+[12:00:43] Running: cat PROKKA_12192023\/PROKKA_12192023\.UPF0122\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/UPF0122.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.UPF0122\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:43] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.UPF0122.hmm.tmp.159195.faa
+[12:00:43] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.UPF0122.hmm.tmp.159195.hmmer3
+[12:00:43] There are still 996 unannotated CDS left (started with 1212)
+[12:00:43] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/UPF0175.hmm with 8 CPUs
+[12:00:43] Running: cat PROKKA_12192023\/PROKKA_12192023\.UPF0175\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/UPF0175.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.UPF0175\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:43] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.UPF0175.hmm.tmp.159195.faa
+[12:00:43] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.UPF0175.hmm.tmp.159195.hmmer3
+[12:00:43] There are still 996 unannotated CDS left (started with 1212)
+[12:00:43] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Vir_act_alpha_C.hmm with 8 CPUs
+[12:00:43] Running: cat PROKKA_12192023\/PROKKA_12192023\.Vir_act_alpha_C\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/Vir_act_alpha_C.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.Vir_act_alpha_C\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:44] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Vir_act_alpha_C.hmm.tmp.159195.faa
+[12:00:44] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.Vir_act_alpha_C.hmm.tmp.159195.hmmer3
+[12:00:44] There are still 996 unannotated CDS left (started with 1212)
+[12:00:44] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/YdaS_antitoxin.hmm with 8 CPUs
+[12:00:44] Running: cat PROKKA_12192023\/PROKKA_12192023\.YdaS_antitoxin\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/YdaS_antitoxin.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.YdaS_antitoxin\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:44] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.YdaS_antitoxin.hmm.tmp.159195.faa
+[12:00:44] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.YdaS_antitoxin.hmm.tmp.159195.hmmer3
+[12:00:44] There are still 996 unannotated CDS left (started with 1212)
+[12:00:44] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/YjcQ.hmm with 8 CPUs
+[12:00:44] Running: cat PROKKA_12192023\/PROKKA_12192023\.YjcQ\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/YjcQ.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.YjcQ\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:45] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.YjcQ.hmm.tmp.159195.faa
+[12:00:45] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.YjcQ.hmm.tmp.159195.hmmer3
+[12:00:45] There are still 996 unannotated CDS left (started with 1212)
+[12:00:45] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/YokU.hmm with 8 CPUs
+[12:00:45] Running: cat PROKKA_12192023\/PROKKA_12192023\.YokU\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/YokU.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.YokU\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:45] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.YokU.hmm.tmp.159195.faa
+[12:00:45] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.YokU.hmm.tmp.159195.hmmer3
+[12:00:45] There are still 996 unannotated CDS left (started with 1212)
+[12:00:45] Will use hmmer3 to search against /home/maximilian/anaconda3/envs/prokka_env/db/hmm/z-alpha.hmm with 8 CPUs
+[12:00:45] Running: cat PROKKA_12192023\/PROKKA_12192023\.z\-alpha\.hmm\.tmp\.159195\.faa | parallel --gnu --plain -j 8 --block 8216 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/maximilian/anaconda3/envs/prokka_env/db/hmm/z-alpha.hmm /dev/stdin > PROKKA_12192023\/PROKKA_12192023\.z\-alpha\.hmm\.tmp\.159195\.hmmer3 2> /dev/null
+[12:00:45] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.z-alpha.hmm.tmp.159195.faa
+[12:00:45] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.z-alpha.hmm.tmp.159195.hmmer3
+[12:00:45] Labelling remaining 996 proteins as 'hypothetical protein'
+[12:00:45] Found 11 unique /gene codes.
+[12:00:45] Fixed 2 duplicate /gene - xerD_1 xerD_2
+[12:00:45] Fixed 3 duplicate /gene - yumC_1 yumC_2 yumC_3
+[12:00:45] Fixed 2 duplicate /gene - intS_1 intS_2
+[12:00:45] Fixed 3 duplicate /gene - Int-Tn_1 Int-Tn_2 Int-Tn_3
+[12:00:45] Fixed 20 duplicate /gene - lytA_1 lytA_2 lytA_3 lytA_4 lytA_5 lytA_6 lytA_7 lytA_8 lytA_9 lytA_10 lytA_11 lytA_12 lytA_13 lytA_14 lytA_15 lytA_16 lytA_17 lytA_18 lytA_19 lytA_20
+[12:00:45] Fixed 13 duplicate /gene - xerC_1 xerC_2 xerC_3 xerC_4 xerC_5 xerC_6 xerC_7 xerC_8 xerC_9 xerC_10 xerC_11 xerC_12 xerC_13
+[12:00:45] Fixed 3 duplicate /gene - niaR_1 niaR_2 niaR_3
+[12:00:45] Fixed 7 colliding /gene names.
+[12:00:45] Adding /locus_tag identifiers
+[12:00:45] Assigned 1217 locus_tags to CDS and RNA features.
+[12:00:45] Writing outputs to PROKKA_12192023/
+[12:00:46] Generating annotation statistics file
+[12:00:46] Generating Genbank and Sequin files
+[12:00:46] Running: tbl2asn -V b -a r10k -l paired-ends -M n -N 1 -y 'Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka' -Z PROKKA_12192023\/PROKKA_12192023\.err -i PROKKA_12192023\/PROKKA_12192023\.fsa 2> /dev/null
+[12:00:47] Deleting unwanted file: PROKKA_12192023/errorsummary.val
+[12:00:47] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.dr
+[12:00:47] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.fixedproducts
+[12:00:47] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.ecn
+[12:00:47] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.val
+[12:00:47] Repairing broken .GBK output that tbl2asn produces...
+[12:00:47] Running: sed 's/COORDINATES: profile/COORDINATES:profile/' < PROKKA_12192023\/PROKKA_12192023\.gbf > PROKKA_12192023\/PROKKA_12192023\.gbk
+[12:00:47] Deleting unwanted file: PROKKA_12192023/PROKKA_12192023.gbf
+[12:00:47] Output files:
+[12:00:47] PROKKA_12192023/PROKKA_12192023.txt
+[12:00:47] PROKKA_12192023/PROKKA_12192023.faa
+[12:00:47] PROKKA_12192023/PROKKA_12192023.fna
+[12:00:47] PROKKA_12192023/PROKKA_12192023.gff
+[12:00:47] PROKKA_12192023/PROKKA_12192023.fsa
+[12:00:47] PROKKA_12192023/PROKKA_12192023.sqn
+[12:00:47] PROKKA_12192023/PROKKA_12192023.tbl
+[12:00:47] PROKKA_12192023/PROKKA_12192023.tsv
+[12:00:47] PROKKA_12192023/PROKKA_12192023.err
+[12:00:47] PROKKA_12192023/PROKKA_12192023.log
+[12:00:47] PROKKA_12192023/PROKKA_12192023.gbk
+[12:00:47] PROKKA_12192023/PROKKA_12192023.ffn
+[12:00:47] Annotation finished successfully.
+[12:00:47] Walltime used: 1.43 minutes
+[12:00:47] If you use this result please cite the Prokka paper:
+[12:00:47] Seemann T (2014) Prokka: rapid prokaryotic genome annotation. Bioinformatics. 30(14):2068-9.
+[12:00:47] Type 'prokka --citation' for more details.
+[12:00:47] Thank you, come again.

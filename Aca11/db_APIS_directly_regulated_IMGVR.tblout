@@ -1,0 +1,31 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+AcrIIA25             -          BDCNCFGE_00003       -            1.8e-55  179.5   1.1     2e-55  179.4   1.1   1.0   1   0   0   1   1   1   1 -
+AcrIIA3              -          BDCNCFGE_00005       -            9.9e-56  181.3  10.8   1.1e-55  181.1  10.8   1.0   1   0   0   1   1   1   1 -
+AcrIIA25             -          BDCNCFGE_00197       -            1.5e-54  176.5   0.8   1.7e-54  176.3   0.8   1.0   1   0   0   1   1   1   1 -
+AcrIIA3              -          BDCNCFGE_00199       -            1.3e-55  180.9  14.6   1.4e-55  180.8  14.6   1.0   1   0   0   1   1   1   1 -
+AcrIIA26             -          BDCNCFGE_00487       -            2.8e-98  321.3  19.3   3.1e-98  321.2  19.3   1.0   1   0   0   1   1   1   1 -
+AcrIIA26             -          BDCNCFGE_00454       -            2.7e-99  324.7  21.1     3e-99  324.5  21.1   1.0   1   0   0   1   1   1   1 -
+AcrIIA27             -          BDCNCFGE_00460       -              3e-51  165.8   5.0   3.3e-51  165.6   5.0   1.0   1   0   0   1   1   1   1 -
+AcrIIA3              -          BDCNCFGE_00462       -            1.6e-55  180.6  11.3   1.8e-55  180.5  11.3   1.0   1   0   0   1   1   1   1 -
+AcrIIA3              -          BDCNCFGE_00411       -              1e-54  178.0  13.6   1.1e-54  177.9  13.6   1.0   1   0   0   1   1   1   1 -
+AcrIIA3              -          BDCNCFGE_00052       -            1.8e-58  190.2  13.9     2e-58  190.0  13.9   1.0   1   0   0   1   1   1   1 -
+AcrIIA26             -          BDCNCFGE_00490       -              7e-99  323.3  17.2   7.8e-99  323.2  17.2   1.0   1   0   0   1   1   1   1 -
+AcrIIA26             -          BDCNCFGE_00415       -            8.5e-97  316.5  19.6   9.5e-97  316.4  19.6   1.0   1   0   0   1   1   1   1 -
+AcrIIA25             -          BDCNCFGE_00152       -            2.1e-55  179.2   0.7   2.4e-55  179.1   0.7   1.0   1   0   0   1   1   1   1 -
+AcrIIA3              -          BDCNCFGE_00154       -            9.5e-56  181.3  12.8   1.1e-55  181.2  12.8   1.0   1   0   0   1   1   1   1 -
+AcrIIA25             -          BDCNCFGE_00135       -            3.2e-55  178.7   0.4   3.6e-55  178.5   0.4   1.0   1   0   0   1   1   1   1 -
+AcrIIA3              -          BDCNCFGE_00137       -            6.6e-56  181.8  13.4   7.4e-56  181.7  13.4   1.0   1   0   0   1   1   1   1 -
+AcrIIA3              -          BDCNCFGE_00102       -            2.2e-55  180.2  13.0   2.5e-55  180.0  13.0   1.0   1   0   0   1   1   1   1 -
+AcrIIA18             -          BDCNCFGE_00091       -            1.4e-44  146.3   4.7   1.9e-44  145.8   4.7   1.4   1   1   0   1   1   1   1 -
+#
+# Program:         hmmscan
+# Version:         3.3 (Nov 2019)
+# Pipeline mode:   SCAN
+# Query file:      directly_regulated_proteins_1.faa
+# Target file:     /home/maximilian/PycharmProjects/CRISPR_ecrRNA/dbAPIS_2024.hmm
+# Option settings: hmmscan --tblout db_APIS_directly_regulated_IMGVR.tblout /home/maximilian/PycharmProjects/CRISPR_ecrRNA/dbAPIS_2024.hmm directly_regulated_proteins_1.faa 
+# Current dir:     /home/maximilian/PycharmProjects/NAR_Supplements/Aca11
+# Date:            Wed Nov 12 15:18:46 2025
+# [ok]

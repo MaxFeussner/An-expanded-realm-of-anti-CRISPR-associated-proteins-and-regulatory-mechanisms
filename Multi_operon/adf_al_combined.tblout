@@ -1,0 +1,71 @@
+#                                                                         --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name                     accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ----------           -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Septu__PtuB            -          Operon_171_prot_MDFHDOPF_00116 -            1.2e-10   38.1   4.2   1.4e-10   37.9   4.2   1.0   1   0   0   1   1   1   1 -
+Septu__PtuB_2          -          Operon_171_prot_MDFHDOPF_00116 -            1.3e-07   27.7   0.8   1.5e-07   27.6   0.8   1.0   1   0   0   1   1   1   1 -
+RM_Type_IV__Type_IV_05 -          Operon_171_prot_MDFHDOPF_00116 -            1.8e-07   27.5   1.5   2.1e-07   27.2   1.5   1.0   1   0   0   1   1   1   1 -
+aca12                -          Operon_171_prot_MDFHDOPF_00121 -            8.9e-71  232.2   6.9   9.8e-71  232.1   6.9   1.0   1   0   0   1   1   1   1 -
+aca11                -          Operon_171_prot_MDFHDOPF_00121 -            1.2e-08   30.9   0.8   2.5e-08   29.9   0.8   1.5   1   0   0   1   1   1   1 -
+acriia14             -          Operon_171_prot_MDFHDOPF_00121 -              1e-06   25.1   0.0   1.4e-06   24.6   0.0   1.3   1   0   0   1   1   1   1 -
+RM_Type_II__Type_II_MTases_FAM_1  -          Operon_171_prot_MDFHDOPF_00128 -            5.8e-18   61.4   0.0   6.8e-18   61.2   0.0   1.0   1   0   0   1   1   1   1 -
+RM_Type_II__Type_II_MTases_FAM_3  -          Operon_171_prot_MDFHDOPF_00128 -            1.5e-15   53.5   0.0   1.6e-15   53.4   0.0   1.0   1   0   0   1   1   1   1 -
+RM_Type_II__Type_II_MTases_FAM_18 -          Operon_171_prot_MDFHDOPF_00128 -            1.1e-11   40.5   0.0   1.3e-11   40.2   0.0   1.0   1   0   0   1   1   1   1 -
+RM_Type_II__Type_II_MTases_FAM_9  -          Operon_171_prot_MDFHDOPF_00128 -            1.9e-08   29.9   0.0     2e-08   29.8   0.0   1.0   1   0   0   1   1   1   1 -
+RM_Type_II__Type_II_MTases_FAM_26 -          Operon_171_prot_MDFHDOPF_00128 -            6.1e-08   28.1   0.0   7.3e-08   27.8   0.0   1.0   1   0   0   1   1   1   1 -
+RM_Type_II__Type_II_MTases_FAM_37 -          Operon_171_prot_MDFHDOPF_00128 -            2.7e-07   25.9   0.0     3e-07   25.7   0.0   1.0   1   0   0   1   1   1   1 -
+RM_Type_II__Type_II_MTases_FAM_12 -          Operon_171_prot_MDFHDOPF_00128 -            3.8e-07   25.8   0.0   4.6e-07   25.5   0.0   1.0   1   0   0   1   1   1   1 -
+RM_Type_II__Type_II_MTases_FAM_25 -          Operon_171_prot_MDFHDOPF_00128 -            5.4e-07   24.8   0.0   6.8e-07   24.4   0.0   1.0   1   0   0   1   1   1   1 -
+RM_Type_II__Type_II_MTases_FAM_36 -          Operon_171_prot_MDFHDOPF_00128 -            2.1e-06   23.5   0.0   2.5e-06   23.2   0.0   1.0   1   0   0   1   1   1   1 -
+RM_Type_II__Type_II_MTases_FAM_19 -          Operon_171_prot_MDFHDOPF_00128 -            2.6e-06   23.1   0.0   2.9e-06   22.9   0.0   1.0   1   0   0   1   1   1   1 -
+RM_Type_II__Type_II_MTases_FAM_38 -          Operon_171_prot_MDFHDOPF_00128 -              4e-06   22.5   0.0   4.7e-06   22.2   0.0   1.1   1   0   0   1   1   1   1 -
+VCA0447                           -          Operon_171_prot_MDFHDOPF_00128 -            7.1e-06   21.8   0.0   8.7e-06   21.5   0.0   1.2   1   0   0   1   1   1   1 -
+RM_Type_II__Type_II_MTases_FAM_20 -          Operon_171_prot_MDFHDOPF_00128 -            7.7e-06   21.1   0.0   8.5e-06   20.9   0.0   1.0   1   0   0   1   1   1   1 -
+aca3                 -          Operon_21525_prot_LHKJHKJH_10307 -            2.1e-37  123.7   0.6   2.4e-37  123.5   0.6   1.0   1   0   0   1   1   1   1 -
+aca10                -          Operon_21525_prot_LHKJHKJH_10307 -            9.4e-09   30.9   0.2   1.1e-08   30.7   0.2   1.1   1   0   0   1   1   1   1 -
+aca4                 -          Operon_2340_prot_LHKJHKJH_01127 -            1.7e-11   40.3   0.8   2.7e-11   39.7   0.8   1.2   1   0   0   1   1   1   1 -
+acrif10              -          Operon_2340_prot_LHKJHKJH_01131 -            1.5e-59  194.5   4.8   1.7e-59  194.4   4.8   1.0   1   0   0   1   1   1   1 -
+aca2                 -          Operon_2340_prot_LHKJHKJH_01132 -            5.8e-39  129.2   1.2   6.7e-39  129.0   1.2   1.0   1   0   0   1   1   1   1 -
+aca10                -          Operon_2340_prot_LHKJHKJH_01132 -            1.2e-07   27.3   0.2   1.2e-07   27.3   0.2   2.0   2   0   0   2   2   2   1 -
+acrif16              -          Operon_2340_prot_LHKJHKJH_01133 -            2.8e-24   82.2   2.8   3.2e-24   82.0   2.8   1.0   1   0   0   1   1   1   1 -
+aca10                -          Operon_50506_prot_LHKJHKJH_30046 -            1.3e-24   81.7   1.2   1.7e-24   81.3   1.2   1.2   1   0   0   1   1   1   1 -
+aca1                 -          Operon_50631_prot_LHKJHKJH_30122 -            1.4e-23   79.0   0.0   1.7e-23   78.8   0.0   1.1   1   0   0   1   1   1   1 -
+aca7                 -          Operon_50631_prot_LHKJHKJH_30122 -              2e-08   30.2   0.0   3.1e-08   29.6   0.0   1.3   1   0   0   1   1   1   1 -
+RM_Type_II__Type_II_MTases_FAM_1   -          Operon_50631_prot_LHKJHKJH_30123 -              1e-44  149.2   0.0   3.9e-44  147.3   0.0   1.8   1   1   0   1   1   1   1 -
+RM_Type_II__Type_II_MTases_FAM_3   -          Operon_50631_prot_LHKJHKJH_30123 -              1e-34  116.4   0.0   1.6e-34  115.7   0.0   1.2   1   0   0   1   1   1   1 -
+RM_Type_II__Type_II_MTases_FAM_36  -          Operon_50631_prot_LHKJHKJH_30123 -            2.5e-14   49.5   0.0   5.8e-12   41.7   0.0   2.2   2   0   0   2   2   2   2 -
+RM_Type_II__Type_II_MTases_FAM_9   -          Operon_50631_prot_LHKJHKJH_30123 -            7.7e-13   44.3   0.0   2.2e-11   39.5   0.0   2.1   2   0   0   2   2   2   1 -
+RM_Type_II__Type_II_MTases_FAM_37  -          Operon_50631_prot_LHKJHKJH_30123 -            1.6e-11   39.8   0.0   1.6e-08   29.9   0.0   2.1   2   0   0   2   2   2   2 -
+RM_Type_II__Type_II_MTases_FAM_26  -          Operon_50631_prot_LHKJHKJH_30123 -            2.3e-10   36.0   0.0   7.4e-06   21.2   0.0   2.1   2   0   0   2   2   2   2 -
+RM_Type_II__Type_II_MTases_FAM_27  -          Operon_50631_prot_LHKJHKJH_30123 -            5.1e-10   34.3   0.0   1.2e-09   33.0   0.0   1.5   2   0   0   2   2   2   1 -
+RM_Type_II__Type_II_MTases_FAM_18  -          Operon_50631_prot_LHKJHKJH_30123 -            7.4e-10   34.5   0.0   6.2e-09   31.5   0.0   2.1   2   0   0   2   2   2   1 -
+RM_Type_II__Type_II_MTases_FAM_8   -          Operon_50631_prot_LHKJHKJH_30123 -            2.4e-09   32.9   0.0   1.3e-07   27.3   0.0   2.2   1   1   0   2   2   2   1 -
+RM_Type_II__Type_II_MTases_FAM_20  -          Operon_50631_prot_LHKJHKJH_30123 -            2.1e-07   26.2   0.0   6.1e-07   24.7   0.0   1.6   2   0   0   2   2   2   1 -
+RM_Type_II__Type_II_MTases_FAM_19  -          Operon_50631_prot_LHKJHKJH_30123 -              6e-07   25.2   0.0   1.5e-05   20.7   0.0   2.1   2   0   0   2   2   2   1 -
+RM_Type_II__Type_II_MTases_FAM_38  -          Operon_50631_prot_LHKJHKJH_30123 -            6.1e-07   25.1   0.0   4.6e-05   19.0   0.0   2.2   2   0   0   2   2   2   1 -
+RM_Type_III__Type_III_MTases_FAM_0 -          Operon_50631_prot_LHKJHKJH_30123 -            6.8e-07   24.7   0.0   2.4e-06   22.9   0.0   1.7   2   0   0   2   2   2   1 -
+RM_Type_II__Type_II_MTases_FAM_25  -          Operon_50631_prot_LHKJHKJH_30123 -            1.6e-06   23.2   0.0   2.9e-06   22.4   0.0   1.3   1   0   0   1   1   1   1 -
+VCA0447                            -          Operon_50631_prot_LHKJHKJH_30123 -            2.9e-06   23.1   0.0   5.7e-06   22.1   0.0   1.4   1   0   0   1   1   1   1 -
+RM_Type_II__Type_II_MTases_FAM_7   -          Operon_50631_prot_LHKJHKJH_30123 -            3.5e-06   22.3   0.0   6.1e-06   21.5   0.0   1.3   1   0   0   1   1   1   1 -
+aca10                -          Operon_65604_prot_LHKJHKJH_35942 -            9.1e-32  104.6   0.4   9.6e-32  104.5   0.4   1.0   1   0   0   1   1   1   1 -
+aca6                 -          Operon_65604_prot_LHKJHKJH_35942 -            6.4e-06   22.3   0.3     7e-06   22.2   0.3   1.1   1   0   0   1   1   1   1 -
+aca10                -          Operon_65604_prot_LHKJHKJH_35946 -            5.4e-31  102.1   0.3   5.6e-31  102.1   0.3   1.0   1   0   0   1   1   1   1 -
+acriia25             -          Operon_7_prot_BDCNCFGE_00003 -            1.1e-54  178.9   1.2   1.2e-54  178.8   1.2   1.0   1   0   0   1   1   1   1 -
+aca11                -          Operon_7_prot_BDCNCFGE_00004 -            4.7e-35  115.5   1.7     5e-35  115.4   1.7   1.0   1   0   0   1   1   1   1 -
+aca12                -          Operon_7_prot_BDCNCFGE_00004 -            1.5e-07   27.3   0.3   1.7e-07   27.1   0.3   1.0   1   0   0   1   1   1   1 -
+acriia15             -          Operon_7_prot_BDCNCFGE_00004 -            7.8e-07   25.1   0.1   8.5e-07   25.0   0.1   1.0   1   0   0   1   1   1   1 -
+acriia3              -          Operon_7_prot_BDCNCFGE_00005 -            7.6e-52  170.4  10.1   8.6e-52  170.2  10.1   1.0   1   0   0   1   1   1   1 -
+vcrx091              -          Operon_7_prot_BDCNCFGE_00008 -            1.6e-22   75.9   0.1   1.8e-22   75.7   0.1   1.0   1   0   0   1   1   1   1 -
+acrif11              -          Operon_9700_prot_LHKJHKJH_04511 -            2.3e-43  144.5   1.4   2.5e-43  144.4   1.4   1.0   1   0   0   1   1   1   1 -
+aca4                 -          Operon_9700_prot_LHKJHKJH_04512 -            2.8e-32  106.9   2.2     3e-32  106.8   2.2   1.0   1   0   0   1   1   1   1 -
+ardk                 -          Operon_9700_prot_LHKJHKJH_04512 -            3.2e-10   36.1   0.2   3.6e-10   35.9   0.2   1.1   1   0   0   1   1   1   1 -
+acric6               -          Operon_9700_prot_LHKJHKJH_04514 -            1.7e-82  270.6   0.2   1.8e-82  270.5   0.2   1.0   1   0   0   1   1   1   1 -
+#
+# Program:         hmmscan
+# Version:         3.3 (Nov 2019)
+# Pipeline mode:   SCAN
+# Query file:      all_combined.faa
+# Target file:     /home/maximilian/defense_finder/defense-finder-models/profiles/combinder_models.hmm
+# Option settings: hmmscan --tblout adf_al_combined.tblout -E 1e-5 --incE 1e-5 /home/maximilian/defense_finder/defense-finder-models/profiles/combinder_models.hmm all_combined.faa 
+# Current dir:     /home/maximilian/PycharmProjects/Feussner_et_al._Supplements/Multi_operon
+# Date:            Thu Jun  4 08:36:23 2026
+# [ok]

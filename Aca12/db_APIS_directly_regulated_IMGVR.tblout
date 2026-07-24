@@ -1,0 +1,29 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+AcrIIA25             -          PNMDABCM_00087       -            5.4e-57  184.3   3.5     6e-57  184.2   3.5   1.0   1   0   0   1   1   1   1 -
+AcrIIA26             -          PNMDABCM_00243       -             2e-101  331.6  25.4  2.2e-101  331.5  25.4   1.0   1   0   0   1   1   1   1 -
+AcrIIA26             -          PNMDABCM_00522       -           2.3e-101  331.4  25.4  2.5e-101  331.3  25.4   1.0   1   0   0   1   1   1   1 -
+AcrIIA25             -          PNMDABCM_00200       -            9.7e-56  180.3   3.4   1.1e-55  180.2   3.4   1.0   1   0   0   1   1   1   1 -
+AcrIIA26             -          PNMDABCM_00819       -           5.1e-101  330.3  24.8  5.6e-101  330.1  24.8   1.0   1   0   0   1   1   1   1 -
+AcrIIA26             -          PNMDABCM_00347       -            2.5e-99  324.8  24.6   2.8e-99  324.6  24.6   1.0   1   0   0   1   1   1   1 -
+AcrIF20              -          PNMDABCM_00072       -            8.8e-06   20.4   0.5   1.5e-05   19.7   0.4   1.6   1   1   0   1   1   1   1 -
+AcrIIA31             -          PNMDABCM_00129       -              2e-38  125.8   1.9   2.1e-38  125.7   1.9   1.0   1   0   0   1   1   1   1 -
+AcrIIA26             -          PNMDABCM_00306       -           1.2e-101  332.3  24.9  1.4e-101  332.1  24.9   1.0   1   0   0   1   1   1   1 -
+AcrIF20              -          PNMDABCM_00033       -            1.6e-05   19.6   1.8   4.9e-05   18.0   1.1   2.2   1   1   1   2   2   2   1 -
+AcrIIA5              -          PNMDABCM_00787       -            7.3e-76  247.3  11.1   8.1e-76  247.2  11.1   1.0   1   0   0   1   1   1   1 -
+AcrIIA25             -          PNMDABCM_00578       -            1.2e-59  192.9   4.2   1.3e-59  192.8   4.2   1.0   1   0   0   1   1   1   1 -
+AcrIF20              -          PNMDABCM_00792       -              6e-06   21.0   3.4   8.4e-06   20.5   1.9   1.9   1   1   1   2   2   2   1 -
+AcrIF20              -          PNMDABCM_00539       -            0.00013   16.6   4.1   0.00014   16.6   0.9   2.0   1   1   1   2   2   2   2 -
+AcrIIA26             -          PNMDABCM_00321       -           2.7e-101  331.2  24.3    3e-101  331.1  24.3   1.0   1   0   0   1   1   1   1 -
+AcrIF20              -          PNMDABCM_00742       -            9.7e-06   20.3   0.3   2.2e-05   19.1   0.1   1.7   1   1   1   2   2   2   1 -
+#
+# Program:         hmmscan
+# Version:         3.3 (Nov 2019)
+# Pipeline mode:   SCAN
+# Query file:      directly_regulated_proteins_1.faa
+# Target file:     /home/maximilian/PycharmProjects/CRISPR_ecrRNA/dbAPIS_2024.hmm
+# Option settings: hmmscan --tblout db_APIS_directly_regulated_IMGVR.tblout /home/maximilian/PycharmProjects/CRISPR_ecrRNA/dbAPIS_2024.hmm directly_regulated_proteins_1.faa 
+# Current dir:     /home/maximilian/PycharmProjects/CRISPR_ecrRNA/Aca_NZ/Aca12/Aca12_workflow
+# Date:            Tue Sep  2 16:01:04 2025
+# [ok]

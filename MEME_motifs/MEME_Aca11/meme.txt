@@ -1,0 +1,618 @@
+********************************************************************************
+MEME - Motif discovery tool
+********************************************************************************
+MEME version 5.5.7 (Release date: Wed Jun 19 13:59:04 2024 -0700)
+
+For further information on how to interpret these results please access https://meme-suite.org/meme.
+To get a copy of the MEME Suite software please access https://meme-suite.org.
+
+********************************************************************************
+
+
+********************************************************************************
+REFERENCE
+********************************************************************************
+If you use this program in your research, please cite:
+
+Timothy L. Bailey and Charles Elkan,
+"Fitting a mixture model by expectation maximization to
+discover motifs in biopolymers",
+Proceedings of the Second International Conference on Intelligent Systems
+for Molecular Biology, pp. 28-36, AAAI Press, Menlo Park, California, 1994.
+********************************************************************************
+
+
+********************************************************************************
+TRAINING SET
+********************************************************************************
+PRIMARY SEQUENCES= high_confidence_motif_Aca11.fa
+CONTROL SEQUENCES= --none--
+ALPHABET= ACGT
+Sequence name            Weight Length  Sequence name            Weight Length  
+-------------            ------ ------  -------------            ------ ------  
+Operon_42                1.0000     35  Operon_647               1.0000     35  
+Operon_844               1.0000     35  Operon_926               1.0000     35  
+Operon_79                1.0000     35  Operon_96                1.0000     35  
+Operon_7                 1.0000     35  Operon_689               1.0000     35  
+Operon_438               1.0000     35  Operon_882               1.0000     35  
+Operon_769               1.0000     35  Operon_792               1.0000     35  
+Operon_999               1.0000     35  Operon_660               1.0000     35  
+Operon_132               1.0000     35  Operon_888               1.0000     35  
+Operon_673               1.0000     35  Operon_345               1.0000     35  
+Operon_292               1.0000     35  Operon_203               1.0000     35  
+Operon_1234              1.0000     35  Operon_410               1.0000     35  
+Operon_458               1.0000     35  Operon_36                1.0000     35  
+Operon_146               1.0000     35  Operon_386               1.0000     35  
+Operon_500               1.0000     35  Operon_527               1.0000     35  
+Operon_531               1.0000     35  Operon_682               1.0000     35  
+Operon_709               1.0000     35  Operon_797               1.0000     35  
+Operon_976               1.0000     35  Operon_729               1.0000     35  
+Operon_322               1.0000     35  Operon_417               1.0000     35  
+Operon_585               1.0000     35  Operon_552               1.0000     35  
+Operon_619               1.0000     35  Operon_476               1.0000     35  
+Operon_702               1.0000     35  Operon_1131              1.0000     35  
+Operon_629               1.0000     35  Operon_174               1.0000     35  
+Operon_652               1.0000     35  Operon_1041              1.0000     35  
+Operon_1185              1.0000     35  Operon_1108              1.0000     35  
+Operon_1140              1.0000     35  Operon_280               1.0000     35  
+Operon_222               1.0000     35  Operon_611               1.0000     35  
+Operon_116               1.0000     35  Operon_1068              1.0000     35  
+Operon_1176              1.0000     35  Operon_169               1.0000     35  
+Operon_296               1.0000     35  Operon_412               1.0000     35  
+Operon_903               1.0000     35  Operon_939               1.0000     35  
+Operon_1153              1.0000     35  Operon_1208              1.0000     35  
+********************************************************************************
+
+********************************************************************************
+COMMAND LINE SUMMARY
+********************************************************************************
+This information can also be useful in the event you wish to report a
+problem with the MEME software.
+
+command: meme high_confidence_motif_Aca11.fa -dna -minw 12 -maxw 25 -mod zoops -evt 0.05 -pal -p 32 -nmotifs 3 -o MEME_Aca11 
+
+model:  mod=         zoops    nmotifs=      1000    evt=          0.05
+objective function:           em=       E-value of product of p-values
+                              starts=   E-value of product of p-values
+strands: +
+width:  minw=           12    maxw=           25
+nsites: minsites=        2    maxsites=       62    wnsites=       0.8
+theta:  spmap=         uni    spfuzz=        0.5
+em:     prior=   dirichlet    b=            0.01    maxiter=        50
+        distance=    1e-05
+trim:   wg=             11    ws=              1    endgaps=       yes
+data:   n=            2170    N=              62
+sample: seed=            0    hsfrac=          0
+        searchsize=   2170    norand=         no    csites=       1000
+Letter frequencies in dataset:
+A 0.35 C 0.136 G 0.176 T 0.338 
+Background letter frequencies (from file dataset with add-one prior applied):
+A 0.35 C 0.136 G 0.177 T 0.338 
+Background model order: 0
+********************************************************************************
+
+
+********************************************************************************
+MOTIF KWMTAYCGCAKTRYAMTGCGRTAKWM MEME-1	width =  26  sites =  46  llr = 953  E-value = 5.7e-287
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif KWMTAYCGCAKTRYAMTGCGRTAKWM MEME-1 Description
+--------------------------------------------------------------------------------
+Simplified        A  :55:91:3:7::6:a6::1331a:55
+pos.-specific     C  ::5::57:a::::4:43:6:1::::5
+probability       G  5::::1:6:34:4::::a:75::5::
+matrix            T  55:a1331::6a:6::7:3:19:55:
+
+         bits    2.9         *                 
+                 2.6         *        *        
+                 2.3         *        *        
+                 2.0         *        *        
+Relative         1.7       * *        *        
+Entropy          1.4    *  * *  *  *  * *  *   
+(29.9 bits)      1.2   **  * *  *  **** *  *  *
+                 0.9 * *** * **** ******* *** *
+                 0.6 **************************
+                 0.3 **************************
+                 0.0 --------------------------
+
+Multilevel           TAATACCGCATTATAATGCGGTATAA
+consensus            GTC  TTA GG GC CC TAA  GTC
+sequence                                       
+                                               
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif KWMTAYCGCAKTRYAMTGCGRTAKWM MEME-1 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name             Start   P-value                       Site         
+-------------             ----- ---------            --------------------------
+Operon_702                    7  9.20e-14     ATACTT GACTACCGCATTACAATGCGGTATAA TAA       
+Operon_476                    7  9.20e-14     ATACTT GACTACCGCATTACAATGCGGTATAA TAA       
+Operon_652                    7  1.73e-13     ATACTT GACTACCGCATTGTAATGCGGTATAA TAA       
+Operon_729                    7  2.65e-13     ACACTT GACTACCGCATTATAATGCGGTATAA TAA       
+Operon_585                    7  6.91e-13     ACACTT TACTACCGCATTATAATGCGGTATAA TAA       
+Operon_417                    7  6.91e-13     ACACTT TACTACCGCATTATAATGCGGTATAA TAA       
+Operon_322                    7  6.91e-13     ACACTT TACTACCGCATTATAATGCGGTATAA TAA       
+Operon_1208                   7  5.26e-12     AGACTT GACTAACGCAGTGTAATGCGGTATAA TAA       
+Operon_1153                   7  5.26e-12     AGACTT GACTAACGCAGTGTAATGCGGTATAA TAA       
+Operon_939                    7  5.26e-12     AGACTT GACTAACGCAGTGTAATGCGGTATAA TAA       
+Operon_903                    7  5.26e-12     AGACTT GACTAACGCAGTGTAATGCGGTATAA TAA       
+Operon_412                    7  5.26e-12     AGACTT GACTAACGCAGTGTAATGCGGTATAA TAA       
+Operon_296                    7  5.26e-12     AGGCTT GACTAACGCAGTGTAATGCGGTATAA TAA       
+Operon_169                    7  5.26e-12     AGACTT GACTAACGCAGTGTAATGCGGTATAA TAA       
+Operon_1176                   7  5.26e-12     AAACTT GACTAACGCAGTGTAATGCGGTATAA TAA       
+Operon_1068                   7  7.14e-12     AGGCTT GACTAACGCAGTATAATGCGGTATAA TAA       
+Operon_116                    7  7.14e-12     AGGCTT GACTAACGCAGTATAATGCGGTATAA TAA       
+Operon_611                    7  7.14e-12     AGTGTT GACTAACGCAGTATAATGCGGTATAA TAA       
+Operon_552                    7  9.60e-12     ATACTT GACTACCGCATCGTAATGCGGTATAA TAA       
+Operon_280                    7  8.00e-11     AGACTT GACTAACGCAGCACAATGCGGTATAA TAA       
+Operon_96                     7  2.45e-10     AGTGTT GACTACTGCATTGTAATGTAGTATAA TAT       
+Operon_79                     7  2.45e-10     AGTGTT GACTACTGCATTGTAATGTAGTATAA TAT       
+Operon_926                    7  2.45e-10     AAGGTT GACTACTGCATTGTAATGTAGTATAA TAT       
+Operon_844                    7  2.45e-10     AGGGTT GACTACTGCATTGTAATGTAGTATAA TAT       
+Operon_647                    7  2.45e-10     AGGGTT GACTACTGCATTGTAATGTAGTATAA TAT       
+Operon_42                     7  2.45e-10     AGAGTT GACTACTGCATTGTAATGTAGTATAA TAT       
+Operon_976                    7  1.98e-09     ACGCTT GACTTTCTCGGTGTACCGTGATATAA TAT       
+Operon_797                    7  1.98e-09     ACGCTT GACTTTCTCGGTGTACCGTGATATAA TAT       
+Operon_709                    7  1.98e-09     ACGCTT GACTTTCTCGGTGTACCGTGATATAA TAT       
+Operon_682                    7  1.98e-09     ACGCTT GACTTTCTCGGTGTACCGTGATATAA TAT       
+Operon_531                    7  1.98e-09     ACGCTT GACTTTCTCGGTGTACCGTGATATAA TAT       
+Operon_527                    7  1.98e-09     ACACTT GACTTTCTCGGTGTACCGTGATATAA TAT       
+Operon_500                    7  1.98e-09     ACGCTT GACTTTCTCGGTGTACCGTGATATAA TAT       
+Operon_386                    7  1.98e-09     ACGCTT GACTTTCTCGGTGTACCGTGATATAA TAT       
+Operon_146                    7  1.98e-09     ACGCTT GACTTTCTCGGTGTACCGTGATATAA TAT       
+Operon_36                     7  1.98e-09     ACACTT GACTTTCTCGGTGTACCGTGATATAA TAT       
+Operon_458                    7  1.98e-09     ATACTT GACTTTCTCGGTGTACCGTGATATAA TAT       
+Operon_410                    7  1.98e-09     ATACTT GACTTTCTCGGTGTACCGTGATATAA TAT       
+Operon_1185                   7  2.14e-09     AGCATT GACTAGTGCATTATAATGTAGTATAA TAA       
+Operon_1041                   7  2.14e-09     AGTGTT GACTAGTGCATTATAATGTAGTATAA TAA       
+Operon_619                    7  6.85e-09     ACGCTT GACTTTCTCGGCGCACCGTGATATAA TAT       
+Operon_689                    7  8.19e-09     AAGGTT GATTACTGCATTGTAATGTAGTATAA TAT       
+Operon_629                    7  9.73e-09     AGCGTT GACTAGTGCATTGAAATGTAGTATAA TAA       
+Operon_1140                   7  1.09e-08     AGTATT GACTAGTGCATTAAAATGTAGTATAA TAA       
+Operon_1108                   7  1.09e-08     AGTATT GACTAGTGCATTAAAATGTAGTATAA TAA       
+Operon_1131                   7  1.09e-08     AGTATT GACTAGTGCATTAAAATGTAGTATAA TAA       
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif KWMTAYCGCAKTRYAMTGCGRTAKWM MEME-1 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+Operon_702                        9.2e-14  6_[+1]_3
+Operon_476                        9.2e-14  6_[+1]_3
+Operon_652                        1.7e-13  6_[+1]_3
+Operon_729                        2.7e-13  6_[+1]_3
+Operon_585                        6.9e-13  6_[+1]_3
+Operon_417                        6.9e-13  6_[+1]_3
+Operon_322                        6.9e-13  6_[+1]_3
+Operon_1208                       5.3e-12  6_[+1]_3
+Operon_1153                       5.3e-12  6_[+1]_3
+Operon_939                        5.3e-12  6_[+1]_3
+Operon_903                        5.3e-12  6_[+1]_3
+Operon_412                        5.3e-12  6_[+1]_3
+Operon_296                        5.3e-12  6_[+1]_3
+Operon_169                        5.3e-12  6_[+1]_3
+Operon_1176                       5.3e-12  6_[+1]_3
+Operon_1068                       7.1e-12  6_[+1]_3
+Operon_116                        7.1e-12  6_[+1]_3
+Operon_611                        7.1e-12  6_[+1]_3
+Operon_552                        9.6e-12  6_[+1]_3
+Operon_280                          8e-11  6_[+1]_3
+Operon_96                         2.4e-10  6_[+1]_3
+Operon_79                         2.4e-10  6_[+1]_3
+Operon_926                        2.4e-10  6_[+1]_3
+Operon_844                        2.4e-10  6_[+1]_3
+Operon_647                        2.4e-10  6_[+1]_3
+Operon_42                         2.4e-10  6_[+1]_3
+Operon_976                          2e-09  6_[+1]_3
+Operon_797                          2e-09  6_[+1]_3
+Operon_709                          2e-09  6_[+1]_3
+Operon_682                          2e-09  6_[+1]_3
+Operon_531                          2e-09  6_[+1]_3
+Operon_527                          2e-09  6_[+1]_3
+Operon_500                          2e-09  6_[+1]_3
+Operon_386                          2e-09  6_[+1]_3
+Operon_146                          2e-09  6_[+1]_3
+Operon_36                           2e-09  6_[+1]_3
+Operon_458                          2e-09  6_[+1]_3
+Operon_410                          2e-09  6_[+1]_3
+Operon_1185                       2.1e-09  6_[+1]_3
+Operon_1041                       2.1e-09  6_[+1]_3
+Operon_619                        6.8e-09  6_[+1]_3
+Operon_689                        8.2e-09  6_[+1]_3
+Operon_629                        9.7e-09  6_[+1]_3
+Operon_1140                       1.1e-08  6_[+1]_3
+Operon_1108                       1.1e-08  6_[+1]_3
+Operon_1131                       1.1e-08  6_[+1]_3
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif KWMTAYCGCAKTRYAMTGCGRTAKWM MEME-1 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF KWMTAYCGCAKTRYAMTGCGRTAKWM width=26 seqs=46
+Operon_702               (    7) GACTACCGCATTACAATGCGGTATAA  1 
+Operon_476               (    7) GACTACCGCATTACAATGCGGTATAA  1 
+Operon_652               (    7) GACTACCGCATTGTAATGCGGTATAA  1 
+Operon_729               (    7) GACTACCGCATTATAATGCGGTATAA  1 
+Operon_585               (    7) TACTACCGCATTATAATGCGGTATAA  1 
+Operon_417               (    7) TACTACCGCATTATAATGCGGTATAA  1 
+Operon_322               (    7) TACTACCGCATTATAATGCGGTATAA  1 
+Operon_1208              (    7) GACTAACGCAGTGTAATGCGGTATAA  1 
+Operon_1153              (    7) GACTAACGCAGTGTAATGCGGTATAA  1 
+Operon_939               (    7) GACTAACGCAGTGTAATGCGGTATAA  1 
+Operon_903               (    7) GACTAACGCAGTGTAATGCGGTATAA  1 
+Operon_412               (    7) GACTAACGCAGTGTAATGCGGTATAA  1 
+Operon_296               (    7) GACTAACGCAGTGTAATGCGGTATAA  1 
+Operon_169               (    7) GACTAACGCAGTGTAATGCGGTATAA  1 
+Operon_1176              (    7) GACTAACGCAGTGTAATGCGGTATAA  1 
+Operon_1068              (    7) GACTAACGCAGTATAATGCGGTATAA  1 
+Operon_116               (    7) GACTAACGCAGTATAATGCGGTATAA  1 
+Operon_611               (    7) GACTAACGCAGTATAATGCGGTATAA  1 
+Operon_552               (    7) GACTACCGCATCGTAATGCGGTATAA  1 
+Operon_280               (    7) GACTAACGCAGCACAATGCGGTATAA  1 
+Operon_96                (    7) GACTACTGCATTGTAATGTAGTATAA  1 
+Operon_79                (    7) GACTACTGCATTGTAATGTAGTATAA  1 
+Operon_926               (    7) GACTACTGCATTGTAATGTAGTATAA  1 
+Operon_844               (    7) GACTACTGCATTGTAATGTAGTATAA  1 
+Operon_647               (    7) GACTACTGCATTGTAATGTAGTATAA  1 
+Operon_42                (    7) GACTACTGCATTGTAATGTAGTATAA  1 
+Operon_976               (    7) GACTTTCTCGGTGTACCGTGATATAA  1 
+Operon_797               (    7) GACTTTCTCGGTGTACCGTGATATAA  1 
+Operon_709               (    7) GACTTTCTCGGTGTACCGTGATATAA  1 
+Operon_682               (    7) GACTTTCTCGGTGTACCGTGATATAA  1 
+Operon_531               (    7) GACTTTCTCGGTGTACCGTGATATAA  1 
+Operon_527               (    7) GACTTTCTCGGTGTACCGTGATATAA  1 
+Operon_500               (    7) GACTTTCTCGGTGTACCGTGATATAA  1 
+Operon_386               (    7) GACTTTCTCGGTGTACCGTGATATAA  1 
+Operon_146               (    7) GACTTTCTCGGTGTACCGTGATATAA  1 
+Operon_36                (    7) GACTTTCTCGGTGTACCGTGATATAA  1 
+Operon_458               (    7) GACTTTCTCGGTGTACCGTGATATAA  1 
+Operon_410               (    7) GACTTTCTCGGTGTACCGTGATATAA  1 
+Operon_1185              (    7) GACTAGTGCATTATAATGTAGTATAA  1 
+Operon_1041              (    7) GACTAGTGCATTATAATGTAGTATAA  1 
+Operon_619               (    7) GACTTTCTCGGCGCACCGTGATATAA  1 
+Operon_689               (    7) GATTACTGCATTGTAATGTAGTATAA  1 
+Operon_629               (    7) GACTAGTGCATTGAAATGTAGTATAA  1 
+Operon_1140              (    7) GACTAGTGCATTAAAATGTAGTATAA  1 
+Operon_1108              (    7) GACTAGTGCATTAAAATGTAGTATAA  1 
+Operon_1131              (    7) GACTAGTGCATTAAAATGTAGTATAA  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif KWMTAYCGCAKTRYAMTGCGRTAKWM MEME-1 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 26 n= 620 bayes= 5.81781 E= 5.7e-287 
+ -1219  -1197    140     66 
+    52  -1197  -1234     57 
+    52    184  -1234   -495 
+ -1219  -1197  -1234    157 
+   130  -1197  -1234   -126 
+  -142    194   -144    -26 
+ -1219    240  -1234    -26 
+   -31  -1197    171   -126 
+ -1219    288  -1234  -1214 
+   104  -1197     68  -1214 
+ -1219  -1197    123     80 
+ -1219   -206  -1234    152 
+    72  -1203    111   -295 
+  -301    148  -1236     77 
+   147  -1201   -244  -1216 
+    75    160  -1239  -1216 
+ -1221    105  -1239    109 
+ -1221  -1201    250  -1216 
+  -131    208  -1239    -26 
+   -31  -1201    202  -1216 
+   -31   -106    156   -137 
+  -131  -1201  -1239    135 
+   152  -1201  -1239  -1216 
+  -500  -1201    147     57 
+    52  -1201  -1239     57 
+    61    178  -1239  -1216 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif KWMTAYCGCAKTRYAMTGCGRTAKWM MEME-1 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 26 nsites= 46 E= 5.7e-287 
+ 0.000000  0.000000  0.467391  0.532609 
+ 0.500000  0.000000  0.000000  0.500000 
+ 0.500000  0.489130  0.000000  0.010870 
+ 0.000000  0.000000  0.000000  1.000000 
+ 0.858696  0.000000  0.000000  0.141304 
+ 0.130435  0.521739  0.065217  0.282609 
+ 0.000000  0.717391  0.000000  0.282609 
+ 0.282609  0.000000  0.576087  0.141304 
+ 0.000000  1.000000  0.000000  0.000000 
+ 0.717391  0.000000  0.282609  0.000000 
+ 0.000000  0.000000  0.413043  0.586957 
+ 0.000000  0.032609  0.000000  0.967391 
+ 0.576085  0.000000  0.380433  0.043477 
+ 0.043478  0.380434  0.000000  0.576086 
+ 0.967390  0.000000  0.032608  0.000000 
+ 0.586956  0.413042  0.000000  0.000000 
+ 0.000000  0.282608  0.000000  0.717390 
+ 0.000000  0.000000  0.999999  0.000000 
+ 0.141303  0.576086  0.000000  0.282608 
+ 0.282608  0.000000  0.717390  0.000000 
+ 0.282608  0.065216  0.521738  0.130434 
+ 0.141303  0.000000  0.000000  0.858695 
+ 0.999999  0.000000  0.000000  0.000000 
+ 0.010869  0.000000  0.489129  0.499999 
+ 0.499999  0.000000  0.000000  0.499999 
+ 0.532608  0.467390  0.000000  0.000000 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif KWMTAYCGCAKTRYAMTGCGRTAKWM MEME-1 regular expression
+--------------------------------------------------------------------------------
+[TG][AT][AC]TA[CT][CT][GA]C[AG][TG]T[AG][TC]A[AC][TC]G[CT][GA][GA]TA[TG][AT][AC]
+--------------------------------------------------------------------------------
+
+
+
+
+Time  0.27 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+MOTIF YARTATATAACAWWTGTTATATAYTR MEME-2	width =  26  sites =  15  llr = 387  E-value = 4.4e-090
+********************************************************************************
+--------------------------------------------------------------------------------
+	Motif YARTATATAACAWWTGTTATATAYTR MEME-2 Description
+--------------------------------------------------------------------------------
+Simplified        A  :a3:a:a:aa:a55::::9:a:a::4
+pos.-specific     C  6::::::1::a::::::::::::7::
+probability       G  ::7::::::::::::a::1::::::6
+matrix            T  4::a:a:9::::55a:aa:a:a:3a:
+
+         bits    2.9           *               
+                 2.6           *    *          
+                 2.3           *    *          
+                 2.0           *    *          
+Relative         1.7           *    *          
+Entropy          1.4  * **** ****  **** ****** 
+(37.2 bits)      1.2 ************  *********** 
+                 0.9 ************  ************
+                 0.6 **************************
+                 0.3 **************************
+                 0.0 --------------------------
+
+Multilevel           CAGTATATAACATATGTTATATACTG
+consensus            T A         AT         T A
+sequence                                       
+                                               
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif YARTATATAACAWWTGTTATATAYTR MEME-2 sites sorted by position p-value
+--------------------------------------------------------------------------------
+Sequence name             Start   P-value                       Site         
+-------------             ----- ---------            --------------------------
+Operon_1234                   8  2.25e-14    GTATTGA CAGTATATAACAAATGTTATATACTG TA        
+Operon_203                    8  2.25e-14    GTATTGA CAGTATATAACAAATGTTATATACTG TA        
+Operon_769                    8  1.13e-13    TTGTTGA CAGTATATAACAAATGTTATATACTA TA        
+Operon_438                    8  1.13e-13    GTGTTGA CAGTATATAACAAATGTTATATACTA TA        
+Operon_7                      8  1.13e-13    GTGTTGA CAGTATATAACAAATGTTATATACTA TA        
+Operon_292                    8  8.41e-13    GTGTTGA CAATATATAACAAATGTTATATACTA TG        
+Operon_888                    8  8.41e-13    TTGTTGA CAATATATAACAAATGTTATATACTA TA        
+Operon_132                    8  8.41e-13    GTGTTGA CAATATATAACAAATGTTATATACTA TA        
+Operon_660                    8  8.41e-13    GTGTTGA CAATATATAACAAATGTTATATACTA TA        
+Operon_999                    8  8.41e-13    GTGTTGA CAATATATAACAAATGTTATATACTA TA        
+Operon_792                    8  8.41e-13    GTGTTGA CAATATATAACAAATGTTATATACTA TA        
+Operon_882                    8  8.41e-13    GCGTTGA CAATATATAACAAATGTTATATACTA TA        
+Operon_673                    8  2.36e-12    TGCTTGA CAATATATAACAAATGTTGTATACTA TA        
+Operon_345                    8  1.66e-11    GGGTTGA CAATATATAGCAAATGTTGTATACTA TA        
+Operon_222                    8  2.10e-10    CTATTGA CAATGCACAACATATGTTGTATACTT AA        
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif YARTATATAACAWWTGTTATATAYTR MEME-2 block diagrams
+--------------------------------------------------------------------------------
+SEQUENCE NAME            POSITION P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+Operon_1234                       2.2e-14  7_[+2]_2
+Operon_203                        2.2e-14  7_[+2]_2
+Operon_769                        1.1e-13  7_[+2]_2
+Operon_438                        1.1e-13  7_[+2]_2
+Operon_7                          1.1e-13  7_[+2]_2
+Operon_292                        8.4e-13  7_[+2]_2
+Operon_888                        8.4e-13  7_[+2]_2
+Operon_132                        8.4e-13  7_[+2]_2
+Operon_660                        8.4e-13  7_[+2]_2
+Operon_999                        8.4e-13  7_[+2]_2
+Operon_792                        8.4e-13  7_[+2]_2
+Operon_882                        8.4e-13  7_[+2]_2
+Operon_673                        2.4e-12  7_[+2]_2
+Operon_345                        1.7e-11  7_[+2]_2
+Operon_222                        2.1e-10  7_[+2]_2
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif YARTATATAACAWWTGTTATATAYTR MEME-2 in BLOCKS format
+--------------------------------------------------------------------------------
+BL   MOTIF YARTATATAACAWWTGTTATATAYTR width=26 seqs=15
+Operon_1234              (    8) CAGTATATAACAAATGTTATATACTG  1 
+Operon_203               (    8) CAGTATATAACAAATGTTATATACTG  1 
+Operon_769               (    8) CAGTATATAACAAATGTTATATACTA  1 
+Operon_438               (    8) CAGTATATAACAAATGTTATATACTA  1 
+Operon_7                 (    8) CAGTATATAACAAATGTTATATACTA  1 
+Operon_292               (    8) CAATATATAACAAATGTTATATACTA  1 
+Operon_888               (    8) CAATATATAACAAATGTTATATACTA  1 
+Operon_132               (    8) CAATATATAACAAATGTTATATACTA  1 
+Operon_660               (    8) CAATATATAACAAATGTTATATACTA  1 
+Operon_999               (    8) CAATATATAACAAATGTTATATACTA  1 
+Operon_792               (    8) CAATATATAACAAATGTTATATACTA  1 
+Operon_882               (    8) CAATATATAACAAATGTTATATACTA  1 
+Operon_673               (    8) CAATATATAACAAATGTTGTATACTA  1 
+Operon_345               (    8) CAATATATAGCAAATGTTGTATACTA  1 
+Operon_222               (    8) CAATGCACAACATATGTTGTATACTT  1 
+//
+
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif YARTATATAACAWWTGTTATATAYTR MEME-2 position-specific scoring matrix
+--------------------------------------------------------------------------------
+log-odds matrix: alength= 4 w= 26 n= 620 bayes= 7.06375 E= 4.4e-090 
+  -338    206  -1073     24 
+   152  -1035  -1073  -1053 
+    -7  -1035    192  -1053 
+ -1058  -1035  -1073    157 
+   147  -1035   -240  -1053 
+ -1058   -203  -1073    152 
+   152  -1035  -1073  -1053 
+ -1058     -3  -1073    136 
+   152  -1035  -1073  -1053 
+   147  -1035   -240  -1053 
+ -1058    288  -1073  -1053 
+   152  -1035  -1073  -1053 
+    42  -1037  -1075     66 
+    61  -1036  -1073     47 
+ -1058  -1037  -1074    157 
+ -1058  -1037    250  -1053 
+ -1058   -203  -1074    152 
+ -1058  -1037  -1074    157 
+   131  -1037    -41  -1053 
+ -1058  -1037  -1074    157 
+   147  -1037   -240  -1053 
+ -1058   -203  -1074    152 
+   152  -1037  -1074  -1053 
+ -1058    229  -1074     -2 
+ -1058  -1037  -1074    157 
+    19  -1037    168   -333 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif YARTATATAACAWWTGTTATATAYTR MEME-2 position-specific probability matrix
+--------------------------------------------------------------------------------
+letter-probability matrix: alength= 4 w= 26 nsites= 15 E= 4.4e-090 
+ 0.033333  0.566667  0.000000  0.400000 
+ 1.000000  0.000000  0.000000  0.000000 
+ 0.333333  0.000000  0.666667  0.000000 
+ 0.000000  0.000000  0.000000  1.000000 
+ 0.966667  0.000000  0.033333  0.000000 
+ 0.000000  0.033333  0.000000  0.966667 
+ 1.000000  0.000000  0.000000  0.000000 
+ 0.000000  0.133333  0.000000  0.866667 
+ 1.000000  0.000000  0.000000  0.000000 
+ 0.966667  0.000000  0.033333  0.000000 
+ 0.000000  1.000000  0.000000  0.000000 
+ 1.000000  0.000000  0.000000  0.000000 
+ 0.466665  0.000000  0.000000  0.533332 
+ 0.533333  0.000000  0.000000  0.466666 
+ 0.000000  0.000000  0.000000  0.999999 
+ 0.000000  0.000000  0.999999  0.000000 
+ 0.000000  0.033332  0.000000  0.966666 
+ 0.000000  0.000000  0.000000  0.999999 
+ 0.866666  0.000000  0.133332  0.000000 
+ 0.000000  0.000000  0.000000  0.999999 
+ 0.966666  0.000000  0.033332  0.000000 
+ 0.000000  0.033332  0.000000  0.966666 
+ 0.999999  0.000000  0.000000  0.000000 
+ 0.000000  0.666666  0.000000  0.333332 
+ 0.000000  0.000000  0.000000  0.999999 
+ 0.399999  0.000000  0.566666  0.033332 
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+	Motif YARTATATAACAWWTGTTATATAYTR MEME-2 regular expression
+--------------------------------------------------------------------------------
+[CT]A[GA]TATATAACA[TA][AT]TGTTATATA[CT]T[GA]
+--------------------------------------------------------------------------------
+
+
+
+
+Time  0.36 secs.
+
+********************************************************************************
+
+
+********************************************************************************
+SUMMARY OF MOTIFS
+********************************************************************************
+
+--------------------------------------------------------------------------------
+	Combined block diagrams: non-overlapping sites with p-value < 0.0001
+--------------------------------------------------------------------------------
+SEQUENCE NAME            COMBINED P-VALUE  MOTIF DIAGRAM
+-------------            ----------------  -------------
+Operon_42                        3.93e-08  6_[+1(2.45e-10)]_3
+Operon_647                       3.93e-08  6_[+1(2.45e-10)]_3
+Operon_844                       3.93e-08  6_[+1(2.45e-10)]_3
+Operon_926                       3.93e-08  6_[+1(2.45e-10)]_3
+Operon_79                        3.93e-08  6_[+1(2.45e-10)]_3
+Operon_96                        3.93e-08  6_[+1(2.45e-10)]_3
+Operon_7                         2.91e-11  7_[+2(1.13e-13)]_2
+Operon_689                       1.15e-06  6_[+1(8.19e-09)]_3
+Operon_438                       2.91e-11  7_[+2(1.13e-13)]_2
+Operon_882                       1.49e-10  7_[+2(8.41e-13)]_2
+Operon_769                       2.91e-11  7_[+2(1.13e-13)]_2
+Operon_792                       1.49e-10  7_[+2(8.41e-13)]_2
+Operon_999                       1.49e-10  7_[+2(8.41e-13)]_2
+Operon_660                       1.49e-10  7_[+2(8.41e-13)]_2
+Operon_132                       1.49e-10  7_[+2(8.41e-13)]_2
+Operon_888                       1.49e-10  7_[+2(8.41e-13)]_2
+Operon_673                       3.76e-10  7_[+2(2.36e-12)]_2
+Operon_345                       2.47e-09  7_[+2(1.66e-11)]_2
+Operon_292                       1.49e-10  7_[+2(8.41e-13)]_2
+Operon_203                       5.76e-12  7_[+2(2.25e-14)]_2
+Operon_1234                      5.76e-12  7_[+2(2.25e-14)]_2
+Operon_410                       3.34e-07  6_[+1(1.98e-09)]_3
+Operon_458                       3.34e-07  6_[+1(1.98e-09)]_3
+Operon_36                        3.34e-07  6_[+1(1.98e-09)]_3
+Operon_146                       3.34e-07  6_[+1(1.98e-09)]_3
+Operon_386                       3.34e-07  6_[+1(1.98e-09)]_3
+Operon_500                       3.34e-07  6_[+1(1.98e-09)]_3
+Operon_527                       3.34e-07  6_[+1(1.98e-09)]_3
+Operon_531                       3.34e-07  6_[+1(1.98e-09)]_3
+Operon_682                       3.34e-07  6_[+1(1.98e-09)]_3
+Operon_709                       3.34e-07  6_[+1(1.98e-09)]_3
+Operon_797                       3.34e-07  6_[+1(1.98e-09)]_3
+Operon_976                       3.34e-07  6_[+1(1.98e-09)]_3
+Operon_729                       6.12e-11  6_[+1(2.65e-13)]_3
+Operon_322                       1.54e-10  6_[+1(6.91e-13)]_3
+Operon_417                       1.54e-10  6_[+1(6.91e-13)]_3
+Operon_585                       1.54e-10  6_[+1(6.91e-13)]_3
+Operon_552                       1.93e-09  6_[+1(9.60e-12)]_3
+Operon_619                       1.08e-06  6_[+1(6.85e-09)]_3
+Operon_476                       2.20e-11  6_[+1(9.20e-14)]_3
+Operon_702                       2.20e-11  6_[+1(9.20e-14)]_3
+Operon_1131                      9.31e-07  6_[+1(1.09e-08)]_3
+Operon_629                       8.44e-07  6_[+1(9.73e-09)]_3
+Operon_174                       6.79e-03  35
+Operon_652                       4.08e-11  6_[+1(1.73e-13)]_3
+Operon_1041                      2.79e-07  6_[+1(2.14e-09)]_3
+Operon_1185                      2.79e-07  6_[+1(2.14e-09)]_3
+Operon_1108                      9.31e-07  6_[+1(1.09e-08)]_3
+Operon_1140                      9.31e-07  6_[+1(1.09e-08)]_3
+Operon_280                       1.48e-08  6_[+1(8.00e-11)]_3
+Operon_222                       3.84e-08  7_[+2(2.10e-10)]_2
+Operon_611                       1.47e-09  6_[+1(7.14e-12)]_3
+Operon_116                       1.47e-09  6_[+1(7.14e-12)]_3
+Operon_1068                      1.47e-09  6_[+1(7.14e-12)]_3
+Operon_1176                      1.10e-09  6_[+1(5.26e-12)]_3
+Operon_169                       1.10e-09  6_[+1(5.26e-12)]_3
+Operon_296                       1.10e-09  6_[+1(5.26e-12)]_3
+Operon_412                       1.10e-09  6_[+1(5.26e-12)]_3
+Operon_903                       1.10e-09  6_[+1(5.26e-12)]_3
+Operon_939                       1.10e-09  6_[+1(5.26e-12)]_3
+Operon_1153                      1.10e-09  6_[+1(5.26e-12)]_3
+Operon_1208                      1.10e-09  6_[+1(5.26e-12)]_3
+--------------------------------------------------------------------------------
+
+********************************************************************************
+
+
+********************************************************************************
+Stopped because the next motif E-value > 5.00e-02.
+********************************************************************************
+
+CPU: maximilian-HP-ZBook
+
+********************************************************************************

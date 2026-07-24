@@ -1,0 +1,86 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.3
+
+Operon_3248/1943-2003          CAAUAUAGUCAGUUUUUGACUAUAUUAUUUAUAUCGAAACGAGAUU..GA.GGGAUUCAAAAUG
+#=GR Operon_3248/1943-2003  PP **********************************************..**.*************
+Operon_16014/1010-1070         UCAUAUAGUCAUUUUUUGACUAUAUUAUUUAUAUCGAAACGAGAUU..GA.GGGAUUCAAAAUG
+#=GR Operon_16014/1010-1070 PP **********************************************..**.*************
+Operon_12136/1943-2003         AUAUAUAGUCAAUUAUUGACUAUAUUAUUUAUAUCGAAACGAGAUU..GA.GGAAUUCAAAAUG
+#=GR Operon_12136/1943-2003 PP **********************************************..**.*************
+Operon_13714/1943-2003         UUACAUAGUCAGUUUUUGACUAUAUUAUUUAUAUCGAAACGAGAUU..GA.GGGAUUUAAAAUG
+#=GR Operon_13714/1943-2003 PP **********************************************..**.*************
+Operon_11885/1943-2003         CUACAUAGUCAGUUUUUGACUAUAUUAUUUAUAUCGAAACGAGAUU..GA.GGGAUUCACAAUG
+#=GR Operon_11885/1943-2003 PP **********************************************..**.*************
+Operon_12107/1083-1143         CUACAUAGUCAGUUUUUGACUAUAUUAUUUAUAUCGAAACGAGAUU..GA.GGGAUUCACAAUG
+#=GR Operon_12107/1083-1143 PP **********************************************..**.*************
+Operon_13110/1943-2003         CAAUAUAGUCAGUUUUUGACUAUAUUGUUUGUAUCGAAACGAGAUU..GA.GGGAUUCAAAAUG
+#=GR Operon_13110/1943-2003 PP **********************************************..**.*************
+Operon_15990/1943-2003         CAAUAUAGUCAGUUUUUGACUAUAUUGUUUGUAUCGAAACGAGAUU..GA.GGGAUUCAAAAUG
+#=GR Operon_15990/1943-2003 PP **********************************************..**.*************
+Operon_17655/1943-2003         UUAUAUAGUCAGUUUUUGACUAUAUUAUUUAUAUCGAAACGAGACU..GA.GGUAUUCAAAAUG
+#=GR Operon_17655/1943-2003 PP **********************************************..**.*************
+Operon_13060/1943-2003         UCAUAUAGUCAGUUUUUGACUAUAUUAUUUAUGUCGAAACGAGAUU..GA.GGGAUUUAAAAUG
+#=GR Operon_13060/1943-2003 PP **********************************************..**.*************
+Operon_13965/1943-2003         CAAUAUAGUCAGUUUUUGACUAUAUUGUUUGUAUCGAAACGAGAUU..GA.GGGGCUCAAAAUG
+#=GR Operon_13965/1943-2003 PP **********************************************..**.*************
+Operon_45836/1943-2003         GUGCAUAAUCAUUUUUUGAUUAUACUAUUAAUAUCGAAAACACAUU..GA.GGAAAUAGAAAUG
+#=GR Operon_45836/1943-2003 PP **********************************************..**.*************
+Operon_3505/1943-2003          UAUCAUAACCGAUUAUCGGUUAUAUUGAAUUCAUCGAAACGAGAUU..GA.GGGAUUCAAAAUG
+#=GR Operon_3505/1943-2003  PP **********************************************..**.*************
+Operon_64283/1944-2003         GCAUAUAAUCAAUUUUUGAUUAUAUUAUUUAUAUCG-AAACACAUU..GA.GGUUAUUGAAAUG
+#=GR Operon_64283/1944-2003 PP ************************************.77779****..**.*************
+Operon_6574/1755-1815          CCAUGUAGUCUUUUUUCGAUUACAUUAAUCACAUAAACAACGCAAC..GA.GGCAACCGAAAUG
+#=GR Operon_6574/1755-1815  PP **********************************************..**.*************
+Operon_6006/1943-2003          CAAUGUAGUCUAUUUUCGAUUACAUUAAUCACAUAGACAACGCGAC..GA.GGUAAACGAAAUG
+#=GR Operon_6006/1943-2003  PP **********************************************..**.*************
+Operon_9102/1943-2003          CAAUGUAGUCUAUUUUCGAUUACAUUAAUCACAUAGACAACGCGAC..GA.GGUAAACGAAAUG
+#=GR Operon_9102/1943-2003  PP **********************************************..**.*************
+Operon_46120/1943-2003         GUGUAUAAUCAUUUUUUGAUGAUACUAUUAAUAUCGAAAACACAUU..GA.GGAAAUAGAAAUG
+#=GR Operon_46120/1943-2003 PP **********************************************..**.*************
+Operon_14865/1943-2003         ACACAUAACCGAUAAUCGGUUAUAUUCAAUUCAUCGAAACGAGAUU..GA.GGGAUUCAAAAUG
+#=GR Operon_14865/1943-2003 PP **********************************************..**.*************
+Operon_8151/1943-2003          CUAUGUAGUCUGUUUUCGAUUACAUUAAUCACAUAGACAACGCGGC..GA.GGCAAACAAAAUG
+#=GR Operon_8151/1943-2003  PP **********************************************..**.*************
+Operon_6727/1943-2003          CUGUGUAGUCUUUUUUCGAUUACAUUAAUCACAUAAACAACGCAAC..GA.GGCAACCGAAAUG
+#=GR Operon_6727/1943-2003  PP **********************************************..**.*************
+Operon_8199/1943-2003          UAAUGUAGUCUAUUUCCGAUUACAUUAAUCACAUAGACAACGCGAC..GA.GGCAAACAAAAUG
+#=GR Operon_8199/1943-2003  PP **********************************************..**.*************
+Operon_12729/1943-2003         CAAUAUAACCGAUUUUCGGUUAUAUUUAAUUCAUUGAAACGAUGCU..GA.GGCACUCAGAAUG
+#=GR Operon_12729/1943-2003 PP **********************************************..**.*************
+Operon_20133/1944-2003         CAAUGUAGUCUUAUUUCGACUACAUUAUUUAUAUCGACAACGAACU..GA.GGCAA-CAACAUG
+#=GR Operon_20133/1944-2003 PP **********************************************..**.99998.89*****
+Operon_7206/1943-2003          AUGCGUAGUCUGUUUUCGAUUACAUUAAUCACAUAGACAACGCGAC..GA.GGCAAGCAAAAUG
+#=GR Operon_7206/1943-2003  PP **********************************************..**.*************
+Operon_3540/1943-2003          ACAAAUAACCACUUAGUGGUUAUAUUUAAGUCAUCGAAACGAGAUU..GA.GGGUACGGCGAUG
+#=GR Operon_3540/1943-2003  PP **********************************************..**.*************
+Operon_17796/1943-2003         CUACGUUACCGAUUAUCGGUAACGU-GAUUGCACCGAAACAAAAAU.aGA.GGGAACUAUCAUG
+#=GR Operon_17796/1943-2003 PP *************************.77******************.999.*************
+Operon_64309/1944-2003         GAAUAUAAUCAUUUUUUGAUUAUACUAUCUUUAUCG-AAACGCACU..CA.GGACUUAAAAAUG
+#=GR Operon_64309/1944-2003 PP ************************************.555578888..88.*************
+Operon_27066/1943-2003         UUUUGUACCCGAUUUUCGAUUACAUUAAUUGCAUAGGCAACGCACU..GA.GGGAUACAGAAUG
+#=GR Operon_27066/1943-2003 PP **********************************************..**.*************
+Operon_14478/1948-2003         ACAUAUAAACCUUUUUGGUUUAUUAUCUACCCAUCUAAACAGGAGC..--.---AAAUGCUAUG
+#=GR Operon_14478/1948-2003 PP **********************************************........**********
+Operon_18320/1948-2003         ACAUAUAAACCUUUUUGGUUUAUUAUCUACCCAUCUAAACAGGAGC..--.---AAAUGCUAUG
+#=GR Operon_18320/1948-2003 PP **********************************************........**********
+Operon_16798/1948-2003         ACAUAUAAACCUUUUUGGUUUAUUAUCUAUCCAUCUAAAAAGGAGC..--.---UAAUGCUAUG
+#=GR Operon_16798/1948-2003 PP **********************************************........**********
+Operon_8108/1943-2003          UAAUGUAAUCAUUAUUUGAUUACAUUAUUU--AUCUAAACCAUGUAauGA.GGAUUAAUAUAUG
+#=GR Operon_8108/1943-2003  PP ******************************..6666*****999888799.*************
+Operon_9193/1946-2003          CCAUGUAAUCAUUAUUUGACUACAUUGAUUGUGACGAAACGACACU..--gGGUGAU--CUAUG
+#=GR Operon_9193/1946-2003  PP *********************************************9....6777777..*****
+Operon_16500/1948-2003         ACGUAUAAACCUUUUUGGUUUAUUAUCUACCCAUCUAAACAGGAGC..--.---GAAUGCUAUG
+#=GR Operon_16500/1948-2003 PP **********************************************........999*******
+Operon_16481/1948-2003         ACAUAUAAACCUUUUUGGUUUAUUAUCUGCCCAUCUAAACAGGAGC..--.---AAAUGCUAUG
+#=GR Operon_16481/1948-2003 PP **********************************************........**********
+Operon_66290/1946-2003         UAAUGUAAUCAAAUAAUGAUUACAUUGUUUUUAUCGAAAC---GAU..GC.GAGAUGAUUUAUG
+#=GR Operon_66290/1946-2003 PP **************************************55...555..55.99999999*****
+Operon_17631/2003-2063         GAACAUAACCGAAAAUCGGUUAUAUUUAUUUCAUCAAAGCGAGAUU..AA.GGGAUUAAAGAUG
+#=GR Operon_17631/2003-2063 PP **********************************************..**.*************
+Operon_26030/1949-2003         UGUAAUAACCAUUAUUUGGUUAUAUUAAUCGCAUCGAAACGACGAA..--.GGG--C--AUAUG
+#=GR Operon_26030/1949-2003 PP **************************************88888887.....533..7..99***
+Operon_2987/1948-2003          UAUCAUAUAGUGUUUUACUAUAUGAUAAUUGCGAUAGA---UAAAA..--.GGAUACUUCCAUG
+#=GR Operon_2987/1948-2003  PP ********************************996655...55554.....*************
+#=GC SS_cons                   ::<<<<<<<<<_____>>>>>>>>>:::::::::::::::::::::..::.:::::::::::::
+#=GC RF                        caauAUAauCaaUUUUuGauUAUauUaAUUacAUCGAAAccAaAac..GA.GGgaAucaaaAUG
+//

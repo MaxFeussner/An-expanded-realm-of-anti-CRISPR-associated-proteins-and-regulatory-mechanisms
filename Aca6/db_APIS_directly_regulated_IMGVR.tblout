@@ -1,0 +1,13 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+#
+# Program:         hmmscan
+# Version:         3.3 (Nov 2019)
+# Pipeline mode:   SCAN
+# Query file:      directly_regulated_proteins.faa
+# Target file:     /home/maximilian/PycharmProjects/CRISPR_ecrRNA/dbAPIS_2024.hmm
+# Option settings: hmmscan --tblout db_APIS_directly_regulated_IMGVR.tblout /home/maximilian/PycharmProjects/CRISPR_ecrRNA/dbAPIS_2024.hmm directly_regulated_proteins.faa 
+# Current dir:     /home/maximilian/PycharmProjects/NAR_Supplements/Aca6
+# Date:            Wed Nov 12 15:13:48 2025
+# [ok]

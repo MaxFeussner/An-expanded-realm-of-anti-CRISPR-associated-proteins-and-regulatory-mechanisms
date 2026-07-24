@@ -1,0 +1,33 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+AcrIC10              -          LHKJHKJH_25836       -            1.5e-16   55.1   0.1   1.8e-16   54.8   0.1   1.2   1   0   0   1   1   1   1 -
+AcrIC5               -          LHKJHKJH_14655       -              3e-19   63.5   0.5   3.9e-19   63.2   0.5   1.3   1   1   0   1   1   1   1 -
+APIS127              -          LHKJHKJH_30558       -             0.0025   10.5   0.0    0.0032   10.2   0.0   1.1   1   0   0   1   1   1   1 -
+AcrIC5               -          LHKJHKJH_29991       -            4.9e-05   17.6   0.1   9.2e-05   16.7   0.1   1.3   1   1   0   1   1   1   1 -
+AcrIE3               -          LHKJHKJH_28721       -            3.6e-05   18.1   1.8   6.2e-05   17.3   1.8   1.4   1   1   0   1   1   1   1 -
+AcrIC7               -          LHKJHKJH_02256       -              7e-57  183.9   4.1   7.7e-57  183.8   4.1   1.0   1   0   0   1   1   1   1 -
+AcrIC7               -          LHKJHKJH_02333       -            5.2e-57  184.3   4.2   5.8e-57  184.2   4.2   1.0   1   0   0   1   1   1   1 -
+AcrIF9               -          LHKJHKJH_21603       -            1.9e-05   18.5   0.0     2e-05   18.4   0.0   1.2   1   0   0   1   1   1   1 -
+AcrIF2-C2            -          LHKJHKJH_17205       -              3e-06   21.8   1.0   3.2e-06   21.7   1.0   1.1   1   0   0   1   1   1   1 -
+AcrIF2               -          LHKJHKJH_17205       -            0.00036   15.1   0.3   0.00042   14.9   0.3   1.2   1   0   0   1   1   1   1 -
+AcrIF2-C2            -          LHKJHKJH_25812       -            2.7e-06   21.9   0.8     3e-06   21.8   0.8   1.1   1   0   0   1   1   1   1 -
+AcrIF2               -          LHKJHKJH_25812       -            0.00017   16.1   0.2   0.00021   15.9   0.2   1.2   1   0   0   1   1   1   1 -
+AcrIF2-C2            -          LHKJHKJH_30006       -            3.7e-10   34.4   0.6   4.9e-10   33.9   0.6   1.1   1   0   0   1   1   1   1 -
+AcrIF2               -          LHKJHKJH_30006       -              2e-05   19.2   0.1   2.9e-05   18.6   0.1   1.2   1   0   0   1   1   1   1 -
+AcrIF23              -          LHKJHKJH_17366       -              2e-50  165.1   3.5   2.4e-50  164.9   3.5   1.2   1   0   0   1   1   1   1 -
+AcrIF9               -          LHKJHKJH_25704       -            5.2e-09   29.9   0.2   9.7e-09   29.0   0.2   1.6   1   1   0   1   1   1   1 -
+AcrIE4               -          LHKJHKJH_17401       -            5.7e-29   95.6   1.0     6e-29   95.5   1.0   1.0   1   0   0   1   1   1   1 -
+AcrIE4-IF7           -          LHKJHKJH_17401       -            1.6e-16   54.7   0.1   1.7e-16   54.6   0.1   1.0   1   0   0   1   1   1   1 -
+AcrIC8               -          LHKJHKJH_16907       -              4e-05   17.8   0.3     7e-05   17.1   0.3   1.6   1   1   0   1   1   1   1 -
+AcrIF9               -          LHKJHKJH_23346       -            5.3e-11   36.3   0.0   6.3e-11   36.0   0.0   1.2   1   0   0   1   1   1   1 -
+#
+# Program:         hmmscan
+# Version:         3.3 (Nov 2019)
+# Pipeline mode:   SCAN
+# Query file:      directly_regulated_proteins_1.faa
+# Target file:     /home/maximilian/PycharmProjects/CRISPR_ecrRNA/dbAPIS_2024.hmm
+# Option settings: hmmscan --tblout db_APIS_directly_regulated_IMGVR.tblout /home/maximilian/PycharmProjects/CRISPR_ecrRNA/dbAPIS_2024.hmm directly_regulated_proteins_1.faa 
+# Current dir:     /home/maximilian/PycharmProjects/CRISPR_ecrRNA/Aca_NZ/Aca10/Aca10_workflow
+# Date:            Tue Sep  2 15:48:07 2025
+# [ok]

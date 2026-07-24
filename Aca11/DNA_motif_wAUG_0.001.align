@@ -1,0 +1,80 @@
+# STOCKHOLM 1.0
+#=GF AU Infernal 1.1.3
+
+Operon_1140/1953-2003         AGCAAUUUUAGCAGUAGCAAUUGCUUGGUAUUCAGGAGAUAAUAAAAAAUG
+#=GR Operon_1140/1953-2003 PP ***************************************************
+Operon_1185/1953-2003         AGCAAUUUUAGCAGUAGCAAUCGCUUGGUAUUCAGGAGAUAAUAAAAAAUG
+#=GR Operon_1185/1953-2003 PP ***************************************************
+Operon_552/1953-2003          AGCAAUUUUGGCAAUCGCUAUUGCUUUGUAUUCAGGAGAUAAUAAAAAAUG
+#=GR Operon_552/1953-2003  PP ***************************************************
+Operon_1108/1953-2003         AGCAAUUUUAGCAGUAGUAAUCGCUUGGUAUUCAGGAGAUAAUAAAAAAUG
+#=GR Operon_1108/1953-2003 PP ***************************************************
+Operon_169/1953-2003          AGCAAUUUUGGCGAUCGCUAUUGCUUGGUAUUCAGGAGAUAAUAAAAAAUG
+#=GR Operon_169/1953-2003  PP ***************************************************
+Operon_280/1953-2003          AGCAAUUUUGGCGAUCGCUAUUGCUUGGUAUUCAGGAGAUAAUAAAAAAUG
+#=GR Operon_280/1953-2003  PP ***************************************************
+Operon_296/1953-2003          AGCAAUUUUGGCGAUCGCUAUUGCUUGGUAUUCAGGAGAUAAUAAAAAAUG
+#=GR Operon_296/1953-2003  PP ***************************************************
+Operon_322/1953-2003          AGCAAUUUUGGCGAUCGCUAUUGCUUGGUAUUCAGGAGAUAAUAAAAAAUG
+#=GR Operon_322/1953-2003  PP ***************************************************
+Operon_417/1953-2003          AGCAAUUUUGGCGAUCGCUAUUGCUUGGUAUUCAGGAGAUAAUAAAAAAUG
+#=GR Operon_417/1953-2003  PP ***************************************************
+Operon_476/1762-1812          AGCAAUUUUGGCGAUCGCUAUUGCUUGGUAUUCAGGAGAUAAUAAAAAAUG
+#=GR Operon_476/1762-1812  PP ***************************************************
+Operon_585/1953-2003          AGCAAUUUUGGCGAUCGCUAUUGCUUGGUAUUCAGGAGAUAAUAAAAAAUG
+#=GR Operon_585/1953-2003  PP ***************************************************
+Operon_611/1953-2003          AGCAAUUUUGGCGAUCGCUAUUGCUUGGUAUUCAGGAGAUAAUAAAAAAUG
+#=GR Operon_611/1953-2003  PP ***************************************************
+Operon_652/1953-2003          AGCAAUUUUGGCGAUCGCUAUUGCUUGGUAUUCAGGAGAUAAUAAAAAAUG
+#=GR Operon_652/1953-2003  PP ***************************************************
+Operon_702/1953-2003          AGCAAUUUUGGCGAUCGCUAUUGCUUGGUAUUCAGGAGAUAAUAAAAAAUG
+#=GR Operon_702/1953-2003  PP ***************************************************
+Operon_629/1953-2003          AGCAAUUUUAGCAGUAGCAAUAGCUUGGUAUUCAGGAGAUAAUAAAAAAUG
+#=GR Operon_629/1953-2003  PP ***************************************************
+Operon_729/1953-2003          AGCAAUGUUGGCGAUCGCUAUUGCUUGGUAUUCAGGAGAUAAUAAAAAAUG
+#=GR Operon_729/1953-2003  PP ***************************************************
+Operon_1041/1953-2003         AGCAAUUUUAGCAGUAGCAAUCGCUUGGUAUUCAGGAGAUAAUAAUAAAUG
+#=GR Operon_1041/1953-2003 PP ***************************************************
+Operon_1080/1953-2003         AGCAAUUUUAGCAGUAGUAAUCGCUUGGUAUUCAGGAGACAAUAAAAAAUG
+#=GR Operon_1080/1953-2003 PP ***************************************************
+Operon_1131/1953-2003         AGCAAUUUUAGCAGUAGUAAUCGCUUGGUAUUCAGGAGACAAUAAAAAAUG
+#=GR Operon_1131/1953-2003 PP ***************************************************
+Operon_116/1953-2003          AGCAAUUUUGGCAAUCGCUAUUGCUUGGUAUUCGGGAGAUAAUAAAAAAUG
+#=GR Operon_116/1953-2003  PP ***************************************************
+Operon_903/1953-2003          AGCAAUUUUGGCAAUCGCUAUUGCUUGGUAUUCGGGAGAUAAUAAAAAAUG
+#=GR Operon_903/1953-2003  PP ***************************************************
+Operon_1068/1953-2003         AGCAAUUUUGGCAAUCGCUAUUGCUUGGUAUUCGGGAGAUAAUAAAAAAUG
+#=GR Operon_1068/1953-2003 PP ***************************************************
+Operon_1153/1953-2003         AGCAAUUUUGGCAAUCGCUAUUGCUUGGUAUUCGGGAGAUAAUAAAAAAUG
+#=GR Operon_1153/1953-2003 PP ***************************************************
+Operon_1176/1953-2003         AGCAAUUUUGGCAAUCGCUAUUGCUUGGUAUUCGGGAGAUAAUAAAAAAUG
+#=GR Operon_1176/1953-2003 PP ***************************************************
+Operon_1208/1953-2003         AGCAAUUUUGGCAAUCGCUAUUGCUUGGUAUUCGGGAGAUAAUAAAAAAUG
+#=GR Operon_1208/1953-2003 PP ***************************************************
+Operon_174/1953-2003          AGCAAUUUUGGCGAUCGCUAUUGCUUGGUAUUCAGGAGAUAACAAAAAAUG
+#=GR Operon_174/1953-2003  PP ***************************************************
+Operon_412/1953-2003          AGCAAUUUUGGCGAUCGCUAUUGCUUGGUAUUCAGGAGAUAACAAAAAAUG
+#=GR Operon_412/1953-2003  PP ***************************************************
+Operon_823/1953-2003          AGCAAUUUUGGCGAUCGCUAUUGCUUGGUAUUCAGGAGAUAACAAAAAAUG
+#=GR Operon_823/1953-2003  PP ***************************************************
+Operon_939/1953-2003          AGCAAUUUUGGCAAUCGCUAUUGCUUGGUAUUCGGGAGAUAACAAAAAAUG
+#=GR Operon_939/1953-2003  PP ***************************************************
+Operon_760/1954-2003          AGCAAUUUUAGCAAUCGCUAUCGCUUGGUAUUCAGGAGACAACAA-AAAUG
+#=GR Operon_760/1954-2003  PP *******************************************99.99***
+Operon_79/1956-2003           UGCAAUGCUAGCAGUUUUCAUCGCAUUGUACGCAGGAG---AUAAAAAAUG
+#=GR Operon_79/1956-2003   PP **************************************...**********
+Operon_96/1956-2003           UGCAAUGCUAGCAGUUUUCAUCGCAUUGUACGCAGGAG---AUAAAAAAUG
+#=GR Operon_96/1956-2003   PP **************************************...**********
+Operon_926/1956-2003          UGCAAUACUAGCUAUUUUUAUUGCGUUGUACGCAGGAG---AUAAAAAAUG
+#=GR Operon_926/1956-2003  PP **************************************...**********
+Operon_42/1956-2003           UGCAAUGCUAGCUAUUUUUAUUGCGUUGUACGCAGGAG---AUAAAAAAUG
+#=GR Operon_42/1956-2003   PP **************************************...**********
+Operon_647/1956-2003          UGCAAUGCUAGCUAUUUUUAUUGCGUUGUACGCAGGAG---AUAAAAAAUG
+#=GR Operon_647/1956-2003  PP **************************************...**********
+Operon_689/1956-2003          UGCAAUGCUAGCUAUUUUUAUUGCGUUGUACGCAGGAG---AUAAAAAAUG
+#=GR Operon_689/1956-2003  PP **************************************...**********
+Operon_844/1956-2003          UGCAAUGCUAGCUAUUUUUAUUGCGUUGUACGCAGGAG---AUAAAAAAUG
+#=GR Operon_844/1956-2003  PP **************************************...**********
+#=GC SS_cons                  <<<<<<<---<<____>>>>>>>>>::::::::::::::::::::::::::
+#=GC RF                       aGCaAUuUUAGCaAUuGCaAUuGCuUgGUAUUCAGGAGAUAAUAAAAAAUG
+//

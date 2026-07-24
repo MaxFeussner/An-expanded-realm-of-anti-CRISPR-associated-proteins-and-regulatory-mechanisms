@@ -1,0 +1,20 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+AcrIIC5              -          LHKJHKJH_04890       -            3.3e-05   18.5   1.1   0.00014   16.5   1.1   1.9   1   1   0   1   1   1   1 -
+AcrIIC3              -          LHKJHKJH_03828       -            9.3e-66  213.6   1.1     1e-65  213.4   1.1   1.0   1   0   0   1   1   1   1 -
+AcrIIC3              -          LHKJHKJH_10869       -            4.8e-67  217.7   1.6   5.2e-67  217.6   1.6   1.0   1   0   0   1   1   1   1 -
+AcrIIC3              -          LHKJHKJH_12143       -            3.6e-66  214.9   1.1   3.9e-66  214.8   1.1   1.0   1   0   0   1   1   1   1 -
+AcrIIC3              -          LHKJHKJH_01122       -            9.8e-66  213.5   0.6   1.1e-65  213.4   0.6   1.0   1   0   0   1   1   1   1 -
+AcrIIC3              -          LHKJHKJH_12358       -            3.6e-68  221.3   1.8     4e-68  221.2   1.8   1.0   1   0   0   1   1   1   1 -
+AcrIIC3              -          LHKJHKJH_32797       -            3.9e-67  218.0   2.0   4.3e-67  217.9   2.0   1.0   1   0   0   1   1   1   1 -
+#
+# Program:         hmmscan
+# Version:         3.3 (Nov 2019)
+# Pipeline mode:   SCAN
+# Query file:      directly_regulated_proteins_1.faa
+# Target file:     /home/maximilian/PycharmProjects/CRISPR_ecrRNA/dbAPIS_2024.hmm
+# Option settings: hmmscan --tblout db_APIS_directly_regulated_IMGVR.tblout /home/maximilian/PycharmProjects/CRISPR_ecrRNA/dbAPIS_2024.hmm directly_regulated_proteins_1.faa 
+# Current dir:     /home/maximilian/PycharmProjects/CRISPR_ecrRNA/Aca_NZ/Aca3/Aca3_workflow
+# Date:            Tue Sep  2 15:41:11 2025
+# [ok]

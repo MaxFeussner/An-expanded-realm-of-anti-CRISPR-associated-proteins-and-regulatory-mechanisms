@@ -1,0 +1,19 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+AcrIF11              -          LHKJHKJH_04292       -            9.7e-19   62.1   0.9   1.2e-18   61.8   0.9   1.0   1   0   0   1   1   1   1 -
+AcrIC7               -          LHKJHKJH_04292       -               0.15    6.6   7.6     0.067    7.7   2.5   2.5   1   1   2   3   3   3   0 -
+AcrIF11              -          LHKJHKJH_29669       -            3.9e-18   60.1   0.9   4.6e-18   59.9   0.9   1.0   1   0   0   1   1   1   1 -
+AcrIF11              -          LHKJHKJH_04378       -            1.1e-16   55.5   0.8   1.3e-16   55.2   0.8   1.1   1   0   0   1   1   1   1 -
+AcrIF11              -          LHKJHKJH_01348       -            2.5e-22   73.7   1.5   3.1e-22   73.4   1.5   1.1   1   0   0   1   1   1   1 -
+AcrIF11              -          LHKJHKJH_24772       -            2.1e-18   61.0   1.6   2.6e-18   60.7   1.6   1.1   1   0   0   1   1   1   1 -
+#
+# Program:         hmmscan
+# Version:         3.3 (Nov 2019)
+# Pipeline mode:   SCAN
+# Query file:      directly_regulated_proteins_1.faa
+# Target file:     /home/maximilian/PycharmProjects/CRISPR_ecrRNA/dbAPIS_2024.hmm
+# Option settings: hmmscan --tblout db_APIS_directly_regulated_IMGVR.tblout /home/maximilian/PycharmProjects/CRISPR_ecrRNA/dbAPIS_2024.hmm directly_regulated_proteins_1.faa 
+# Current dir:     /home/maximilian/PycharmProjects/CRISPR_ecrRNA/Aca_NZ/Aca7/Aca7_workflow
+# Date:            Tue Sep  2 15:47:38 2025
+# [ok]

@@ -1,0 +1,80 @@
+# STOCKHOLM 1.0
+#=GF AU CMfinder (infernal 1.1)
+
+#=GS Operon_128   WT 1.00
+#=GS Operon_2792  WT 1.00
+#=GS Operon_4770  WT 1.00
+#=GS Operon_5201  WT 1.00
+#=GS Operon_7190  WT 1.00
+#=GS Operon_7270  WT 1.00
+#=GS Operon_7512  WT 1.00
+#=GS Operon_8018  WT 1.00
+#=GS Operon_13507 WT 1.00
+#=GS Operon_17137 WT 1.00
+#=GS Operon_18513 WT 1.00
+#=GS Operon_18537 WT 1.00
+#=GS Operon_20321 WT 1.00
+#=GS Operon_21098 WT 1.00
+#=GS Operon_21171 WT 1.00
+#=GS Operon_32660 WT 1.00
+#=GS Operon_43039 WT 1.00
+#=GS Operon_65217 WT 1.00
+
+#=GS Operon_128   DE 10..47	62.5362
+#=GS Operon_2792  DE 10..47	61.6632
+#=GS Operon_4770  DE 10..47	61.5992
+#=GS Operon_5201  DE 9..46	50.9572
+#=GS Operon_7190  DE 9..46	45.0332
+#=GS Operon_7270  DE 10..47	63.8522
+#=GS Operon_7512  DE 1..47	39.6319
+#=GS Operon_8018  DE 12..49	64.7682
+#=GS Operon_13507 DE 9..46	51.4802
+#=GS Operon_17137 DE 10..47	66.0022
+#=GS Operon_18513 DE 10..47	65.0862
+#=GS Operon_18537 DE 10..47	64.0852
+#=GS Operon_20321 DE 12..49	51.6256
+#=GS Operon_21098 DE 8..45	47.3982
+#=GS Operon_21171 DE 10..47	40.143
+#=GS Operon_32660 DE 10..47	64.4432
+#=GS Operon_43039 DE 8..45	37.5049
+#=GS Operon_65217 DE 10..47	50.3522
+
+Operon_128           GGCACACUGUG--CCUAUUG-CGA-AUU-AG--------GCACAAUGUGCC
+#=GR Operon_128   SS <<<<<<.<<<<..<<<<..........>.>>........>>>>>.>>>>>>
+Operon_2792          GGCACAUUGUU--CCUAUUG-AGA-AAU-AG--------GAACAAUGUUCC
+#=GR Operon_2792  SS <<.<<<<<<<<..<<<<..........>.>>........>>>>>>>>>.>>
+Operon_4770          GGCACAUUGUG--CCUAUUG-UGU-AUU-AG--------GCACAUUGUGCC
+#=GR Operon_4770  SS <<<<<<.<<<<..<<<<..........>.>>........>>>>>.>>>>>>
+Operon_5201          GGAACAGUGUU--CCUCUUU-ACA-CGG-AG--------GAACAUUGUUCC
+#=GR Operon_5201  SS <<<<<<<<<<<..<<<<..........>.>>........>>>>>>>>>>>>
+Operon_7190          GGAACAGCGUU--CCUCUUU-ACG-CGG-AG--------GAACAUUGUUCC
+#=GR Operon_7190  SS <<<<<<<.<<<..<<<<..........>.>>........>>>>.>>>>>>>
+Operon_7270          GGCACAUUGUG--CCUAUUG-UGC-AUU-AG--------GCACAAUGUGCC
+#=GR Operon_7270  SS <<<<<<<<<<<..<<<<..........>.>>........>>>>>>>>>>>>
+Operon_7512          GGCACAUUGUG--CCUAUUGAUGAGAUU--GCGGAUUACGCACAAUGUGCC
+#=GR Operon_7512  SS <<<<<<<<<<<..<<.<..........>..>........>>>>>>>>>>>>
+Operon_8018          GGCACAUUGUG--CCUAUUG-CGC-AUU-AG--------GCACAAUGUGCC
+#=GR Operon_8018  SS <<<<<<<<<<<..<<<<..........>.>>........>>>>>>>>>>>>
+Operon_13507         GGAACAGUGUU--CCUCUUU-ACA-CAG-AG--------GAACAUUGUUCC
+#=GR Operon_13507 SS <<<<<<<<<<<..<<<<..........>.>>........>>>>>>>>>>>>
+Operon_17137         GGCACAUUGUG--CCUAUUG-CGA-AUU-AG--------GCACAAUGUGCC
+#=GR Operon_17137 SS <<<<<<<<<<<..<<<<..........>.>>........>>>>>>>>>>>>
+Operon_18513         GGCACAUUGUG--CCUAUUG-UGA-AUU-AG--------GCACAAUGUGCC
+#=GR Operon_18513 SS <<<<<<<<<<<..<<<<..........>.>>........>>>>>>>>>>>>
+Operon_18537         GGCACAUUGUG--CCUAUUG-CGG-AUU-AG--------GCACAAUGUGCC
+#=GR Operon_18537 SS <<<<<<<<<<<..<<<<..........>.>>........>>>>>>>>>>>>
+Operon_20321         GGCACAUUGUG--CCUAUUG-C-A-AUUGAG--------GCACGAUGUGCC
+#=GR Operon_20321 SS <<<<<<<<<<<..<<<<..........>.>>........>>>>>>>>>>>>
+Operon_21098         GGCGCGUUAUG--CCUAUUG-CCA-CAA-AG--------GAACAAUGUUCC
+#=GR Operon_21098 SS <<.<<<<<.<...<<<.............>>........>.>.>>>>>.>>
+Operon_21171         GGCGCGUUAUG--CCUAUUG-CGCGACU--G--------GAACAAUGUUCC
+#=GR Operon_21171 SS <<.<<<<<.<...<<.<..........>..>........>.>.>>>>>.>>
+Operon_32660         GGCACAUUGUG--CCUAUUG-CGU-AUU-AG--------GCACAAUGUGCC
+#=GR Operon_32660 SS <<<<<<<<<<<..<<<<..........>.>>........>>>>>>>>>>>>
+Operon_43039         GGCGCGUUGUUUGCCU--UG-AAC-AAU-AG--------GAACAUUGUGCC
+#=GR Operon_43039 SS <<<<<<.<<<<..<<<.............>>........>>>>>.>>>>>>
+Operon_65217         GGCGCUUUGUU--CCUAUUG-CCA-AGA-AG--------GAACAUCGUUCC
+#=GR Operon_65217 SS <<.<<..<<<<..<<<.............>>........>>>>>..>>.>>
+#=GC SS_cons         <<<<<<<<<<<..<<<<___.___.__>.>>........>>>>>>>>>>>>
+#=GC RF              xxxxxxxxxxx..xxxxxxx.xxx.xxx.xx........xxxxxxxxxxxx
+//

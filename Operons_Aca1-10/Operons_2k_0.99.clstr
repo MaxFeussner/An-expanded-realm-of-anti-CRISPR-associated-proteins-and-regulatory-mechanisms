@@ -1,0 +1,6632 @@
+>Cluster 0
+0	21771aa, >Operon_39695... *
+>Cluster 1
+0	21738aa, >Operon_40056... *
+>Cluster 2
+0	21735aa, >Operon_40451... *
+>Cluster 3
+0	19631aa, >Operon_23367... *
+>Cluster 4
+0	19602aa, >Operon_41791... *
+>Cluster 5
+0	19531aa, >Operon_39975... *
+>Cluster 6
+0	19370aa, >Operon_21761... *
+1	19370aa, >Operon_68628... at 100.00%
+>Cluster 7
+0	18576aa, >Operon_26936... *
+>Cluster 8
+0	2765aa, >Operon_21267... at 99.86%
+1	2697aa, >Operon_21316... at 100.00%
+2	4868aa, >Operon_21327... at 99.98%
+3	18253aa, >Operon_33773... *
+4	7971aa, >Operon_33853... at 100.00%
+5	3660aa, >Operon_34352... at 100.00%
+6	3855aa, >Operon_34637... at 99.97%
+>Cluster 9
+0	14487aa, >Operon_21788... *
+1	6619aa, >Operon_23778... at 100.00%
+2	6614aa, >Operon_68622... at 100.00%
+3	6620aa, >Operon_68817... at 100.00%
+>Cluster 10
+0	14463aa, >Operon_24187... *
+1	6605aa, >Operon_25138... at 99.89%
+2	6596aa, >Operon_69097... at 100.00%
+>Cluster 11
+0	14299aa, >Operon_22997... *
+1	6431aa, >Operon_25140... at 99.98%
+2	5226aa, >Operon_69093... at 100.00%
+3	6417aa, >Operon_69451... at 100.00%
+>Cluster 12
+0	14114aa, >Operon_24547... *
+1	6224aa, >Operon_69374... at 100.00%
+>Cluster 13
+0	13627aa, >Operon_22338... *
+>Cluster 14
+0	13290aa, >Operon_67788... *
+>Cluster 15
+0	13130aa, >Operon_65741... *
+1	3267aa, >Operon_65797... at 99.94%
+2	13130aa, >Operon_65883... at 99.98%
+3	13130aa, >Operon_65890... at 99.98%
+4	13130aa, >Operon_65921... at 99.98%
+5	13130aa, >Operon_65939... at 99.98%
+>Cluster 16
+0	12659aa, >Operon_49045... *
+1	12659aa, >Operon_49240... at 100.00%
+>Cluster 17
+0	12461aa, >Operon_64586... *
+>Cluster 18
+0	11919aa, >Operon_18434... *
+>Cluster 19
+0	4025aa, >Operon_20510... at 100.00%
+1	11598aa, >Operon_20632... *
+>Cluster 20
+0	11350aa, >Operon_25592... *
+>Cluster 21
+0	11217aa, >Operon_27482... *
+1	4601aa, >Operon_28517... at 100.00%
+>Cluster 22
+0	11205aa, >Operon_55754... *
+>Cluster 23
+0	10723aa, >Operon_65814... *
+>Cluster 24
+0	10550aa, >Operon_48508... *
+1	10550aa, >Operon_48683... at 99.94%
+>Cluster 25
+0	10549aa, >Operon_18216... *
+>Cluster 26
+0	10538aa, >Operon_29486... *
+>Cluster 27
+0	10438aa, >Operon_31766... *
+>Cluster 28
+0	10230aa, >Operon_45964... *
+>Cluster 29
+0	10166aa, >Operon_35943... *
+>Cluster 30
+0	10088aa, >Operon_41824... *
+>Cluster 31
+0	10069aa, >Operon_41898... *
+>Cluster 32
+0	8749aa, >Operon_19627... at 100.00%
+1	10006aa, >Operon_19992... *
+2	3962aa, >Operon_33850... at 100.00%
+3	10006aa, >Operon_33908... at 100.00%
+4	10006aa, >Operon_33950... at 100.00%
+5	10006aa, >Operon_34413... at 100.00%
+>Cluster 33
+0	5427aa, >Operon_21245... at 99.94%
+1	5436aa, >Operon_21279... at 100.00%
+2	9909aa, >Operon_21307... *
+3	9909aa, >Operon_33796... at 100.00%
+4	9013aa, >Operon_33915... at 100.00%
+5	8769aa, >Operon_34647... at 100.00%
+>Cluster 34
+0	9799aa, >Operon_31607... *
+1	9799aa, >Operon_31802... at 99.91%
+>Cluster 35
+0	9799aa, >Operon_31778... *
+>Cluster 36
+0	9768aa, >Operon_46614... *
+>Cluster 37
+0	6653aa, >Operon_47468... at 100.00%
+1	9748aa, >Operon_55562... *
+>Cluster 38
+0	9648aa, >Operon_19461... *
+>Cluster 39
+0	9643aa, >Operon_43377... *
+>Cluster 40
+0	4971aa, >Operon_19503... at 99.98%
+1	9610aa, >Operon_19517... *
+2	9610aa, >Operon_20010... at 100.00%
+3	9610aa, >Operon_21230... at 100.00%
+4	9610aa, >Operon_21254... at 100.00%
+5	4135aa, >Operon_21295... at 100.00%
+6	3199aa, >Operon_21320... at 100.00%
+7	9610aa, >Operon_33808... at 100.00%
+8	9610aa, >Operon_33838... at 100.00%
+9	7208aa, >Operon_33860... at 100.00%
+10	9610aa, >Operon_33870... at 100.00%
+11	9610aa, >Operon_33883... at 99.99%
+12	9610aa, >Operon_33895... at 100.00%
+13	5152aa, >Operon_33924... at 100.00%
+14	8895aa, >Operon_33964... at 100.00%
+15	7456aa, >Operon_34346... at 100.00%
+16	9610aa, >Operon_34401... at 100.00%
+17	7478aa, >Operon_34633... at 99.96%
+18	2951aa, >Operon_34643... at 100.00%
+>Cluster 41
+0	7140aa, >Operon_31563... at 99.96%
+1	8253aa, >Operon_31570... at 100.00%
+2	9610aa, >Operon_31580... *
+3	8508aa, >Operon_31588... at 100.00%
+4	9607aa, >Operon_31596... at 99.97%
+5	6661aa, >Operon_31642... at 99.98%
+>Cluster 42
+0	9610aa, >Operon_31623... *
+>Cluster 43
+0	4282aa, >Operon_42922... at 100.00%
+1	6501aa, >Operon_42991... at 99.94%
+2	5546aa, >Operon_43132... at 99.98%
+3	4410aa, >Operon_43615... at 100.00%
+4	9572aa, >Operon_43871... *
+5	6897aa, >Operon_43886... at 99.91%
+6	4282aa, >Operon_43899... at 100.00%
+7	8869aa, >Operon_43914... at 99.92%
+8	5709aa, >Operon_43932... at 99.98%
+9	8815aa, >Operon_43948... at 99.95%
+10	7661aa, >Operon_43958... at 99.66%
+11	5561aa, >Operon_43971... at 99.98%
+12	4410aa, >Operon_43984... at 100.00%
+13	5709aa, >Operon_43992... at 100.00%
+14	7689aa, >Operon_44001... at 99.61%
+15	6763aa, >Operon_44011... at 99.97%
+>Cluster 44
+0	9571aa, >Operon_45625... *
+>Cluster 45
+0	9570aa, >Operon_28397... *
+>Cluster 46
+0	6528aa, >Operon_24327... at 99.88%
+1	9564aa, >Operon_24335... *
+2	4286aa, >Operon_25732... at 99.93%
+3	7694aa, >Operon_25733... at 99.84%
+4	4455aa, >Operon_25737... at 99.93%
+5	9564aa, >Operon_25824... at 99.91%
+6	7659aa, >Operon_25833... at 99.88%
+7	9564aa, >Operon_33710... at 99.93%
+8	4450aa, >Operon_33716... at 99.93%
+9	7659aa, >Operon_33719... at 99.90%
+10	4992aa, >Operon_33722... at 99.92%
+11	6202aa, >Operon_33723... at 99.92%
+>Cluster 47
+0	9547aa, >Operon_50720... *
+>Cluster 48
+0	9515aa, >Operon_31648... *
+1	9515aa, >Operon_31738... at 99.99%
+2	9515aa, >Operon_31751... at 99.99%
+3	9515aa, >Operon_31791... at 99.97%
+>Cluster 49
+0	9400aa, >Operon_20498... *
+1	9400aa, >Operon_20559... at 100.00%
+2	9400aa, >Operon_20649... at 100.00%
+3	8880aa, >Operon_20736... at 100.00%
+4	9400aa, >Operon_20767... at 100.00%
+5	9400aa, >Operon_28038... at 100.00%
+6	9400aa, >Operon_28062... at 100.00%
+7	9400aa, >Operon_29007... at 100.00%
+>Cluster 50
+0	9328aa, >Operon_30227... *
+>Cluster 51
+0	9219aa, >Operon_44402... *
+>Cluster 52
+0	9198aa, >Operon_55787... *
+>Cluster 53
+0	9194aa, >Operon_19434... *
+>Cluster 54
+0	9182aa, >Operon_8375... *
+1	9182aa, >Operon_17124... at 99.95%
+>Cluster 55
+0	9077aa, >Operon_67176... at 99.44%
+1	9153aa, >Operon_67181... *
+2	9060aa, >Operon_67188... at 99.55%
+3	9085aa, >Operon_67194... at 99.78%
+4	8584aa, >Operon_67217... at 99.83%
+>Cluster 56
+0	9113aa, >Operon_16963... *
+>Cluster 57
+0	9089aa, >Operon_26015... *
+>Cluster 58
+0	9066aa, >Operon_49428... *
+>Cluster 59
+0	9000aa, >Operon_43582... *
+>Cluster 60
+0	8996aa, >Operon_63473... *
+>Cluster 61
+0	8989aa, >Operon_44480... *
+>Cluster 62
+0	8896aa, >Operon_45524... *
+>Cluster 63
+0	8866aa, >Operon_45177... *
+>Cluster 64
+0	8796aa, >Operon_46448... *
+>Cluster 65
+0	8732aa, >Operon_23094... *
+>Cluster 66
+0	8680aa, >Operon_44017... *
+>Cluster 67
+0	8640aa, >Operon_46550... *
+1	8640aa, >Operon_49480... at 100.00%
+>Cluster 68
+0	8627aa, >Operon_10404... *
+>Cluster 69
+0	8605aa, >Operon_43966... *
+>Cluster 70
+0	8294aa, >Operon_30065... *
+1	8294aa, >Operon_30680... at 99.06%
+>Cluster 71
+0	8293aa, >Operon_48756... *
+>Cluster 72
+0	8275aa, >Operon_30543... *
+>Cluster 73
+0	8254aa, >Operon_18978... *
+>Cluster 74
+0	8227aa, >Operon_66167... *
+>Cluster 75
+0	8204aa, >Operon_25869... *
+1	7835aa, >Operon_26439... at 100.00%
+>Cluster 76
+0	8193aa, >Operon_41895... *
+>Cluster 77
+0	8170aa, >Operon_65089... *
+>Cluster 78
+0	8117aa, >Operon_64250... *
+>Cluster 79
+0	8094aa, >Operon_49143... *
+>Cluster 80
+0	8094aa, >Operon_63678... *
+>Cluster 81
+0	7991aa, >Operon_61871... *
+>Cluster 82
+0	7978aa, >Operon_59239... at 100.00%
+1	7990aa, >Operon_59291... *
+>Cluster 83
+0	7834aa, >Operon_19486... at 100.00%
+1	7967aa, >Operon_37662... *
+>Cluster 84
+0	7959aa, >Operon_66422... *
+>Cluster 85
+0	7931aa, >Operon_34615... *
+>Cluster 86
+0	7882aa, >Operon_25864... *
+1	7882aa, >Operon_26444... at 99.97%
+2	6073aa, >Operon_34392... at 99.88%
+>Cluster 87
+0	7206aa, >Operon_26430... at 99.72%
+1	7846aa, >Operon_34598... *
+>Cluster 88
+0	7836aa, >Operon_24908... *
+1	6750aa, >Operon_69035... at 99.07%
+2	6760aa, >Operon_69409... at 100.00%
+>Cluster 89
+0	7806aa, >Operon_25844... *
+1	2784aa, >Operon_27548... at 99.78%
+2	7806aa, >Operon_35525... at 99.96%
+>Cluster 90
+0	7794aa, >Operon_26398... *
+1	5901aa, >Operon_26406... at 100.00%
+>Cluster 91
+0	7785aa, >Operon_24142... at 99.81%
+1	7790aa, >Operon_25726... *
+>Cluster 92
+0	7779aa, >Operon_51784... *
+>Cluster 93
+0	7777aa, >Operon_45236... *
+>Cluster 94
+0	7671aa, >Operon_43703... *
+>Cluster 95
+0	7639aa, >Operon_3033... *
+>Cluster 96
+0	7603aa, >Operon_36271... *
+>Cluster 97
+0	7601aa, >Operon_36316... *
+>Cluster 98
+0	7572aa, >Operon_63228... *
+>Cluster 99
+0	7554aa, >Operon_47848... *
+>Cluster 100
+0	7541aa, >Operon_32249... *
+>Cluster 101
+0	7525aa, >Operon_65207... *
+>Cluster 102
+0	7500aa, >Operon_49718... *
+1	4449aa, >Operon_65133... at 100.00%
+>Cluster 103
+0	7491aa, >Operon_17625... *
+>Cluster 104
+0	7366aa, >Operon_33634... *
+>Cluster 105
+0	7361aa, >Operon_66661... *
+>Cluster 106
+0	7355aa, >Operon_19603... *
+1	4725aa, >Operon_26940... at 100.00%
+>Cluster 107
+0	7348aa, >Operon_50798... *
+>Cluster 108
+0	7338aa, >Operon_55734... *
+>Cluster 109
+0	7316aa, >Operon_26670... *
+1	7316aa, >Operon_26763... at 99.95%
+>Cluster 110
+0	7278aa, >Operon_62497... *
+1	7278aa, >Operon_62583... at 100.00%
+>Cluster 111
+0	5302aa, >Operon_26302... at 100.00%
+1	7272aa, >Operon_26339... *
+2	7272aa, >Operon_26385... at 100.00%
+>Cluster 112
+0	7257aa, >Operon_48326... *
+>Cluster 113
+0	7222aa, >Operon_22015... *
+>Cluster 114
+0	7196aa, >Operon_19407... *
+>Cluster 115
+0	7170aa, >Operon_48577... *
+>Cluster 116
+0	7161aa, >Operon_45658... *
+1	5872aa, >Operon_45834... at 99.88%
+>Cluster 117
+0	7129aa, >Operon_47034... *
+>Cluster 118
+0	7128aa, >Operon_67827... *
+>Cluster 119
+0	7127aa, >Operon_30644... *
+>Cluster 120
+0	7125aa, >Operon_62419... *
+>Cluster 121
+0	7123aa, >Operon_19985... *
+1	7123aa, >Operon_21292... at 100.00%
+2	3628aa, >Operon_33817... at 99.97%
+3	6255aa, >Operon_33825... at 100.00%
+4	7123aa, >Operon_33973... at 100.00%
+>Cluster 122
+0	7121aa, >Operon_32600... *
+>Cluster 123
+0	7117aa, >Operon_45083... *
+>Cluster 124
+0	7112aa, >Operon_2828... *
+>Cluster 125
+0	7098aa, >Operon_63912... *
+>Cluster 126
+0	7095aa, >Operon_9560... *
+>Cluster 127
+0	7089aa, >Operon_26651... *
+>Cluster 128
+0	7084aa, >Operon_36436... *
+>Cluster 129
+0	7077aa, >Operon_27956... *
+>Cluster 130
+0	7071aa, >Operon_64643... *
+>Cluster 131
+0	7068aa, >Operon_44356... *
+>Cluster 132
+0	7059aa, >Operon_21389... *
+>Cluster 133
+0	6974aa, >Operon_4468... *
+1	6454aa, >Operon_4493... at 99.92%
+2	6974aa, >Operon_19047... at 100.00%
+3	6454aa, >Operon_19072... at 99.92%
+4	6974aa, >Operon_35902... at 99.94%
+5	6974aa, >Operon_37951... at 99.90%
+>Cluster 134
+0	6966aa, >Operon_30036... *
+>Cluster 135
+0	6962aa, >Operon_47917... *
+>Cluster 136
+0	6960aa, >Operon_35204... *
+>Cluster 137
+0	6960aa, >Operon_63490... *
+>Cluster 138
+0	6941aa, >Operon_67834... *
+>Cluster 139
+0	6939aa, >Operon_18480... *
+>Cluster 140
+0	5724aa, >Operon_20273... at 100.00%
+1	5724aa, >Operon_20279... at 100.00%
+2	5268aa, >Operon_23864... at 100.00%
+3	6929aa, >Operon_23934... *
+4	5997aa, >Operon_24867... at 99.25%
+5	5997aa, >Operon_24890... at 99.25%
+6	5987aa, >Operon_35844... at 99.30%
+7	5268aa, >Operon_36599... at 100.00%
+8	5410aa, >Operon_36616... at 99.98%
+9	5268aa, >Operon_42984... at 100.00%
+10	5911aa, >Operon_43269... at 99.86%
+11	5431aa, >Operon_49178... at 100.00%
+>Cluster 141
+0	6929aa, >Operon_24044... *
+>Cluster 142
+0	6929aa, >Operon_24411... *
+1	6929aa, >Operon_35751... at 99.60%
+2	6676aa, >Operon_36621... at 99.52%
+3	6439aa, >Operon_42914... at 99.74%
+4	6299aa, >Operon_43608... at 99.81%
+>Cluster 143
+0	6927aa, >Operon_49764... *
+>Cluster 144
+0	6902aa, >Operon_38983... *
+1	6902aa, >Operon_68469... at 100.00%
+>Cluster 145
+0	6827aa, >Operon_45653... *
+>Cluster 146
+0	2240aa, >Operon_3095... at 99.24%
+1	2284aa, >Operon_3128... at 99.26%
+2	2308aa, >Operon_3219... at 99.22%
+3	2240aa, >Operon_3310... at 99.06%
+4	2240aa, >Operon_3403... at 99.06%
+5	2284aa, >Operon_3412... at 99.30%
+6	2280aa, >Operon_3428... at 99.30%
+7	2240aa, >Operon_3437... at 99.06%
+8	2240aa, >Operon_3588... at 99.06%
+9	2314aa, >Operon_3682... at 100.00%
+10	2280aa, >Operon_3683... at 100.00%
+11	2240aa, >Operon_3718... at 99.29%
+12	2240aa, >Operon_3743... at 99.15%
+13	2306aa, >Operon_3782... at 99.13%
+14	2240aa, >Operon_3801... at 99.29%
+15	2284aa, >Operon_3875... at 99.08%
+16	2240aa, >Operon_3974... at 99.78%
+17	2240aa, >Operon_4022... at 99.33%
+18	2280aa, >Operon_4074... at 99.08%
+19	2306aa, >Operon_4195... at 99.26%
+20	2240aa, >Operon_4203... at 99.11%
+21	2282aa, >Operon_4307... at 99.08%
+22	2240aa, >Operon_4316... at 99.06%
+23	2280aa, >Operon_4374... at 99.30%
+24	2240aa, >Operon_4551... at 99.06%
+25	2240aa, >Operon_4571... at 99.06%
+26	2240aa, >Operon_4578... at 100.00%
+27	2240aa, >Operon_4595... at 99.06%
+28	2240aa, >Operon_4620... at 99.06%
+29	2240aa, >Operon_4692... at 99.06%
+30	2240aa, >Operon_4716... at 99.06%
+31	2240aa, >Operon_4717... at 99.06%
+32	2240aa, >Operon_4726... at 100.00%
+33	2240aa, >Operon_4735... at 99.06%
+34	2240aa, >Operon_4755... at 99.06%
+35	2240aa, >Operon_4790... at 99.20%
+36	2240aa, >Operon_4813... at 99.06%
+37	2240aa, >Operon_4814... at 99.06%
+38	2240aa, >Operon_4844... at 99.06%
+39	2240aa, >Operon_5049... at 99.06%
+40	2240aa, >Operon_5099... at 99.06%
+41	2240aa, >Operon_5379... at 100.00%
+42	2240aa, >Operon_5470... at 99.06%
+43	6826aa, >Operon_6176... *
+44	2240aa, >Operon_6503... at 99.06%
+45	4240aa, >Operon_6762... at 99.36%
+46	2240aa, >Operon_6853... at 100.00%
+47	2240aa, >Operon_6869... at 99.06%
+48	2240aa, >Operon_6973... at 100.00%
+49	2240aa, >Operon_7119... at 99.06%
+50	2240aa, >Operon_7128... at 100.00%
+51	4240aa, >Operon_7743... at 99.36%
+52	2240aa, >Operon_8388... at 99.87%
+53	2240aa, >Operon_9006... at 99.02%
+54	2240aa, >Operon_9711... at 99.15%
+55	6826aa, >Operon_12482... at 100.00%
+56	5796aa, >Operon_12584... at 99.76%
+57	4240aa, >Operon_13233... at 99.79%
+58	6826aa, >Operon_13825... at 99.99%
+59	6826aa, >Operon_14049... at 99.85%
+60	5796aa, >Operon_14070... at 99.76%
+61	4240aa, >Operon_14557... at 99.36%
+62	6826aa, >Operon_14579... at 99.85%
+63	2240aa, >Operon_68308... at 100.00%
+64	2240aa, >Operon_68332... at 99.11%
+65	2241aa, >Operon_68347... at 99.15%
+66	2337aa, >Operon_68357... at 100.00%
+>Cluster 147
+0	6822aa, >Operon_4918... *
+1	6822aa, >Operon_10674... at 100.00%
+>Cluster 148
+0	6811aa, >Operon_28610... *
+1	5226aa, >Operon_61647... at 100.00%
+2	6811aa, >Operon_61788... at 99.46%
+>Cluster 149
+0	6800aa, >Operon_30053... *
+>Cluster 150
+0	6760aa, >Operon_49160... *
+>Cluster 151
+0	6754aa, >Operon_63756... *
+>Cluster 152
+0	6715aa, >Operon_57140... *
+1	6715aa, >Operon_57168... at 99.96%
+2	6715aa, >Operon_57243... at 99.97%
+3	6715aa, >Operon_57258... at 99.99%
+4	6715aa, >Operon_57264... at 99.97%
+>Cluster 153
+0	6670aa, >Operon_22584... *
+1	6429aa, >Operon_68780... at 100.00%
+>Cluster 154
+0	6666aa, >Operon_24443... *
+1	6659aa, >Operon_69059... at 100.00%
+>Cluster 155
+0	6665aa, >Operon_46208... *
+>Cluster 156
+0	6662aa, >Operon_48966... *
+>Cluster 157
+0	6655aa, >Operon_22115... *
+1	6619aa, >Operon_24657... at 99.97%
+2	4563aa, >Operon_68648... at 99.98%
+3	6624aa, >Operon_69376... at 99.97%
+>Cluster 158
+0	6408aa, >Operon_21600... at 99.31%
+1	6653aa, >Operon_24458... *
+>Cluster 159
+0	6628aa, >Operon_46497... *
+1	6628aa, >Operon_49464... at 100.00%
+>Cluster 160
+0	6602aa, >Operon_67214... *
+>Cluster 161
+0	6580aa, >Operon_17179... *
+>Cluster 162
+0	6577aa, >Operon_14257... *
+>Cluster 163
+0	6576aa, >Operon_27470... *
+>Cluster 164
+0	6557aa, >Operon_21947... *
+1	6557aa, >Operon_21970... at 100.00%
+2	6557aa, >Operon_67977... at 100.00%
+3	6557aa, >Operon_67987... at 100.00%
+>Cluster 165
+0	4889aa, >Operon_45690... at 100.00%
+1	6544aa, >Operon_45796... *
+>Cluster 166
+0	6541aa, >Operon_49407... *
+1	4743aa, >Operon_49863... at 100.00%
+2	4743aa, >Operon_49892... at 100.00%
+3	4743aa, >Operon_50072... at 100.00%
+4	4743aa, >Operon_50101... at 100.00%
+5	4742aa, >Operon_50119... at 100.00%
+6	4743aa, >Operon_50137... at 100.00%
+7	4743aa, >Operon_55831... at 100.00%
+8	6541aa, >Operon_62697... at 100.00%
+>Cluster 167
+0	6538aa, >Operon_43498... *
+>Cluster 168
+0	6488aa, >Operon_35590... *
+>Cluster 169
+0	6475aa, >Operon_43736... *
+>Cluster 170
+0	6464aa, >Operon_44229... *
+>Cluster 171
+0	6454aa, >Operon_51606... *
+1	6454aa, >Operon_51739... at 100.00%
+>Cluster 172
+0	6442aa, >Operon_11146... *
+1	6442aa, >Operon_21409... at 100.00%
+>Cluster 173
+0	6436aa, >Operon_60429... *
+>Cluster 174
+0	6413aa, >Operon_27346... at 99.98%
+1	6431aa, >Operon_27422... *
+2	6425aa, >Operon_27457... at 99.98%
+>Cluster 175
+0	6399aa, >Operon_39084... at 100.00%
+1	6427aa, >Operon_59247... *
+>Cluster 176
+0	6425aa, >Operon_64724... *
+>Cluster 177
+0	6417aa, >Operon_67449... *
+>Cluster 178
+0	6410aa, >Operon_49980... *
+>Cluster 179
+0	6381aa, >Operon_21895... *
+1	6374aa, >Operon_23046... at 99.92%
+>Cluster 180
+0	6379aa, >Operon_36213... *
+1	6379aa, >Operon_36561... at 100.00%
+>Cluster 181
+0	5701aa, >Operon_41006... at 99.68%
+1	5423aa, >Operon_58614... at 99.96%
+2	6363aa, >Operon_58996... *
+3	5881aa, >Operon_59030... at 99.90%
+4	5881aa, >Operon_59110... at 99.90%
+>Cluster 182
+0	6349aa, >Operon_24420... *
+>Cluster 183
+0	6341aa, >Operon_21711... *
+1	6341aa, >Operon_22433... at 100.00%
+>Cluster 184
+0	6339aa, >Operon_35253... *
+>Cluster 185
+0	6330aa, >Operon_59465... *
+>Cluster 186
+0	6317aa, >Operon_35714... *
+>Cluster 187
+0	6315aa, >Operon_27150... *
+>Cluster 188
+0	6315aa, >Operon_50308... *
+>Cluster 189
+0	6294aa, >Operon_24174... *
+1	6201aa, >Operon_69313... at 100.00%
+>Cluster 190
+0	6294aa, >Operon_25509... *
+1	3923aa, >Operon_34419... at 100.00%
+2	2498aa, >Operon_34459... at 100.00%
+>Cluster 191
+0	6221aa, >Operon_21534... at 99.74%
+1	6291aa, >Operon_68926... *
+>Cluster 192
+0	6289aa, >Operon_25194... *
+>Cluster 193
+0	6285aa, >Operon_21606... *
+>Cluster 194
+0	4690aa, >Operon_22596... at 100.00%
+1	4456aa, >Operon_22633... at 99.28%
+2	6016aa, >Operon_23734... at 99.85%
+3	6285aa, >Operon_24577... *
+4	6285aa, >Operon_25388... at 99.86%
+>Cluster 195
+0	6283aa, >Operon_58809... *
+>Cluster 196
+0	6282aa, >Operon_25819... *
+1	6282aa, >Operon_35117... at 100.00%
+>Cluster 197
+0	6278aa, >Operon_20373... *
+1	6278aa, >Operon_34959... at 100.00%
+>Cluster 198
+0	6276aa, >Operon_3670... *
+>Cluster 199
+0	6274aa, >Operon_24198... *
+1	6274aa, >Operon_69327... at 100.00%
+>Cluster 200
+0	6268aa, >Operon_23915... at 99.89%
+1	6274aa, >Operon_31918... *
+2	3093aa, >Operon_36637... at 99.74%
+3	3138aa, >Operon_45145... at 99.68%
+4	3819aa, >Operon_45569... at 99.92%
+5	3698aa, >Operon_50160... at 99.97%
+6	6274aa, >Operon_50500... at 99.97%
+>Cluster 201
+0	6272aa, >Operon_25431... *
+1	6272aa, >Operon_34573... at 100.00%
+>Cluster 202
+0	6271aa, >Operon_50741... *
+>Cluster 203
+0	6267aa, >Operon_46828... *
+>Cluster 204
+0	6267aa, >Operon_63688... *
+1	2669aa, >Operon_64307... at 100.00%
+>Cluster 205
+0	6266aa, >Operon_25030... *
+>Cluster 206
+0	6263aa, >Operon_25241... *
+1	6231aa, >Operon_69151... at 99.95%
+>Cluster 207
+0	6260aa, >Operon_64918... *
+>Cluster 208
+0	6259aa, >Operon_29978... *
+1	4839aa, >Operon_32014... at 99.98%
+>Cluster 209
+0	6240aa, >Operon_68731... *
+>Cluster 210
+0	6239aa, >Operon_45476... *
+>Cluster 211
+0	6234aa, >Operon_25654... *
+1	4941aa, >Operon_69394... at 100.00%
+>Cluster 212
+0	6229aa, >Operon_11472... *
+>Cluster 213
+0	6229aa, >Operon_21628... *
+1	6225aa, >Operon_68587... at 100.00%
+>Cluster 214
+0	6225aa, >Operon_21744... *
+1	6222aa, >Operon_25334... at 100.00%
+2	6186aa, >Operon_68621... at 100.00%
+3	6222aa, >Operon_69204... at 100.00%
+>Cluster 215
+0	6207aa, >Operon_100... at 100.00%
+1	4960aa, >Operon_24064... at 99.86%
+2	6225aa, >Operon_24105... *
+3	6223aa, >Operon_69335... at 100.00%
+>Cluster 216
+0	6222aa, >Operon_23104... *
+>Cluster 217
+0	6222aa, >Operon_25285... *
+>Cluster 218
+0	6218aa, >Operon_66919... *
+1	6218aa, >Operon_66960... at 100.00%
+2	6218aa, >Operon_67113... at 100.00%
+>Cluster 219
+0	6206aa, >Operon_14361... *
+>Cluster 220
+0	6202aa, >Operon_2792... *
+>Cluster 221
+0	6202aa, >Operon_10433... *
+>Cluster 222
+0	6187aa, >Operon_63980... *
+>Cluster 223
+0	6170aa, >Operon_49375... *
+>Cluster 224
+0	6166aa, >Operon_7441... *
+1	6166aa, >Operon_10351... at 100.00%
+>Cluster 225
+0	6163aa, >Operon_48856... *
+>Cluster 226
+0	6161aa, >Operon_49944... *
+1	6161aa, >Operon_49973... at 100.00%
+>Cluster 227
+0	6160aa, >Operon_19203... *
+>Cluster 228
+0	6152aa, >Operon_32624... *
+>Cluster 229
+0	4647aa, >Operon_23470... at 99.98%
+1	6147aa, >Operon_25037... *
+2	4525aa, >Operon_38164... at 100.00%
+3	4525aa, >Operon_38278... at 100.00%
+4	4525aa, >Operon_38952... at 99.96%
+5	4684aa, >Operon_40578... at 100.00%
+6	4696aa, >Operon_40603... at 99.98%
+7	6147aa, >Operon_69123... at 99.95%
+>Cluster 230
+0	2652aa, >Operon_22081... at 99.02%
+1	5144aa, >Operon_28548... at 99.98%
+2	6147aa, >Operon_68728... *
+>Cluster 231
+0	6143aa, >Operon_3540... *
+>Cluster 232
+0	6142aa, >Operon_16580... *
+>Cluster 233
+0	2560aa, >Operon_19351... at 100.00%
+1	6134aa, >Operon_34071... *
+>Cluster 234
+0	6133aa, >Operon_29858... *
+>Cluster 235
+0	6125aa, >Operon_17500... *
+1	4125aa, >Operon_21687... at 99.78%
+2	4125aa, >Operon_21752... at 99.78%
+3	4125aa, >Operon_23070... at 99.27%
+4	6125aa, >Operon_23225... at 99.98%
+5	4125aa, >Operon_24074... at 99.56%
+6	4125aa, >Operon_29273... at 99.76%
+7	6125aa, >Operon_38536... at 100.00%
+8	4125aa, >Operon_38559... at 99.78%
+9	6125aa, >Operon_38862... at 99.79%
+10	3981aa, >Operon_39022... at 99.77%
+11	4125aa, >Operon_39053... at 99.78%
+12	4125aa, >Operon_39134... at 99.78%
+13	2872aa, >Operon_39273... at 99.69%
+14	4125aa, >Operon_39498... at 99.78%
+15	6125aa, >Operon_39558... at 100.00%
+16	6125aa, >Operon_40900... at 100.00%
+17	2735aa, >Operon_59589... at 99.67%
+18	6125aa, >Operon_59684... at 99.69%
+19	6125aa, >Operon_59834... at 99.97%
+20	4263aa, >Operon_59983... at 99.79%
+21	4297aa, >Operon_59994... at 99.53%
+22	5902aa, >Operon_60163... at 100.00%
+23	4256aa, >Operon_60252... at 99.79%
+24	4271aa, >Operon_60447... at 99.98%
+25	4270aa, >Operon_60496... at 99.79%
+26	4263aa, >Operon_60573... at 99.79%
+27	6125aa, >Operon_60608... at 100.00%
+28	4256aa, >Operon_60891... at 99.27%
+29	4263aa, >Operon_60991... at 99.79%
+30	6125aa, >Operon_61148... at 100.00%
+31	6125aa, >Operon_61281... at 99.79%
+32	6125aa, >Operon_61442... at 99.79%
+33	6125aa, >Operon_61474... at 99.97%
+34	6125aa, >Operon_61721... at 99.77%
+35	6125aa, >Operon_61838... at 99.97%
+36	6125aa, >Operon_61949... at 99.33%
+37	4312aa, >Operon_61986... at 99.44%
+38	6125aa, >Operon_62025... at 100.00%
+39	6125aa, >Operon_62126... at 99.97%
+40	6125aa, >Operon_62179... at 99.97%
+41	4125aa, >Operon_68614... at 99.78%
+42	6125aa, >Operon_68994... at 99.98%
+43	3586aa, >Operon_69288... at 100.00%
+>Cluster 236
+0	4125aa, >Operon_21772... at 100.00%
+1	4125aa, >Operon_22028... at 99.98%
+2	4125aa, >Operon_23436... at 100.00%
+3	4125aa, >Operon_24706... at 99.98%
+4	6125aa, >Operon_24743... *
+5	4125aa, >Operon_24804... at 99.98%
+6	4125aa, >Operon_25071... at 99.95%
+7	4125aa, >Operon_28620... at 99.95%
+8	6084aa, >Operon_29025... at 100.00%
+9	4125aa, >Operon_39142... at 99.93%
+10	4125aa, >Operon_40051... at 99.98%
+11	4125aa, >Operon_40387... at 99.98%
+12	4289aa, >Operon_40581... at 99.98%
+13	4298aa, >Operon_40591... at 100.00%
+14	4312aa, >Operon_59262... at 99.88%
+15	4125aa, >Operon_68639... at 100.00%
+16	4125aa, >Operon_69048... at 99.98%
+17	4125aa, >Operon_69234... at 100.00%
+18	2839aa, >Operon_69382... at 100.00%
+19	3692aa, >Operon_69400... at 99.97%
+20	5249aa, >Operon_69439... at 99.98%
+>Cluster 237
+0	4236aa, >Operon_107... at 100.00%
+1	4262aa, >Operon_18682... at 100.00%
+2	6125aa, >Operon_32440... *
+3	6125aa, >Operon_39674... at 99.95%
+4	6125aa, >Operon_40163... at 99.95%
+5	4299aa, >Operon_40774... at 100.00%
+6	6125aa, >Operon_62060... at 99.92%
+>Cluster 238
+0	6125aa, >Operon_39282... *
+1	4356aa, >Operon_59928... at 99.01%
+>Cluster 239
+0	4262aa, >Operon_18661... at 99.98%
+1	4619aa, >Operon_21734... at 99.96%
+2	4614aa, >Operon_25301... at 99.96%
+3	5301aa, >Operon_28244... at 99.58%
+4	4125aa, >Operon_28650... at 99.68%
+5	2986aa, >Operon_28705... at 99.93%
+6	4125aa, >Operon_28741... at 99.68%
+7	4125aa, >Operon_28771... at 99.95%
+8	4125aa, >Operon_28795... at 99.95%
+9	3905aa, >Operon_28938... at 99.92%
+10	4377aa, >Operon_28993... at 99.84%
+11	4125aa, >Operon_29046... at 99.95%
+12	4125aa, >Operon_29094... at 99.95%
+13	4125aa, >Operon_29135... at 99.95%
+14	4125aa, >Operon_29162... at 99.95%
+15	4125aa, >Operon_29331... at 99.95%
+16	5169aa, >Operon_38056... at 99.92%
+17	4125aa, >Operon_38114... at 99.68%
+18	4125aa, >Operon_38329... at 99.68%
+19	4125aa, >Operon_38406... at 99.66%
+20	5886aa, >Operon_38423... at 99.76%
+21	4125aa, >Operon_38435... at 99.68%
+22	4125aa, >Operon_38474... at 99.68%
+23	4125aa, >Operon_38522... at 99.68%
+24	4125aa, >Operon_38636... at 99.68%
+25	4125aa, >Operon_38787... at 99.98%
+26	4125aa, >Operon_38904... at 99.68%
+27	4125aa, >Operon_39354... at 100.00%
+28	4125aa, >Operon_39909... at 100.00%
+29	4125aa, >Operon_40353... at 99.68%
+30	6125aa, >Operon_40397... *
+31	4125aa, >Operon_40715... at 100.00%
+32	4125aa, >Operon_40760... at 100.00%
+33	5302aa, >Operon_40802... at 99.57%
+34	4125aa, >Operon_40814... at 100.00%
+35	4125aa, >Operon_45911... at 99.68%
+36	4125aa, >Operon_48382... at 99.71%
+37	6125aa, >Operon_48391... at 99.51%
+38	4125aa, >Operon_48406... at 99.68%
+39	3827aa, >Operon_59073... at 99.95%
+40	4263aa, >Operon_59127... at 99.91%
+41	4287aa, >Operon_59160... at 99.95%
+42	4263aa, >Operon_59310... at 100.00%
+43	4263aa, >Operon_59413... at 99.95%
+44	4263aa, >Operon_60117... at 99.58%
+45	4256aa, >Operon_60233... at 99.58%
+46	3810aa, >Operon_60270... at 99.76%
+47	4307aa, >Operon_60365... at 99.56%
+48	4263aa, >Operon_60384... at 99.53%
+49	4349aa, >Operon_60550... at 99.56%
+50	4262aa, >Operon_60684... at 99.58%
+51	4293aa, >Operon_60703... at 99.58%
+52	4263aa, >Operon_60731... at 99.58%
+53	3810aa, >Operon_61862... at 99.74%
+54	2735aa, >Operon_62276... at 99.71%
+55	4557aa, >Operon_69458... at 99.96%
+>Cluster 240
+0	6125aa, >Operon_41048... *
+1	6125aa, >Operon_59570... at 99.97%
+2	6125aa, >Operon_61938... at 99.22%
+3	6125aa, >Operon_62153... at 99.18%
+>Cluster 241
+0	6125aa, >Operon_61335... *
+>Cluster 242
+0	6125aa, >Operon_61503... *
+>Cluster 243
+0	6124aa, >Operon_20082... *
+>Cluster 244
+0	6120aa, >Operon_43979... *
+>Cluster 245
+0	6108aa, >Operon_28106... *
+>Cluster 246
+0	6099aa, >Operon_62970... *
+>Cluster 247
+0	6096aa, >Operon_42298... *
+1	6096aa, >Operon_42369... at 100.00%
+>Cluster 248
+0	6095aa, >Operon_27050... *
+>Cluster 249
+0	6095aa, >Operon_67077... *
+>Cluster 250
+0	6091aa, >Operon_32510... *
+>Cluster 251
+0	6083aa, >Operon_52354... *
+1	6083aa, >Operon_55304... at 100.00%
+>Cluster 252
+0	6080aa, >Operon_40474... *
+1	5987aa, >Operon_61264... at 100.00%
+>Cluster 253
+0	6080aa, >Operon_64576... *
+1	6080aa, >Operon_64777... at 100.00%
+2	6080aa, >Operon_64909... at 100.00%
+>Cluster 254
+0	6072aa, >Operon_69116... *
+>Cluster 255
+0	6059aa, >Operon_33480... *
+>Cluster 256
+0	6058aa, >Operon_29601... *
+>Cluster 257
+0	6057aa, >Operon_63616... *
+>Cluster 258
+0	6055aa, >Operon_46267... *
+>Cluster 259
+0	6049aa, >Operon_30587... *
+>Cluster 260
+0	6040aa, >Operon_30715... *
+>Cluster 261
+0	6038aa, >Operon_59227... *
+>Cluster 262
+0	6033aa, >Operon_31469... *
+1	6033aa, >Operon_44183... at 100.00%
+2	6033aa, >Operon_44241... at 99.67%
+3	6033aa, >Operon_44815... at 99.92%
+>Cluster 263
+0	6030aa, >Operon_20214... *
+1	6030aa, >Operon_34901... at 100.00%
+>Cluster 264
+0	6030aa, >Operon_24424... *
+>Cluster 265
+0	5677aa, >Operon_24050... at 100.00%
+1	5798aa, >Operon_24388... at 100.00%
+2	5677aa, >Operon_24871... at 100.00%
+3	5677aa, >Operon_24894... at 100.00%
+4	6030aa, >Operon_31908... *
+5	5798aa, >Operon_43106... at 100.00%
+>Cluster 266
+0	6030aa, >Operon_49154... *
+>Cluster 267
+0	6030aa, >Operon_62461... *
+>Cluster 268
+0	6024aa, >Operon_1008... *
+>Cluster 269
+0	6024aa, >Operon_65614... *
+>Cluster 270
+0	6018aa, >Operon_64038... *
+>Cluster 271
+0	6014aa, >Operon_50407... *
+>Cluster 272
+0	6000aa, >Operon_52384... *
+1	6000aa, >Operon_65045... at 100.00%
+>Cluster 273
+0	5998aa, >Operon_45383... *
+>Cluster 274
+0	5994aa, >Operon_17061... *
+>Cluster 275
+0	5993aa, >Operon_48628... *
+>Cluster 276
+0	5990aa, >Operon_64001... *
+>Cluster 277
+0	5969aa, >Operon_40280... *
+1	5969aa, >Operon_40627... at 99.88%
+>Cluster 278
+0	5964aa, >Operon_32305... *
+>Cluster 279
+0	5950aa, >Operon_20823... *
+>Cluster 280
+0	5945aa, >Operon_11422... *
+>Cluster 281
+0	4411aa, >Operon_42548... at 100.00%
+1	5935aa, >Operon_42568... *
+>Cluster 282
+0	5928aa, >Operon_18746... *
+>Cluster 283
+0	5925aa, >Operon_50022... *
+>Cluster 284
+0	5921aa, >Operon_40928... *
+>Cluster 285
+0	5920aa, >Operon_17312... *
+>Cluster 286
+0	5920aa, >Operon_40377... *
+>Cluster 287
+0	5919aa, >Operon_57217... *
+>Cluster 288
+0	5918aa, >Operon_30355... *
+>Cluster 289
+0	5910aa, >Operon_30419... *
+>Cluster 290
+0	5906aa, >Operon_46560... *
+1	5906aa, >Operon_49511... at 100.00%
+>Cluster 291
+0	5901aa, >Operon_64175... *
+>Cluster 292
+0	5889aa, >Operon_5671... *
+>Cluster 293
+0	5889aa, >Operon_43263... *
+>Cluster 294
+0	5889aa, >Operon_44586... *
+>Cluster 295
+0	3879aa, >Operon_10215... at 99.92%
+1	5879aa, >Operon_10273... *
+2	3879aa, >Operon_10285... at 99.92%
+>Cluster 296
+0	5353aa, >Operon_38091... at 99.85%
+1	5878aa, >Operon_48424... *
+2	2711aa, >Operon_58454... at 99.96%
+3	4315aa, >Operon_58591... at 99.93%
+>Cluster 297
+0	5875aa, >Operon_31411... *
+1	5875aa, >Operon_44130... at 100.00%
+>Cluster 298
+0	5870aa, >Operon_24368... *
+1	5870aa, >Operon_34302... at 100.00%
+>Cluster 299
+0	5867aa, >Operon_5710... *
+>Cluster 300
+0	5731aa, >Operon_21559... at 100.00%
+1	5731aa, >Operon_38184... at 100.00%
+2	5731aa, >Operon_38357... at 100.00%
+3	3800aa, >Operon_38516... at 100.00%
+4	5252aa, >Operon_38689... at 99.83%
+5	5731aa, >Operon_38693... at 99.98%
+6	5731aa, >Operon_38855... at 99.98%
+7	5731aa, >Operon_38891... at 99.97%
+8	5731aa, >Operon_40097... at 99.98%
+9	4255aa, >Operon_40956... at 100.00%
+10	5865aa, >Operon_57547... *
+11	5865aa, >Operon_57666... at 99.98%
+12	5865aa, >Operon_57721... at 99.98%
+13	5865aa, >Operon_57747... at 100.00%
+14	4004aa, >Operon_57826... at 99.30%
+15	5731aa, >Operon_57873... at 99.98%
+16	5731aa, >Operon_58057... at 100.00%
+17	5865aa, >Operon_58177... at 100.00%
+18	5865aa, >Operon_59063... at 100.00%
+19	3800aa, >Operon_59489... at 100.00%
+>Cluster 301
+0	5853aa, >Operon_40217... *
+>Cluster 302
+0	5847aa, >Operon_48568... *
+1	5847aa, >Operon_48603... at 100.00%
+>Cluster 303
+0	5844aa, >Operon_18280... *
+>Cluster 304
+0	5844aa, >Operon_20020... *
+1	5844aa, >Operon_23850... at 99.86%
+2	5844aa, >Operon_31927... at 99.91%
+3	5844aa, >Operon_36588... at 99.98%
+4	5844aa, >Operon_36603... at 99.98%
+5	2980aa, >Operon_36644... at 100.00%
+6	2980aa, >Operon_45146... at 100.00%
+>Cluster 305
+0	4245aa, >Operon_39658... at 100.00%
+1	5837aa, >Operon_59352... *
+>Cluster 306
+0	5825aa, >Operon_38215... *
+>Cluster 307
+0	5235aa, >Operon_96... at 99.98%
+1	5289aa, >Operon_20064... at 99.94%
+2	5824aa, >Operon_29624... *
+>Cluster 308
+0	5821aa, >Operon_17308... *
+>Cluster 309
+0	5816aa, >Operon_41798... *
+1	4610aa, >Operon_41813... at 99.87%
+>Cluster 310
+0	5812aa, >Operon_34132... *
+>Cluster 311
+0	4921aa, >Operon_22166... at 99.94%
+1	4921aa, >Operon_23721... at 99.94%
+2	5804aa, >Operon_25280... *
+3	4921aa, >Operon_29056... at 99.96%
+4	4921aa, >Operon_29073... at 99.94%
+5	5793aa, >Operon_38443... at 99.86%
+6	5793aa, >Operon_38492... at 99.86%
+7	4921aa, >Operon_40005... at 99.96%
+8	4921aa, >Operon_69171... at 99.94%
+9	5804aa, >Operon_69188... at 100.00%
+>Cluster 312
+0	5803aa, >Operon_40380... *
+>Cluster 313
+0	5803aa, >Operon_46284... *
+>Cluster 314
+0	5800aa, >Operon_58271... *
+>Cluster 315
+0	3962aa, >Operon_18758... at 100.00%
+1	3926aa, >Operon_19375... at 99.97%
+2	5536aa, >Operon_31629... at 100.00%
+3	5792aa, >Operon_31669... *
+>Cluster 316
+0	5790aa, >Operon_18141... *
+>Cluster 317
+0	5303aa, >Operon_22482... at 99.64%
+1	5789aa, >Operon_38317... *
+2	5366aa, >Operon_38673... at 99.93%
+3	5169aa, >Operon_39167... at 99.96%
+4	5169aa, >Operon_39186... at 99.96%
+5	5169aa, >Operon_39197... at 99.96%
+6	5169aa, >Operon_39216... at 99.96%
+7	5169aa, >Operon_39244... at 99.96%
+8	5286aa, >Operon_39743... at 99.94%
+9	5370aa, >Operon_40114... at 99.93%
+10	5249aa, >Operon_69344... at 99.68%
+>Cluster 318
+0	5789aa, >Operon_50824... *
+>Cluster 319
+0	5788aa, >Operon_64266... *
+>Cluster 320
+0	5782aa, >Operon_12729... *
+1	5782aa, >Operon_13042... at 100.00%
+>Cluster 321
+0	5782aa, >Operon_40265... *
+>Cluster 322
+0	5771aa, >Operon_49650... *
+1	5771aa, >Operon_64798... at 100.00%
+>Cluster 323
+0	5769aa, >Operon_18455... *
+>Cluster 324
+0	5765aa, >Operon_25616... *
+>Cluster 325
+0	5761aa, >Operon_63541... *
+>Cluster 326
+0	5756aa, >Operon_49336... *
+>Cluster 327
+0	5747aa, >Operon_32004... *
+>Cluster 328
+0	5736aa, >Operon_21908... *
+>Cluster 329
+0	5735aa, >Operon_30482... *
+>Cluster 330
+0	5735aa, >Operon_42263... *
+1	5735aa, >Operon_42325... at 100.00%
+2	5735aa, >Operon_42649... at 100.00%
+3	5735aa, >Operon_42676... at 100.00%
+4	5735aa, >Operon_42712... at 100.00%
+5	5735aa, >Operon_42743... at 100.00%
+>Cluster 331
+0	4731aa, >Operon_42927... at 100.00%
+1	5734aa, >Operon_43116... *
+>Cluster 332
+0	5731aa, >Operon_25294... *
+>Cluster 333
+0	5731aa, >Operon_69472... *
+>Cluster 334
+0	5726aa, >Operon_26418... *
+>Cluster 335
+0	5725aa, >Operon_19093... *
+>Cluster 336
+0	5724aa, >Operon_22783... *
+1	5724aa, >Operon_38152... at 100.00%
+2	5724aa, >Operon_38236... at 99.74%
+>Cluster 337
+0	3087aa, >Operon_57406... at 99.71%
+1	3389aa, >Operon_57753... at 100.00%
+2	5721aa, >Operon_58299... at 100.00%
+3	5724aa, >Operon_58852... *
+4	3867aa, >Operon_59135... at 100.00%
+5	5724aa, >Operon_59330... at 100.00%
+6	4455aa, >Operon_59607... at 99.46%
+>Cluster 338
+0	5722aa, >Operon_32008... *
+>Cluster 339
+0	5718aa, >Operon_2499... *
+>Cluster 340
+0	5718aa, >Operon_63053... *
+>Cluster 341
+0	5100aa, >Operon_26909... at 100.00%
+1	5714aa, >Operon_35920... *
+2	4393aa, >Operon_35928... at 99.89%
+3	4393aa, >Operon_35970... at 100.00%
+>Cluster 342
+0	5713aa, >Operon_29838... *
+>Cluster 343
+0	5704aa, >Operon_36671... *
+1	5704aa, >Operon_44923... at 100.00%
+2	5704aa, >Operon_44941... at 99.89%
+>Cluster 344
+0	5703aa, >Operon_5170... *
+1	5703aa, >Operon_6306... at 100.00%
+2	5703aa, >Operon_8477... at 100.00%
+3	5703aa, >Operon_8762... at 100.00%
+4	5703aa, >Operon_9865... at 100.00%
+>Cluster 345
+0	5703aa, >Operon_39002... *
+1	5703aa, >Operon_39760... at 100.00%
+>Cluster 346
+0	5695aa, >Operon_12599... *
+>Cluster 347
+0	5694aa, >Operon_28666... *
+1	5694aa, >Operon_28680... at 100.00%
+2	5694aa, >Operon_28820... at 100.00%
+3	5694aa, >Operon_28907... at 100.00%
+4	5694aa, >Operon_29351... at 100.00%
+>Cluster 348
+0	5690aa, >Operon_50838... *
+>Cluster 349
+0	5688aa, >Operon_32084... *
+>Cluster 350
+0	5665aa, >Operon_49629... *
+>Cluster 351
+0	5665aa, >Operon_63104... *
+>Cluster 352
+0	5662aa, >Operon_42022... *
+1	5662aa, >Operon_42156... at 100.00%
+>Cluster 353
+0	5655aa, >Operon_15934... *
+1	5655aa, >Operon_15985... at 100.00%
+>Cluster 354
+0	5167aa, >Operon_18702... at 100.00%
+1	5167aa, >Operon_22926... at 100.00%
+2	5167aa, >Operon_23718... at 100.00%
+3	5167aa, >Operon_23822... at 100.00%
+4	5167aa, >Operon_29245... at 100.00%
+5	5167aa, >Operon_29355... at 100.00%
+6	5167aa, >Operon_38076... at 100.00%
+7	5167aa, >Operon_38467... at 100.00%
+8	5167aa, >Operon_38511... at 99.98%
+9	5167aa, >Operon_39080... at 100.00%
+10	5167aa, >Operon_39421... at 100.00%
+11	5383aa, >Operon_57436... at 100.00%
+12	5301aa, >Operon_57476... at 100.00%
+13	5301aa, >Operon_57493... at 100.00%
+14	5301aa, >Operon_57508... at 100.00%
+15	5167aa, >Operon_57781... at 100.00%
+16	5167aa, >Operon_58017... at 100.00%
+17	5167aa, >Operon_58283... at 99.96%
+18	5167aa, >Operon_58486... at 100.00%
+19	5167aa, >Operon_58705... at 100.00%
+20	5655aa, >Operon_69225... *
+>Cluster 355
+0	5637aa, >Operon_21879... *
+1	5637aa, >Operon_23635... at 100.00%
+2	5637aa, >Operon_26125... at 100.00%
+3	5637aa, >Operon_33504... at 100.00%
+4	5637aa, >Operon_33557... at 100.00%
+5	4741aa, >Operon_47710... at 100.00%
+>Cluster 356
+0	5636aa, >Operon_44916... *
+>Cluster 357
+0	5630aa, >Operon_10627... *
+>Cluster 358
+0	5627aa, >Operon_41860... *
+>Cluster 359
+0	5625aa, >Operon_63557... *
+>Cluster 360
+0	5620aa, >Operon_66901... *
+1	3818aa, >Operon_67067... at 100.00%
+>Cluster 361
+0	5618aa, >Operon_17631... *
+1	5618aa, >Operon_17753... at 100.00%
+>Cluster 362
+0	5561aa, >Operon_37316... at 100.00%
+1	5615aa, >Operon_37469... *
+2	5615aa, >Operon_37756... at 100.00%
+3	5439aa, >Operon_41711... at 100.00%
+4	5615aa, >Operon_41965... at 100.00%
+5	5405aa, >Operon_42880... at 100.00%
+>Cluster 363
+0	5614aa, >Operon_11885... *
+>Cluster 364
+0	5611aa, >Operon_3289... *
+1	5611aa, >Operon_3458... at 100.00%
+2	5611aa, >Operon_3589... at 100.00%
+3	5611aa, >Operon_3995... at 100.00%
+4	5611aa, >Operon_4325... at 100.00%
+5	5502aa, >Operon_7818... at 100.00%
+6	5502aa, >Operon_8218... at 99.98%
+7	5611aa, >Operon_68225... at 99.98%
+>Cluster 365
+0	5611aa, >Operon_49054... *
+>Cluster 366
+0	5610aa, >Operon_22380... *
+>Cluster 367
+0	5610aa, >Operon_41886... *
+1	5569aa, >Operon_58919... at 99.98%
+>Cluster 368
+0	5608aa, >Operon_9190... *
+>Cluster 369
+0	5605aa, >Operon_20428... *
+>Cluster 370
+0	5605aa, >Operon_22195... *
+>Cluster 371
+0	5603aa, >Operon_63391... *
+1	5246aa, >Operon_63424... at 100.00%
+>Cluster 372
+0	5599aa, >Operon_12786... *
+>Cluster 373
+0	4844aa, >Operon_20112... at 100.00%
+1	5595aa, >Operon_27971... *
+>Cluster 374
+0	5590aa, >Operon_29768... *
+>Cluster 375
+0	5587aa, >Operon_44898... *
+>Cluster 376
+0	5581aa, >Operon_33158... *
+>Cluster 377
+0	5580aa, >Operon_37211... *
+>Cluster 378
+0	5575aa, >Operon_37045... *
+1	4537aa, >Operon_40853... at 99.58%
+2	4318aa, >Operon_58762... at 99.65%
+3	4298aa, >Operon_61058... at 99.91%
+>Cluster 379
+0	5573aa, >Operon_3505... *
+>Cluster 380
+0	5561aa, >Operon_34030... *
+>Cluster 381
+0	5559aa, >Operon_58230... *
+>Cluster 382
+0	5559aa, >Operon_65641... *
+1	3559aa, >Operon_65644... at 100.00%
+>Cluster 383
+0	5558aa, >Operon_15554... *
+>Cluster 384
+0	5556aa, >Operon_63126... *
+>Cluster 385
+0	5555aa, >Operon_66997... *
+>Cluster 386
+0	5548aa, >Operon_43421... *
+>Cluster 387
+0	4554aa, >Operon_25775... at 100.00%
+1	5542aa, >Operon_32719... *
+2	5542aa, >Operon_37625... at 100.00%
+>Cluster 388
+0	5537aa, >Operon_27893... *
+>Cluster 389
+0	5533aa, >Operon_27933... *
+>Cluster 390
+0	5532aa, >Operon_26253... *
+1	5532aa, >Operon_26295... at 100.00%
+2	5532aa, >Operon_26349... at 99.71%
+3	5532aa, >Operon_26393... at 99.73%
+4	4507aa, >Operon_26642... at 100.00%
+>Cluster 391
+0	5530aa, >Operon_60470... *
+>Cluster 392
+0	5525aa, >Operon_9593... *
+>Cluster 393
+0	5523aa, >Operon_33409... *
+1	5523aa, >Operon_33424... at 100.00%
+2	5523aa, >Operon_33654... at 100.00%
+>Cluster 394
+0	5522aa, >Operon_61042... *
+1	4745aa, >Operon_61416... at 100.00%
+>Cluster 395
+0	5519aa, >Operon_41408... *
+1	5519aa, >Operon_42067... at 100.00%
+2	5519aa, >Operon_43282... at 100.00%
+>Cluster 396
+0	5514aa, >Operon_14786... *
+>Cluster 397
+0	5512aa, >Operon_40691... *
+>Cluster 398
+0	5511aa, >Operon_37114... *
+1	5511aa, >Operon_37123... at 100.00%
+2	5511aa, >Operon_37521... at 100.00%
+3	5511aa, >Operon_44930... at 100.00%
+>Cluster 399
+0	5511aa, >Operon_49827... *
+>Cluster 400
+0	5508aa, >Operon_50207... *
+>Cluster 401
+0	3694aa, >Operon_19707... at 100.00%
+1	5507aa, >Operon_19753... *
+2	5507aa, >Operon_33193... at 100.00%
+3	3760aa, >Operon_33312... at 100.00%
+>Cluster 402
+0	5357aa, >Operon_50583... at 99.93%
+1	5503aa, >Operon_50664... *
+>Cluster 403
+0	3288aa, >Operon_47803... at 99.94%
+1	5499aa, >Operon_48741... *
+>Cluster 404
+0	4331aa, >Operon_3702... at 99.84%
+1	5497aa, >Operon_16537... *
+>Cluster 405
+0	5494aa, >Operon_35489... *
+>Cluster 406
+0	5491aa, >Operon_61997... *
+>Cluster 407
+0	5491aa, >Operon_62237... *
+>Cluster 408
+0	5489aa, >Operon_15492... *
+>Cluster 409
+0	5489aa, >Operon_68200... *
+>Cluster 410
+0	5486aa, >Operon_48172... *
+>Cluster 411
+0	5485aa, >Operon_45162... *
+>Cluster 412
+0	3675aa, >Operon_65722... at 99.43%
+1	5482aa, >Operon_65736... *
+>Cluster 413
+0	5481aa, >Operon_3459... *
+>Cluster 414
+0	5481aa, >Operon_12509... *
+>Cluster 415
+0	5481aa, >Operon_14726... *
+>Cluster 416
+0	5475aa, >Operon_49955... *
+>Cluster 417
+0	5472aa, >Operon_18908... *
+1	5472aa, >Operon_25762... at 99.96%
+2	5472aa, >Operon_34827... at 99.96%
+>Cluster 418
+0	5471aa, >Operon_12564... *
+>Cluster 419
+0	5471aa, >Operon_50150... *
+>Cluster 420
+0	5471aa, >Operon_64334... *
+>Cluster 421
+0	5456aa, >Operon_45977... *
+>Cluster 422
+0	5452aa, >Operon_46369... *
+>Cluster 423
+0	3852aa, >Operon_25784... at 100.00%
+1	5450aa, >Operon_37647... *
+>Cluster 424
+0	3474aa, >Operon_19123... at 100.00%
+1	3621aa, >Operon_19134... at 100.00%
+2	4313aa, >Operon_33436... at 100.00%
+3	2650aa, >Operon_33565... at 100.00%
+4	5446aa, >Operon_33573... *
+>Cluster 425
+0	5445aa, >Operon_18652... *
+>Cluster 426
+0	5441aa, >Operon_13060... *
+>Cluster 427
+0	5440aa, >Operon_29987... *
+1	3942aa, >Operon_30023... at 100.00%
+>Cluster 428
+0	5433aa, >Operon_46408... *
+>Cluster 429
+0	5432aa, >Operon_44865... *
+>Cluster 430
+0	5432aa, >Operon_67024... *
+1	5432aa, >Operon_67166... at 99.98%
+2	5432aa, >Operon_67250... at 99.98%
+3	2992aa, >Operon_67254... at 100.00%
+4	4732aa, >Operon_67692... at 99.98%
+>Cluster 431
+0	5432aa, >Operon_67384... *
+1	5432aa, >Operon_67412... at 99.28%
+>Cluster 432
+0	5432aa, >Operon_67772... *
+>Cluster 433
+0	5420aa, >Operon_69019... *
+>Cluster 434
+0	5419aa, >Operon_11639... *
+>Cluster 435
+0	5417aa, >Operon_25998... *
+>Cluster 436
+0	5416aa, >Operon_26987... *
+>Cluster 437
+0	5414aa, >Operon_35716... *
+>Cluster 438
+0	5411aa, >Operon_62426... *
+>Cluster 439
+0	5408aa, >Operon_7481... *
+>Cluster 440
+0	5406aa, >Operon_48084... *
+>Cluster 441
+0	5402aa, >Operon_6998... *
+>Cluster 442
+0	4404aa, >Operon_19312... at 100.00%
+1	2243aa, >Operon_34073... at 100.00%
+2	5400aa, >Operon_34189... *
+3	5400aa, >Operon_34264... at 100.00%
+>Cluster 443
+0	5398aa, >Operon_32735... *
+>Cluster 444
+0	5397aa, >Operon_46586... *
+>Cluster 445
+0	5396aa, >Operon_8509... *
+1	5396aa, >Operon_10592... at 100.00%
+2	5396aa, >Operon_10703... at 100.00%
+>Cluster 446
+0	5387aa, >Operon_57867... *
+>Cluster 447
+0	5386aa, >Operon_25542... *
+1	5236aa, >Operon_34556... at 100.00%
+>Cluster 448
+0	5385aa, >Operon_63438... *
+>Cluster 449
+0	5382aa, >Operon_16172... *
+>Cluster 450
+0	5382aa, >Operon_43331... *
+>Cluster 451
+0	5381aa, >Operon_24290... *
+1	5381aa, >Operon_69194... at 100.00%
+>Cluster 452
+0	5381aa, >Operon_30303... *
+>Cluster 453
+0	3697aa, >Operon_66142... at 99.95%
+1	2683aa, >Operon_66144... at 99.89%
+2	5181aa, >Operon_66147... at 99.92%
+3	5380aa, >Operon_66153... *
+4	5380aa, >Operon_66230... at 99.96%
+5	5380aa, >Operon_66262... at 99.96%
+6	5380aa, >Operon_66289... at 99.96%
+>Cluster 454
+0	5378aa, >Operon_15490... *
+1	4308aa, >Operon_41770... at 100.00%
+2	4217aa, >Operon_41788... at 100.00%
+3	4308aa, >Operon_41844... at 100.00%
+4	5378aa, >Operon_41848... at 100.00%
+>Cluster 455
+0	5378aa, >Operon_35072... *
+>Cluster 456
+0	5369aa, >Operon_21462... *
+>Cluster 457
+0	5369aa, >Operon_68834... *
+>Cluster 458
+0	5368aa, >Operon_5573... *
+>Cluster 459
+0	5367aa, >Operon_31306... *
+1	5367aa, >Operon_44758... at 100.00%
+>Cluster 460
+0	4262aa, >Operon_18705... at 100.00%
+1	4125aa, >Operon_25152... at 100.00%
+2	4125aa, >Operon_38351... at 100.00%
+3	5366aa, >Operon_38827... *
+4	4125aa, >Operon_39726... at 100.00%
+5	4125aa, >Operon_39794... at 100.00%
+6	4125aa, >Operon_39999... at 99.71%
+7	5366aa, >Operon_40018... at 100.00%
+8	4285aa, >Operon_40997... at 99.98%
+9	4263aa, >Operon_60064... at 99.98%
+10	4263aa, >Operon_61457... at 100.00%
+>Cluster 461
+0	5363aa, >Operon_1049... *
+>Cluster 462
+0	5360aa, >Operon_26435... *
+>Cluster 463
+0	5357aa, >Operon_49297... *
+>Cluster 464
+0	5355aa, >Operon_31431... *
+1	5355aa, >Operon_44150... at 100.00%
+>Cluster 465
+0	5354aa, >Operon_25905... *
+>Cluster 466
+0	4907aa, >Operon_22187... at 100.00%
+1	4907aa, >Operon_23799... at 100.00%
+2	4907aa, >Operon_39452... at 99.92%
+3	4539aa, >Operon_61809... at 100.00%
+4	5354aa, >Operon_68658... *
+>Cluster 467
+0	5352aa, >Operon_58365... *
+>Cluster 468
+0	5347aa, >Operon_39365... *
+1	3575aa, >Operon_60402... at 99.19%
+>Cluster 469
+0	5343aa, >Operon_26055... *
+>Cluster 470
+0	5343aa, >Operon_65500... *
+>Cluster 471
+0	5341aa, >Operon_19586... *
+>Cluster 472
+0	5339aa, >Operon_43786... *
+1	5339aa, >Operon_44027... at 100.00%
+>Cluster 473
+0	5336aa, >Operon_63859... *
+1	5336aa, >Operon_64197... at 100.00%
+2	2335aa, >Operon_64211... at 100.00%
+3	5336aa, >Operon_64438... at 100.00%
+4	5336aa, >Operon_64512... at 100.00%
+5	5336aa, >Operon_64534... at 100.00%
+6	5324aa, >Operon_64648... at 100.00%
+>Cluster 474
+0	5335aa, >Operon_26452... *
+>Cluster 475
+0	5326aa, >Operon_25603... *
+>Cluster 476
+0	5324aa, >Operon_48615... *
+>Cluster 477
+0	5323aa, >Operon_64144... *
+>Cluster 478
+0	5321aa, >Operon_64625... *
+>Cluster 479
+0	5320aa, >Operon_25886... *
+1	5320aa, >Operon_32580... at 100.00%
+2	5320aa, >Operon_37242... at 100.00%
+>Cluster 480
+0	5317aa, >Operon_26510... *
+>Cluster 481
+0	5316aa, >Operon_28808... *
+1	4125aa, >Operon_28897... at 100.00%
+>Cluster 482
+0	4166aa, >Operon_20269... at 100.00%
+1	4166aa, >Operon_20276... at 100.00%
+2	4009aa, >Operon_23869... at 99.98%
+3	4173aa, >Operon_35760... at 100.00%
+4	4173aa, >Operon_35853... at 100.00%
+5	4187aa, >Operon_36618... at 100.00%
+6	4186aa, >Operon_36642... at 99.98%
+7	5316aa, >Operon_42980... *
+8	4440aa, >Operon_43222... at 100.00%
+9	4173aa, >Operon_43273... at 100.00%
+10	4173aa, >Operon_43490... at 100.00%
+11	4173aa, >Operon_43611... at 100.00%
+12	3838aa, >Operon_49183... at 100.00%
+>Cluster 483
+0	5311aa, >Operon_67896... *
+>Cluster 484
+0	5310aa, >Operon_8151... *
+1	5310aa, >Operon_8154... at 100.00%
+>Cluster 485
+0	5309aa, >Operon_29848... *
+>Cluster 486
+0	5304aa, >Operon_9921... *
+1	5304aa, >Operon_17931... at 100.00%
+>Cluster 487
+0	5301aa, >Operon_43752... *
+>Cluster 488
+0	5299aa, >Operon_2854... *
+1	5299aa, >Operon_9973... at 100.00%
+>Cluster 489
+0	5298aa, >Operon_11299... *
+>Cluster 490
+0	2720aa, >Operon_48833... at 100.00%
+1	5298aa, >Operon_50702... *
+>Cluster 491
+0	5297aa, >Operon_20189... *
+1	5297aa, >Operon_26592... at 99.17%
+2	5297aa, >Operon_26728... at 100.00%
+>Cluster 492
+0	5297aa, >Operon_52473... *
+>Cluster 493
+0	5294aa, >Operon_27606... *
+1	5294aa, >Operon_27609... at 100.00%
+2	5294aa, >Operon_27651... at 100.00%
+>Cluster 494
+0	5291aa, >Operon_44678... *
+>Cluster 495
+0	5291aa, >Operon_47401... *
+>Cluster 496
+0	5291aa, >Operon_49584... *
+>Cluster 497
+0	5290aa, >Operon_46378... *
+>Cluster 498
+0	5013aa, >Operon_19327... at 100.00%
+1	5282aa, >Operon_34236... *
+>Cluster 499
+0	3281aa, >Operon_21095... at 99.94%
+1	5281aa, >Operon_33239... *
+2	3981aa, >Operon_33378... at 100.00%
+>Cluster 500
+0	5280aa, >Operon_16577... *
+>Cluster 501
+0	5280aa, >Operon_30151... *
+1	4912aa, >Operon_30495... at 100.00%
+>Cluster 502
+0	5280aa, >Operon_49856... *
+>Cluster 503
+0	5278aa, >Operon_25932... *
+>Cluster 504
+0	5270aa, >Operon_3622... *
+1	5270aa, >Operon_5833... at 99.98%
+2	5270aa, >Operon_10199... at 99.54%
+3	5270aa, >Operon_10262... at 99.54%
+4	5216aa, >Operon_16131... at 99.96%
+>Cluster 505
+0	5269aa, >Operon_21666... *
+1	5269aa, >Operon_23305... at 99.94%
+2	4493aa, >Operon_39041... at 99.98%
+3	4493aa, >Operon_39327... at 99.98%
+4	5269aa, >Operon_58322... at 99.89%
+5	5269aa, >Operon_59187... at 99.89%
+6	5269aa, >Operon_59210... at 99.89%
+7	3053aa, >Operon_68942... at 100.00%
+>Cluster 506
+0	5269aa, >Operon_22550... *
+1	5269aa, >Operon_32461... at 100.00%
+2	5269aa, >Operon_38925... at 100.00%
+3	5269aa, >Operon_59017... at 100.00%
+4	5269aa, >Operon_61903... at 100.00%
+5	4574aa, >Operon_68755... at 100.00%
+>Cluster 507
+0	5268aa, >Operon_57123... *
+>Cluster 508
+0	5266aa, >Operon_61025... *
+>Cluster 509
+0	5264aa, >Operon_58534... *
+1	3850aa, >Operon_58641... at 100.00%
+2	5264aa, >Operon_58694... at 100.00%
+>Cluster 510
+0	3260aa, >Operon_5012... at 100.00%
+1	5260aa, >Operon_7705... *
+>Cluster 511
+0	5258aa, >Operon_5106... *
+>Cluster 512
+0	5257aa, >Operon_292... *
+>Cluster 513
+0	5254aa, >Operon_45129... *
+>Cluster 514
+0	5253aa, >Operon_3913... *
+>Cluster 515
+0	5251aa, >Operon_10385... *
+>Cluster 516
+0	5248aa, >Operon_22526... *
+1	2853aa, >Operon_62211... at 99.79%
+2	4811aa, >Operon_62329... at 99.92%
+3	5196aa, >Operon_68753... at 100.00%
+>Cluster 517
+0	5245aa, >Operon_67882... *
+>Cluster 518
+0	5241aa, >Operon_29811... *
+1	5020aa, >Operon_29824... at 99.86%
+>Cluster 519
+0	5241aa, >Operon_46125... *
+>Cluster 520
+0	5240aa, >Operon_47626... *
+>Cluster 521
+0	5238aa, >Operon_7316... *
+>Cluster 522
+0	5236aa, >Operon_20068... *
+>Cluster 523
+0	5233aa, >Operon_36245... *
+>Cluster 524
+0	5231aa, >Operon_43295... *
+1	3231aa, >Operon_47612... at 99.85%
+2	2715aa, >Operon_47804... at 99.82%
+3	2700aa, >Operon_47875... at 100.00%
+>Cluster 525
+0	5227aa, >Operon_15747... *
+>Cluster 526
+0	5226aa, >Operon_61285... *
+>Cluster 527
+0	5225aa, >Operon_65760... *
+1	4986aa, >Operon_65776... at 100.00%
+2	3621aa, >Operon_65791... at 100.00%
+>Cluster 528
+0	5219aa, >Operon_38621... *
+>Cluster 529
+0	5219aa, >Operon_47753... *
+>Cluster 530
+0	5218aa, >Operon_59911... *
+>Cluster 531
+0	5215aa, >Operon_24164... *
+>Cluster 532
+0	5214aa, >Operon_3201... *
+1	5214aa, >Operon_3245... at 100.00%
+>Cluster 533
+0	5214aa, >Operon_7582... *
+>Cluster 534
+0	5214aa, >Operon_10154... *
+>Cluster 535
+0	3214aa, >Operon_8234... at 99.60%
+1	3214aa, >Operon_8299... at 99.60%
+2	5214aa, >Operon_68084... *
+>Cluster 536
+0	5214aa, >Operon_68256... *
+1	5214aa, >Operon_68425... at 99.96%
+2	5214aa, >Operon_68447... at 99.98%
+>Cluster 537
+0	5207aa, >Operon_38101... *
+1	5207aa, >Operon_38344... at 100.00%
+2	5207aa, >Operon_48441... at 100.00%
+>Cluster 538
+0	5206aa, >Operon_47509... *
+>Cluster 539
+0	5201aa, >Operon_49037... *
+1	5201aa, >Operon_49070... at 100.00%
+2	5201aa, >Operon_49293... at 100.00%
+3	5201aa, >Operon_49325... at 100.00%
+4	4143aa, >Operon_50299... at 100.00%
+5	4143aa, >Operon_50715... at 100.00%
+>Cluster 540
+0	5199aa, >Operon_1965... *
+1	5199aa, >Operon_2452... at 100.00%
+2	5199aa, >Operon_8628... at 100.00%
+>Cluster 541
+0	5199aa, >Operon_8018... *
+>Cluster 542
+0	5198aa, >Operon_6129... *
+>Cluster 543
+0	5193aa, >Operon_26559... *
+>Cluster 544
+0	5192aa, >Operon_26186... *
+1	5192aa, >Operon_35649... at 99.77%
+2	5192aa, >Operon_36457... at 99.73%
+>Cluster 545
+0	5190aa, >Operon_14416... *
+>Cluster 546
+0	5189aa, >Operon_11076... *
+>Cluster 547
+0	5188aa, >Operon_46069... *
+1	5188aa, >Operon_46086... at 100.00%
+2	5188aa, >Operon_46105... at 100.00%
+3	5188aa, >Operon_46112... at 100.00%
+>Cluster 548
+0	2293aa, >Operon_23965... at 99.35%
+1	5187aa, >Operon_23992... *
+2	3163aa, >Operon_42918... at 99.49%
+>Cluster 549
+0	5187aa, >Operon_33393... *
+>Cluster 550
+0	5186aa, >Operon_24041... *
+>Cluster 551
+0	4476aa, >Operon_50884... at 100.00%
+1	4476aa, >Operon_50899... at 100.00%
+2	4476aa, >Operon_50938... at 100.00%
+3	4476aa, >Operon_50965... at 100.00%
+4	4476aa, >Operon_50992... at 100.00%
+5	4476aa, >Operon_51019... at 100.00%
+6	4476aa, >Operon_51046... at 100.00%
+7	4476aa, >Operon_51073... at 100.00%
+8	4476aa, >Operon_51088... at 100.00%
+9	4476aa, >Operon_51127... at 100.00%
+10	4644aa, >Operon_51154... at 100.00%
+11	4476aa, >Operon_51182... at 100.00%
+12	4476aa, >Operon_51197... at 100.00%
+13	4476aa, >Operon_51236... at 100.00%
+14	4476aa, >Operon_51251... at 100.00%
+15	4476aa, >Operon_51290... at 100.00%
+16	4476aa, >Operon_51317... at 100.00%
+17	4476aa, >Operon_51344... at 100.00%
+18	4476aa, >Operon_51371... at 100.00%
+19	4476aa, >Operon_51398... at 100.00%
+20	4476aa, >Operon_51425... at 100.00%
+21	4476aa, >Operon_51452... at 100.00%
+22	4476aa, >Operon_51479... at 100.00%
+23	4476aa, >Operon_51494... at 100.00%
+24	4476aa, >Operon_51646... at 100.00%
+25	4476aa, >Operon_51661... at 100.00%
+26	4476aa, >Operon_51841... at 100.00%
+27	4476aa, >Operon_51880... at 100.00%
+28	4644aa, >Operon_51907... at 100.00%
+29	4476aa, >Operon_51923... at 100.00%
+30	4476aa, >Operon_51962... at 100.00%
+31	4476aa, >Operon_51989... at 100.00%
+32	4476aa, >Operon_52016... at 100.00%
+33	4476aa, >Operon_52043... at 100.00%
+34	4476aa, >Operon_52070... at 100.00%
+35	4476aa, >Operon_52097... at 100.00%
+36	4476aa, >Operon_52124... at 100.00%
+37	4476aa, >Operon_52139... at 100.00%
+38	4476aa, >Operon_52178... at 100.00%
+39	4476aa, >Operon_52205... at 100.00%
+40	4476aa, >Operon_52232... at 100.00%
+41	4476aa, >Operon_52259... at 100.00%
+42	4476aa, >Operon_52286... at 100.00%
+43	4476aa, >Operon_52313... at 100.00%
+44	4476aa, >Operon_52397... at 100.00%
+45	4476aa, >Operon_52424... at 100.00%
+46	4476aa, >Operon_52463... at 100.00%
+47	4476aa, >Operon_52538... at 100.00%
+48	4476aa, >Operon_52565... at 100.00%
+49	4476aa, >Operon_52592... at 100.00%
+50	4476aa, >Operon_52631... at 100.00%
+51	4476aa, >Operon_52658... at 100.00%
+52	4476aa, >Operon_52685... at 100.00%
+53	4476aa, >Operon_52712... at 100.00%
+54	4476aa, >Operon_52739... at 100.00%
+55	4476aa, >Operon_52766... at 100.00%
+56	4476aa, >Operon_52793... at 100.00%
+57	4476aa, >Operon_52820... at 100.00%
+58	4476aa, >Operon_52835... at 100.00%
+59	4476aa, >Operon_52862... at 100.00%
+60	4476aa, >Operon_52901... at 100.00%
+61	4476aa, >Operon_52916... at 100.00%
+62	4476aa, >Operon_52943... at 100.00%
+63	4476aa, >Operon_52982... at 100.00%
+64	4476aa, >Operon_53009... at 100.00%
+65	4476aa, >Operon_53036... at 100.00%
+66	4476aa, >Operon_53063... at 100.00%
+67	4476aa, >Operon_53090... at 100.00%
+68	4476aa, >Operon_53117... at 100.00%
+69	4476aa, >Operon_53144... at 100.00%
+70	4476aa, >Operon_53171... at 100.00%
+71	4476aa, >Operon_53186... at 100.00%
+72	4476aa, >Operon_53225... at 100.00%
+73	4476aa, >Operon_53252... at 100.00%
+74	4476aa, >Operon_53279... at 100.00%
+75	4476aa, >Operon_53294... at 100.00%
+76	4476aa, >Operon_53333... at 100.00%
+77	4476aa, >Operon_53348... at 100.00%
+78	4476aa, >Operon_53387... at 100.00%
+79	4476aa, >Operon_53414... at 100.00%
+80	4476aa, >Operon_53429... at 100.00%
+81	4476aa, >Operon_53456... at 100.00%
+82	4476aa, >Operon_53483... at 100.00%
+83	4476aa, >Operon_53522... at 100.00%
+84	4476aa, >Operon_53549... at 100.00%
+85	4476aa, >Operon_53564... at 100.00%
+86	4476aa, >Operon_53591... at 100.00%
+87	4476aa, >Operon_53630... at 100.00%
+88	4476aa, >Operon_53657... at 100.00%
+89	4476aa, >Operon_53672... at 100.00%
+90	4476aa, >Operon_53699... at 100.00%
+91	4476aa, >Operon_53738... at 100.00%
+92	4476aa, >Operon_53753... at 100.00%
+93	4476aa, >Operon_53780... at 100.00%
+94	4476aa, >Operon_53807... at 100.00%
+95	4476aa, >Operon_53834... at 100.00%
+96	4476aa, >Operon_53873... at 100.00%
+97	4476aa, >Operon_53900... at 100.00%
+98	4476aa, >Operon_53927... at 100.00%
+99	4476aa, >Operon_53954... at 100.00%
+100	4476aa, >Operon_53969... at 100.00%
+101	4476aa, >Operon_54008... at 100.00%
+102	4476aa, >Operon_54035... at 100.00%
+103	4476aa, >Operon_54050... at 100.00%
+104	4476aa, >Operon_54077... at 100.00%
+105	4476aa, >Operon_54116... at 100.00%
+106	4476aa, >Operon_54143... at 100.00%
+107	4476aa, >Operon_54170... at 100.00%
+108	4476aa, >Operon_54197... at 100.00%
+109	4476aa, >Operon_54212... at 100.00%
+110	4476aa, >Operon_54239... at 100.00%
+111	4476aa, >Operon_54266... at 100.00%
+112	4476aa, >Operon_54293... at 100.00%
+113	4476aa, >Operon_54332... at 100.00%
+114	4476aa, >Operon_54347... at 100.00%
+115	4476aa, >Operon_54386... at 100.00%
+116	4476aa, >Operon_54413... at 100.00%
+117	4476aa, >Operon_54428... at 100.00%
+118	4476aa, >Operon_54455... at 100.00%
+119	4476aa, >Operon_54494... at 100.00%
+120	4476aa, >Operon_54509... at 100.00%
+121	4476aa, >Operon_54548... at 100.00%
+122	4476aa, >Operon_54564... at 100.00%
+123	4476aa, >Operon_54591... at 100.00%
+124	4476aa, >Operon_54630... at 100.00%
+125	4476aa, >Operon_54645... at 100.00%
+126	4476aa, >Operon_54684... at 100.00%
+127	4476aa, >Operon_54711... at 100.00%
+128	4476aa, >Operon_54738... at 100.00%
+129	4476aa, >Operon_54765... at 100.00%
+130	4476aa, >Operon_54792... at 100.00%
+131	4476aa, >Operon_54819... at 100.00%
+132	4476aa, >Operon_54846... at 100.00%
+133	4476aa, >Operon_54861... at 100.00%
+134	4476aa, >Operon_54900... at 100.00%
+135	4476aa, >Operon_54915... at 100.00%
+136	4476aa, >Operon_54942... at 100.00%
+137	4476aa, >Operon_54992... at 100.00%
+138	4476aa, >Operon_55019... at 100.00%
+139	4476aa, >Operon_55058... at 100.00%
+140	4476aa, >Operon_55085... at 100.00%
+141	4476aa, >Operon_55100... at 100.00%
+142	4476aa, >Operon_55139... at 100.00%
+143	4476aa, >Operon_55166... at 100.00%
+144	4476aa, >Operon_55193... at 100.00%
+145	4476aa, >Operon_55208... at 100.00%
+146	4476aa, >Operon_55247... at 100.00%
+147	4476aa, >Operon_55262... at 100.00%
+148	4476aa, >Operon_55338... at 100.00%
+149	4476aa, >Operon_55377... at 100.00%
+150	4476aa, >Operon_55392... at 100.00%
+151	4476aa, >Operon_55419... at 100.00%
+152	4476aa, >Operon_55458... at 100.00%
+153	4476aa, >Operon_55501... at 100.00%
+154	4476aa, >Operon_55528... at 100.00%
+155	4476aa, >Operon_55613... at 100.00%
+156	4476aa, >Operon_55640... at 100.00%
+157	4476aa, >Operon_55655... at 100.00%
+158	4476aa, >Operon_55682... at 100.00%
+159	4476aa, >Operon_55721... at 100.00%
+160	4476aa, >Operon_55765... at 100.00%
+161	4476aa, >Operon_55853... at 100.00%
+162	4476aa, >Operon_55892... at 100.00%
+163	4476aa, >Operon_55919... at 100.00%
+164	4476aa, >Operon_55934... at 100.00%
+165	4476aa, >Operon_55961... at 100.00%
+166	4476aa, >Operon_55988... at 100.00%
+167	4476aa, >Operon_56015... at 100.00%
+168	4476aa, >Operon_56054... at 100.00%
+169	4476aa, >Operon_56081... at 100.00%
+170	4476aa, >Operon_56108... at 100.00%
+171	4476aa, >Operon_56135... at 100.00%
+172	4476aa, >Operon_56150... at 100.00%
+173	4476aa, >Operon_56189... at 100.00%
+174	4476aa, >Operon_56216... at 100.00%
+175	4476aa, >Operon_56231... at 100.00%
+176	4476aa, >Operon_56270... at 100.00%
+177	4476aa, >Operon_56297... at 100.00%
+178	4476aa, >Operon_56324... at 100.00%
+179	4476aa, >Operon_56339... at 100.00%
+180	4476aa, >Operon_56378... at 100.00%
+181	4476aa, >Operon_56422... at 100.00%
+182	4476aa, >Operon_56501... at 100.00%
+183	4476aa, >Operon_56528... at 100.00%
+184	4476aa, >Operon_56543... at 100.00%
+185	4476aa, >Operon_56570... at 100.00%
+186	4476aa, >Operon_56597... at 100.00%
+187	4476aa, >Operon_56624... at 100.00%
+188	4476aa, >Operon_56651... at 100.00%
+189	4476aa, >Operon_56678... at 100.00%
+190	4476aa, >Operon_56717... at 100.00%
+191	4476aa, >Operon_56732... at 100.00%
+192	4476aa, >Operon_56759... at 100.00%
+193	4476aa, >Operon_56798... at 100.00%
+194	4476aa, >Operon_56825... at 100.00%
+195	4476aa, >Operon_56862... at 100.00%
+196	4476aa, >Operon_56877... at 100.00%
+197	4476aa, >Operon_56916... at 100.00%
+198	4476aa, >Operon_56931... at 100.00%
+199	4476aa, >Operon_56970... at 100.00%
+200	4476aa, >Operon_56985... at 100.00%
+201	4476aa, >Operon_57024... at 100.00%
+202	4476aa, >Operon_57051... at 100.00%
+203	4476aa, >Operon_57066... at 100.00%
+204	4476aa, >Operon_57105... at 100.00%
+205	4476aa, >Operon_57205... at 100.00%
+206	4476aa, >Operon_57301... at 100.00%
+207	4476aa, >Operon_57316... at 100.00%
+208	4476aa, >Operon_62627... at 100.00%
+209	4476aa, >Operon_62655... at 100.00%
+210	4476aa, >Operon_62687... at 100.00%
+211	4476aa, >Operon_62739... at 100.00%
+212	4476aa, >Operon_62750... at 100.00%
+213	4476aa, >Operon_62775... at 100.00%
+214	4476aa, >Operon_62811... at 100.00%
+215	4476aa, >Operon_62833... at 100.00%
+216	5183aa, >Operon_62844... *
+217	4476aa, >Operon_62881... at 100.00%
+218	5183aa, >Operon_62888... at 100.00%
+219	4476aa, >Operon_64819... at 100.00%
+220	4476aa, >Operon_64971... at 100.00%
+221	4476aa, >Operon_64999... at 100.00%
+222	4476aa, >Operon_65154... at 100.00%
+223	4476aa, >Operon_65181... at 100.00%
+224	4476aa, >Operon_65234... at 100.00%
+225	4476aa, >Operon_65256... at 100.00%
+226	4476aa, >Operon_65283... at 100.00%
+227	4476aa, >Operon_65292... at 100.00%
+228	4476aa, >Operon_65324... at 100.00%
+229	4476aa, >Operon_65351... at 100.00%
+230	4476aa, >Operon_66465... at 100.00%
+231	4476aa, >Operon_66492... at 100.00%
+232	4476aa, >Operon_66531... at 100.00%
+233	4476aa, >Operon_66558... at 100.00%
+234	4476aa, >Operon_66585... at 100.00%
+235	4476aa, >Operon_66612... at 100.00%
+236	4476aa, >Operon_66628... at 100.00%
+237	4476aa, >Operon_67486... at 100.00%
+238	4476aa, >Operon_67501... at 100.00%
+239	4476aa, >Operon_67540... at 100.00%
+240	4476aa, >Operon_67567... at 100.00%
+241	4476aa, >Operon_67582... at 100.00%
+242	4476aa, >Operon_67609... at 100.00%
+243	4476aa, >Operon_67737... at 100.00%
+>Cluster 552
+0	5177aa, >Operon_611... *
+>Cluster 553
+0	5177aa, >Operon_1884... *
+>Cluster 554
+0	5176aa, >Operon_43395... *
+>Cluster 555
+0	5173aa, >Operon_50542... *
+>Cluster 556
+0	5172aa, >Operon_37186... *
+>Cluster 557
+0	5168aa, >Operon_15719... *
+>Cluster 558
+0	5166aa, >Operon_44288... *
+>Cluster 559
+0	5166aa, >Operon_49388... *
+>Cluster 560
+0	5165aa, >Operon_19596... *
+>Cluster 561
+0	5162aa, >Operon_45823... *
+>Cluster 562
+0	5160aa, >Operon_67348... *
+>Cluster 563
+0	5159aa, >Operon_51582... *
+1	4948aa, >Operon_51731... at 100.00%
+>Cluster 564
+0	5158aa, >Operon_31458... *
+1	5158aa, >Operon_44177... at 100.00%
+>Cluster 565
+0	5158aa, >Operon_38658... *
+>Cluster 566
+0	5157aa, >Operon_12497... *
+>Cluster 567
+0	3335aa, >Operon_50478... at 100.00%
+1	5156aa, >Operon_51816... *
+>Cluster 568
+0	5155aa, >Operon_39576... *
+>Cluster 569
+0	5155aa, >Operon_39783... *
+>Cluster 570
+0	5155aa, >Operon_39790... *
+>Cluster 571
+0	5153aa, >Operon_11534... *
+1	5153aa, >Operon_12537... at 100.00%
+>Cluster 572
+0	5152aa, >Operon_31682... *
+>Cluster 573
+0	5151aa, >Operon_20818... *
+>Cluster 574
+0	5145aa, >Operon_4507... *
+>Cluster 575
+0	5145aa, >Operon_28599... *
+>Cluster 576
+0	5143aa, >Operon_560... *
+>Cluster 577
+0	5143aa, >Operon_49663... *
+1	5143aa, >Operon_49681... at 100.00%
+>Cluster 578
+0	5140aa, >Operon_17208... *
+1	5140aa, >Operon_17241... at 100.00%
+>Cluster 579
+0	3889aa, >Operon_67366... at 100.00%
+1	4704aa, >Operon_67397... at 99.98%
+2	5137aa, >Operon_67768... *
+>Cluster 580
+0	5136aa, >Operon_28865... *
+>Cluster 581
+0	5135aa, >Operon_62436... *
+>Cluster 582
+0	5133aa, >Operon_48287... *
+>Cluster 583
+0	5127aa, >Operon_48171... *
+>Cluster 584
+0	5125aa, >Operon_24486... *
+1	3231aa, >Operon_69258... at 100.00%
+>Cluster 585
+0	5122aa, >Operon_25984... *
+>Cluster 586
+0	5120aa, >Operon_30635... *
+>Cluster 587
+0	5119aa, >Operon_65113... *
+>Cluster 588
+0	5115aa, >Operon_64239... *
+>Cluster 589
+0	5110aa, >Operon_28260... *
+>Cluster 590
+0	5108aa, >Operon_37085... *
+>Cluster 591
+0	5105aa, >Operon_31284... *
+>Cluster 592
+0	5105aa, >Operon_38398... *
+>Cluster 593
+0	5103aa, >Operon_29544... *
+>Cluster 594
+0	5096aa, >Operon_52374... *
+>Cluster 595
+0	5094aa, >Operon_24246... *
+>Cluster 596
+0	5094aa, >Operon_35867... *
+>Cluster 597
+0	5092aa, >Operon_67801... *
+>Cluster 598
+0	5091aa, >Operon_58262... *
+>Cluster 599
+0	5089aa, >Operon_44328... *
+>Cluster 600
+0	5086aa, >Operon_47541... *
+>Cluster 601
+0	5085aa, >Operon_60824... *
+>Cluster 602
+0	5083aa, >Operon_21157... *
+>Cluster 603
+0	5083aa, >Operon_26690... *
+>Cluster 604
+0	5080aa, >Operon_11611... *
+>Cluster 605
+0	5075aa, >Operon_10809... *
+1	5075aa, >Operon_10824... at 100.00%
+2	5075aa, >Operon_10871... at 100.00%
+3	5075aa, >Operon_10892... at 100.00%
+4	5075aa, >Operon_10923... at 100.00%
+5	5075aa, >Operon_10971... at 100.00%
+6	5075aa, >Operon_16844... at 100.00%
+7	5075aa, >Operon_27123... at 100.00%
+8	5075aa, >Operon_27227... at 100.00%
+9	5075aa, >Operon_28137... at 99.98%
+>Cluster 606
+0	3471aa, >Operon_65603... at 100.00%
+1	5075aa, >Operon_65604... *
+>Cluster 607
+0	5073aa, >Operon_38720... *
+>Cluster 608
+0	5070aa, >Operon_24847... *
+1	5070aa, >Operon_24905... at 100.00%
+>Cluster 609
+0	5070aa, >Operon_26011... *
+>Cluster 610
+0	5069aa, >Operon_3512... *
+>Cluster 611
+0	5068aa, >Operon_43504... *
+>Cluster 612
+0	5066aa, >Operon_45075... *
+>Cluster 613
+0	5064aa, >Operon_25473... *
+1	5064aa, >Operon_30859... at 99.92%
+2	5064aa, >Operon_32702... at 99.92%
+>Cluster 614
+0	5063aa, >Operon_30169... *
+>Cluster 615
+0	5063aa, >Operon_50226... *
+>Cluster 616
+0	5061aa, >Operon_2900... *
+>Cluster 617
+0	5060aa, >Operon_4527... *
+>Cluster 618
+0	5060aa, >Operon_24951... *
+>Cluster 619
+0	5056aa, >Operon_26492... *
+>Cluster 620
+0	5052aa, >Operon_5064... *
+>Cluster 621
+0	5052aa, >Operon_48980... *
+>Cluster 622
+0	5051aa, >Operon_12136... *
+>Cluster 623
+0	5051aa, >Operon_23006... *
+>Cluster 624
+0	5049aa, >Operon_49707... *
+1	5049aa, >Operon_50562... at 100.00%
+2	5049aa, >Operon_65116... at 100.00%
+>Cluster 625
+0	5044aa, >Operon_43023... *
+>Cluster 626
+0	5044aa, >Operon_51548... *
+1	5044aa, >Operon_52329... at 100.00%
+2	5044aa, >Operon_52486... at 100.00%
+3	5044aa, >Operon_55287... at 100.00%
+>Cluster 627
+0	5040aa, >Operon_48704... *
+>Cluster 628
+0	5040aa, >Operon_63810... *
+>Cluster 629
+0	5035aa, >Operon_1218... *
+1	5035aa, >Operon_1573... at 100.00%
+2	5035aa, >Operon_1581... at 100.00%
+3	5035aa, >Operon_1589... at 100.00%
+4	5035aa, >Operon_1597... at 100.00%
+5	5035aa, >Operon_1605... at 99.98%
+6	5035aa, >Operon_1613... at 100.00%
+7	3218aa, >Operon_4573... at 99.94%
+8	5035aa, >Operon_4705... at 99.98%
+9	5035aa, >Operon_4963... at 99.98%
+10	5035aa, >Operon_7141... at 100.00%
+11	5035aa, >Operon_7148... at 100.00%
+12	4883aa, >Operon_7152... at 100.00%
+13	4848aa, >Operon_7158... at 100.00%
+14	5035aa, >Operon_68280... at 100.00%
+>Cluster 630
+0	5035aa, >Operon_4770... *
+1	4374aa, >Operon_18376... at 99.95%
+>Cluster 631
+0	5035aa, >Operon_7115... *
+1	5035aa, >Operon_18547... at 100.00%
+>Cluster 632
+0	5035aa, >Operon_7270... *
+>Cluster 633
+0	5035aa, >Operon_18513... *
+>Cluster 634
+0	5035aa, >Operon_34706... *
+>Cluster 635
+0	5034aa, >Operon_30576... *
+>Cluster 636
+0	5031aa, >Operon_38269... *
+>Cluster 637
+0	5027aa, >Operon_26022... *
+>Cluster 638
+0	5025aa, >Operon_33448... *
+>Cluster 639
+0	5023aa, >Operon_36718... *
+1	5023aa, >Operon_36744... at 100.00%
+2	5023aa, >Operon_36793... at 100.00%
+3	5023aa, >Operon_36845... at 100.00%
+4	5023aa, >Operon_36904... at 100.00%
+5	5023aa, >Operon_36971... at 100.00%
+6	5023aa, >Operon_37018... at 100.00%
+7	5023aa, >Operon_37382... at 100.00%
+8	5023aa, >Operon_37572... at 100.00%
+9	5023aa, >Operon_37768... at 99.90%
+10	5023aa, >Operon_37800... at 100.00%
+11	5023aa, >Operon_37917... at 100.00%
+12	5023aa, >Operon_41116... at 100.00%
+13	5023aa, >Operon_41343... at 100.00%
+14	5023aa, >Operon_41396... at 100.00%
+15	5023aa, >Operon_41494... at 100.00%
+16	5023aa, >Operon_41626... at 100.00%
+17	5023aa, >Operon_41981... at 100.00%
+>Cluster 640
+0	5023aa, >Operon_37707... *
+>Cluster 641
+0	5023aa, >Operon_47640... *
+1	3929aa, >Operon_47742... at 100.00%
+2	5023aa, >Operon_48050... at 100.00%
+>Cluster 642
+0	5022aa, >Operon_2470... *
+>Cluster 643
+0	5021aa, >Operon_10710... *
+>Cluster 644
+0	5021aa, >Operon_10737... *
+>Cluster 645
+0	5021aa, >Operon_10763... *
+>Cluster 646
+0	5021aa, >Operon_32049... *
+>Cluster 647
+0	5020aa, >Operon_6364... *
+>Cluster 648
+0	5020aa, >Operon_13488... *
+>Cluster 649
+0	5020aa, >Operon_46635... *
+>Cluster 650
+0	5016aa, >Operon_43660... *
+>Cluster 651
+0	5015aa, >Operon_27703... *
+1	5015aa, >Operon_27741... at 100.00%
+2	3249aa, >Operon_27772... at 99.97%
+>Cluster 652
+0	5015aa, >Operon_65684... *
+>Cluster 653
+0	5006aa, >Operon_19612... *
+1	5006aa, >Operon_26945... at 100.00%
+>Cluster 654
+0	5006aa, >Operon_62403... *
+>Cluster 655
+0	5004aa, >Operon_63191... *
+1	4763aa, >Operon_64399... at 99.98%
+2	4358aa, >Operon_64460... at 99.93%
+3	4759aa, >Operon_64687... at 99.98%
+>Cluster 656
+0	5000aa, >Operon_35923... *
+1	5000aa, >Operon_35935... at 99.14%
+2	5000aa, >Operon_35974... at 99.18%
+>Cluster 657
+0	4999aa, >Operon_28233... *
+>Cluster 658
+0	4999aa, >Operon_28432... *
+>Cluster 659
+0	4999aa, >Operon_64560... *
+>Cluster 660
+0	4030aa, >Operon_66747... at 99.08%
+1	4998aa, >Operon_66844... *
+2	4998aa, >Operon_66850... at 99.58%
+3	2194aa, >Operon_66886... at 100.00%
+>Cluster 661
+0	4997aa, >Operon_30563... *
+>Cluster 662
+0	3683aa, >Operon_30051... at 100.00%
+1	4997aa, >Operon_30662... *
+>Cluster 663
+0	4995aa, >Operon_31706... *
+>Cluster 664
+0	4030aa, >Operon_63144... at 99.08%
+1	4995aa, >Operon_64184... *
+>Cluster 665
+0	4990aa, >Operon_50356... *
+>Cluster 666
+0	4369aa, >Operon_37336... at 100.00%
+1	4989aa, >Operon_37446... *
+2	4098aa, >Operon_37679... at 100.00%
+3	4097aa, >Operon_41688... at 100.00%
+4	4092aa, >Operon_42181... at 100.00%
+5	4098aa, >Operon_43142... at 100.00%
+>Cluster 667
+0	2691aa, >Operon_46809... at 99.74%
+1	4989aa, >Operon_47436... *
+>Cluster 668
+0	4988aa, >Operon_14756... *
+>Cluster 669
+0	2861aa, >Operon_48847... at 99.97%
+1	4983aa, >Operon_48879... *
+2	2924aa, >Operon_49230... at 100.00%
+3	2924aa, >Operon_49745... at 100.00%
+>Cluster 670
+0	4982aa, >Operon_28220... *
+>Cluster 671
+0	4960aa, >Operon_28628... at 100.00%
+1	4982aa, >Operon_28662... *
+>Cluster 672
+0	4982aa, >Operon_30329... *
+>Cluster 673
+0	4976aa, >Operon_31128... *
+>Cluster 674
+0	4975aa, >Operon_49576... *
+>Cluster 675
+0	4974aa, >Operon_48868... *
+>Cluster 676
+0	4973aa, >Operon_51520... *
+>Cluster 677
+0	4972aa, >Operon_443... *
+>Cluster 678
+0	4970aa, >Operon_4364... *
+>Cluster 679
+0	4970aa, >Operon_7898... *
+>Cluster 680
+0	4970aa, >Operon_48844... *
+>Cluster 681
+0	4969aa, >Operon_9482... *
+>Cluster 682
+0	4967aa, >Operon_45859... *
+>Cluster 683
+0	4963aa, >Operon_18844... *
+>Cluster 684
+0	4963aa, >Operon_22223... *
+1	4963aa, >Operon_25060... at 100.00%
+2	4963aa, >Operon_68665... at 100.00%
+>Cluster 685
+0	4962aa, >Operon_26061... *
+>Cluster 686
+0	3317aa, >Operon_67039... at 100.00%
+1	4962aa, >Operon_67054... *
+2	4962aa, >Operon_67670... at 100.00%
+>Cluster 687
+0	4958aa, >Operon_29779... *
+1	4029aa, >Operon_35413... at 99.60%
+>Cluster 688
+0	4957aa, >Operon_4801... *
+1	4957aa, >Operon_5001... at 100.00%
+>Cluster 689
+0	4956aa, >Operon_47601... *
+>Cluster 690
+0	4955aa, >Operon_48350... *
+>Cluster 691
+0	4953aa, >Operon_2737... *
+1	4953aa, >Operon_15589... at 100.00%
+>Cluster 692
+0	4952aa, >Operon_46145... *
+>Cluster 693
+0	4950aa, >Operon_25219... *
+1	3015aa, >Operon_25348... at 100.00%
+>Cluster 694
+0	4945aa, >Operon_19716... *
+1	4945aa, >Operon_19758... at 100.00%
+2	2951aa, >Operon_19819... at 100.00%
+3	4945aa, >Operon_32819... at 100.00%
+4	4945aa, >Operon_33210... at 100.00%
+>Cluster 695
+0	4944aa, >Operon_30385... *
+>Cluster 696
+0	4940aa, >Operon_50041... *
+>Cluster 697
+0	4938aa, >Operon_33937... *
+>Cluster 698
+0	4938aa, >Operon_68369... *
+>Cluster 699
+0	4936aa, >Operon_16870... *
+1	4936aa, >Operon_16892... at 99.98%
+>Cluster 700
+0	2959aa, >Operon_19026... at 100.00%
+1	4935aa, >Operon_34049... *
+>Cluster 701
+0	4935aa, >Operon_51700... *
+>Cluster 702
+0	4934aa, >Operon_22867... *
+1	4017aa, >Operon_34171... at 100.00%
+>Cluster 703
+0	4932aa, >Operon_49119... *
+>Cluster 704
+0	2985aa, >Operon_51... at 99.33%
+1	4931aa, >Operon_2626... *
+2	4931aa, >Operon_2665... at 99.80%
+3	4931aa, >Operon_3624... at 100.00%
+4	4931aa, >Operon_5831... at 100.00%
+5	4931aa, >Operon_7091... at 100.00%
+6	4931aa, >Operon_7485... at 100.00%
+7	4931aa, >Operon_7496... at 100.00%
+8	4931aa, >Operon_10128... at 99.98%
+9	4574aa, >Operon_10243... at 100.00%
+10	4931aa, >Operon_10309... at 99.98%
+11	4931aa, >Operon_16133... at 99.96%
+>Cluster 705
+0	4931aa, >Operon_27927... *
+1	4931aa, >Operon_31846... at 99.94%
+>Cluster 706
+0	4930aa, >Operon_35096... *
+>Cluster 707
+0	4927aa, >Operon_30287... *
+>Cluster 708
+0	4925aa, >Operon_6416... *
+>Cluster 709
+0	4921aa, >Operon_32612... *
+>Cluster 710
+0	3669aa, >Operon_12874... at 100.00%
+1	2910aa, >Operon_13632... at 100.00%
+2	4920aa, >Operon_13881... *
+3	4920aa, >Operon_39640... at 99.88%
+4	3504aa, >Operon_57592... at 100.00%
+>Cluster 711
+0	4920aa, >Operon_38282... *
+1	3005aa, >Operon_57989... at 99.33%
+>Cluster 712
+0	4920aa, >Operon_59674... *
+>Cluster 713
+0	4919aa, >Operon_31... *
+1	4919aa, >Operon_34... at 100.00%
+2	4919aa, >Operon_59... at 100.00%
+3	4919aa, >Operon_64... at 100.00%
+4	4919aa, >Operon_82... at 100.00%
+5	4919aa, >Operon_20185... at 100.00%
+6	4919aa, >Operon_68041... at 100.00%
+>Cluster 714
+0	4917aa, >Operon_7723... *
+>Cluster 715
+0	4623aa, >Operon_22317... at 100.00%
+1	4917aa, >Operon_23345... *
+2	4623aa, >Operon_23476... at 100.00%
+>Cluster 716
+0	3306aa, >Operon_32695... at 100.00%
+1	4917aa, >Operon_37620... *
+2	3016aa, >Operon_37654... at 100.00%
+3	3306aa, >Operon_37660... at 100.00%
+4	4917aa, >Operon_37977... at 100.00%
+>Cluster 717
+0	4916aa, >Operon_25190... *
+1	4916aa, >Operon_69112... at 100.00%
+>Cluster 718
+0	2748aa, >Operon_44867... at 99.60%
+1	4913aa, >Operon_44877... *
+>Cluster 719
+0	4912aa, >Operon_44041... *
+>Cluster 720
+0	4910aa, >Operon_23861... *
+1	4493aa, >Operon_49180... at 99.02%
+>Cluster 721
+0	3877aa, >Operon_23888... at 99.82%
+1	4910aa, >Operon_36572... *
+2	4564aa, >Operon_36648... at 99.80%
+>Cluster 722
+0	4910aa, >Operon_62935... *
+>Cluster 723
+0	4910aa, >Operon_62953... *
+>Cluster 724
+0	4906aa, >Operon_56446... *
+1	4906aa, >Operon_63013... at 100.00%
+2	4906aa, >Operon_63817... at 100.00%
+3	4906aa, >Operon_65384... at 100.00%
+4	4906aa, >Operon_67657... at 100.00%
+>Cluster 725
+0	4905aa, >Operon_45547... *
+>Cluster 726
+0	4904aa, >Operon_61102... *
+>Cluster 727
+0	4901aa, >Operon_5560... *
+1	4901aa, >Operon_6552... at 99.96%
+>Cluster 728
+0	4901aa, >Operon_50193... *
+>Cluster 729
+0	4900aa, >Operon_3183... *
+>Cluster 730
+0	4899aa, >Operon_42795... *
+>Cluster 731
+0	3247aa, >Operon_18839... at 100.00%
+1	3812aa, >Operon_18898... at 100.00%
+2	4892aa, >Operon_35358... *
+3	4892aa, >Operon_35380... at 100.00%
+>Cluster 732
+0	4892aa, >Operon_49791... *
+>Cluster 733
+0	4890aa, >Operon_29419... *
+>Cluster 734
+0	4887aa, >Operon_30039... *
+1	4887aa, >Operon_30121... at 99.92%
+2	4887aa, >Operon_30450... at 99.88%
+3	4887aa, >Operon_30555... at 99.57%
+>Cluster 735
+0	4885aa, >Operon_48734... *
+>Cluster 736
+0	4885aa, >Operon_67809... *
+>Cluster 737
+0	4884aa, >Operon_7567... *
+>Cluster 738
+0	4883aa, >Operon_29807... *
+1	3519aa, >Operon_29814... at 100.00%
+>Cluster 739
+0	4880aa, >Operon_47573... *
+>Cluster 740
+0	4880aa, >Operon_51755... *
+>Cluster 741
+0	4879aa, >Operon_795... *
+1	4879aa, >Operon_17455... at 100.00%
+2	4879aa, >Operon_17832... at 100.00%
+>Cluster 742
+0	4876aa, >Operon_1525... *
+>Cluster 743
+0	3378aa, >Operon_26417... at 100.00%
+1	4874aa, >Operon_26429... *
+2	4857aa, >Operon_34597... at 100.00%
+>Cluster 744
+0	4872aa, >Operon_30509... *
+>Cluster 745
+0	4871aa, >Operon_10063... *
+>Cluster 746
+0	4868aa, >Operon_23063... *
+1	4065aa, >Operon_25085... at 99.68%
+2	4868aa, >Operon_69090... at 99.14%
+>Cluster 747
+0	4867aa, >Operon_35886... *
+>Cluster 748
+0	4867aa, >Operon_48187... *
+>Cluster 749
+0	4865aa, >Operon_7421... *
+>Cluster 750
+0	4865aa, >Operon_44427... *
+>Cluster 751
+0	4864aa, >Operon_40243... *
+>Cluster 752
+0	4863aa, >Operon_24963... *
+>Cluster 753
+0	4863aa, >Operon_65907... *
+>Cluster 754
+0	4011aa, >Operon_45367... at 100.00%
+1	4862aa, >Operon_48990... *
+>Cluster 755
+0	4862aa, >Operon_62568... *
+>Cluster 756
+0	4862aa, >Operon_66716... *
+>Cluster 757
+0	4861aa, >Operon_30707... *
+>Cluster 758
+0	4860aa, >Operon_22787... *
+1	4860aa, >Operon_68802... at 100.00%
+>Cluster 759
+0	4859aa, >Operon_63705... *
+1	4424aa, >Operon_64079... at 100.00%
+2	4859aa, >Operon_64100... at 100.00%
+3	4859aa, >Operon_64958... at 100.00%
+4	3585aa, >Operon_65099... at 100.00%
+5	4859aa, >Operon_65542... at 100.00%
+6	4245aa, >Operon_67337... at 100.00%
+>Cluster 760
+0	4858aa, >Operon_40345... *
+>Cluster 761
+0	4858aa, >Operon_67287... *
+>Cluster 762
+0	4857aa, >Operon_18060... *
+>Cluster 763
+0	4856aa, >Operon_25051... *
+1	4856aa, >Operon_25209... at 99.57%
+2	4856aa, >Operon_69037... at 100.00%
+>Cluster 764
+0	4855aa, >Operon_62556... *
+1	4855aa, >Operon_62579... at 100.00%
+2	4855aa, >Operon_62590... at 100.00%
+3	2964aa, >Operon_62606... at 100.00%
+>Cluster 765
+0	4853aa, >Operon_45918... *
+>Cluster 766
+0	4851aa, >Operon_28480... *
+>Cluster 767
+0	4851aa, >Operon_35191... *
+>Cluster 768
+0	4851aa, >Operon_45155... *
+1	4851aa, >Operon_48893... at 99.98%
+>Cluster 769
+0	4849aa, >Operon_27724... *
+1	4849aa, >Operon_27807... at 100.00%
+>Cluster 770
+0	4849aa, >Operon_49089... *
+>Cluster 771
+0	4847aa, >Operon_24581... *
+1	2517aa, >Operon_69414... at 100.00%
+>Cluster 772
+0	4846aa, >Operon_3962... *
+>Cluster 773
+0	4845aa, >Operon_10607... *
+>Cluster 774
+0	4650aa, >Operon_21920... at 100.00%
+1	4650aa, >Operon_22447... at 99.98%
+2	4844aa, >Operon_34689... *
+3	4650aa, >Operon_34788... at 100.00%
+4	4650aa, >Operon_34804... at 100.00%
+>Cluster 775
+0	4844aa, >Operon_45233... *
+>Cluster 776
+0	4843aa, >Operon_15400... *
+1	4843aa, >Operon_15405... at 99.96%
+2	4081aa, >Operon_15416... at 100.00%
+3	3362aa, >Operon_15417... at 100.00%
+>Cluster 777
+0	4843aa, >Operon_30789... *
+>Cluster 778
+0	4837aa, >Operon_15140... *
+>Cluster 779
+0	4835aa, >Operon_34215... *
+>Cluster 780
+0	4834aa, >Operon_158... *
+1	4834aa, >Operon_11585... at 100.00%
+>Cluster 781
+0	4834aa, >Operon_58953... *
+>Cluster 782
+0	4834aa, >Operon_59617... *
+>Cluster 783
+0	4833aa, >Operon_24464... *
+>Cluster 784
+0	4832aa, >Operon_51523... *
+>Cluster 785
+0	4832aa, >Operon_67933... *
+>Cluster 786
+0	4831aa, >Operon_48157... *
+>Cluster 787
+0	4830aa, >Operon_31945... *
+>Cluster 788
+0	4822aa, >Operon_26108... at 100.00%
+1	4826aa, >Operon_47738... *
+>Cluster 789
+0	4825aa, >Operon_42239... *
+>Cluster 790
+0	4825aa, >Operon_64055... *
+>Cluster 791
+0	4824aa, >Operon_10185... *
+1	4824aa, >Operon_10944... at 100.00%
+2	4824aa, >Operon_41912... at 100.00%
+>Cluster 792
+0	4821aa, >Operon_4960... *
+>Cluster 793
+0	4820aa, >Operon_30028... *
+>Cluster 794
+0	4819aa, >Operon_32363... *
+1	4819aa, >Operon_32569... at 100.00%
+2	4819aa, >Operon_50013... at 100.00%
+3	4819aa, >Operon_50018... at 100.00%
+4	4819aa, >Operon_50047... at 100.00%
+5	4819aa, >Operon_51707... at 100.00%
+>Cluster 795
+0	4812aa, >Operon_5201... *
+>Cluster 796
+0	4812aa, >Operon_7190... *
+>Cluster 797
+0	4811aa, >Operon_4117... *
+>Cluster 798
+0	4811aa, >Operon_7783... *
+>Cluster 799
+0	4811aa, >Operon_13572... *
+>Cluster 800
+0	4811aa, >Operon_18997... *
+1	4811aa, >Operon_19012... at 100.00%
+>Cluster 801
+0	4304aa, >Operon_23539... at 99.44%
+1	3164aa, >Operon_24520... at 100.00%
+2	4811aa, >Operon_69296... *
+>Cluster 802
+0	4810aa, >Operon_14723... *
+>Cluster 803
+0	4808aa, >Operon_6064... *
+>Cluster 804
+0	4808aa, >Operon_7531... *
+>Cluster 805
+0	4808aa, >Operon_21098... *
+>Cluster 806
+0	4808aa, >Operon_29175... *
+>Cluster 807
+0	4807aa, >Operon_25728... *
+1	4719aa, >Operon_25860... at 99.19%
+2	4300aa, >Operon_46184... at 99.19%
+>Cluster 808
+0	4807aa, >Operon_31719... *
+>Cluster 809
+0	4806aa, >Operon_22261... *
+1	4806aa, >Operon_68688... at 100.00%
+>Cluster 810
+0	4806aa, >Operon_22361... *
+>Cluster 811
+0	4806aa, >Operon_23130... *
+1	4739aa, >Operon_68962... at 100.00%
+>Cluster 812
+0	4805aa, >Operon_8320... *
+>Cluster 813
+0	4804aa, >Operon_57345... *
+>Cluster 814
+0	4804aa, >Operon_57377... *
+>Cluster 815
+0	4804aa, >Operon_57447... *
+>Cluster 816
+0	4804aa, >Operon_57767... *
+>Cluster 817
+0	4804aa, >Operon_57799... *
+>Cluster 818
+0	4803aa, >Operon_36144... *
+>Cluster 819
+0	4801aa, >Operon_9134... *
+>Cluster 820
+0	4801aa, >Operon_30106... *
+1	4801aa, >Operon_30159... at 100.00%
+2	4801aa, >Operon_30487... at 100.00%
+>Cluster 821
+0	4801aa, >Operon_39265... *
+1	4801aa, >Operon_39302... at 100.00%
+>Cluster 822
+0	4801aa, >Operon_39521... *
+>Cluster 823
+0	4801aa, >Operon_57389... *
+1	4801aa, >Operon_57511... at 100.00%
+>Cluster 824
+0	4799aa, >Operon_26045... *
+>Cluster 825
+0	4799aa, >Operon_35017... *
+>Cluster 826
+0	4798aa, >Operon_7470... *
+>Cluster 827
+0	4798aa, >Operon_14088... *
+>Cluster 828
+0	2990aa, >Operon_25260... at 99.20%
+1	4798aa, >Operon_58740... *
+>Cluster 829
+0	4797aa, >Operon_3... *
+>Cluster 830
+0	4795aa, >Operon_22227... *
+1	3172aa, >Operon_69063... at 100.00%
+>Cluster 831
+0	4794aa, >Operon_27904... *
+>Cluster 832
+0	4792aa, >Operon_10639... *
+1	4792aa, >Operon_61377... at 99.94%
+2	4792aa, >Operon_61771... at 99.94%
+>Cluster 833
+0	4792aa, >Operon_11016... *
+>Cluster 834
+0	4791aa, >Operon_22885... *
+1	4791aa, >Operon_35059... at 100.00%
+>Cluster 835
+0	4461aa, >Operon_27498... at 99.82%
+1	4224aa, >Operon_27557... at 99.95%
+2	3641aa, >Operon_27561... at 99.95%
+3	3981aa, >Operon_36292... at 99.95%
+4	2631aa, >Operon_36343... at 100.00%
+5	4791aa, >Operon_36382... *
+6	4080aa, >Operon_36486... at 99.95%
+>Cluster 836
+0	4789aa, >Operon_18152... *
+>Cluster 837
+0	4789aa, >Operon_22751... *
+1	4789aa, >Operon_57920... at 100.00%
+2	4394aa, >Operon_58140... at 100.00%
+3	3599aa, >Operon_58673... at 100.00%
+>Cluster 838
+0	4789aa, >Operon_28837... *
+>Cluster 839
+0	4789aa, >Operon_58826... *
+>Cluster 840
+0	4786aa, >Operon_20522... *
+1	4786aa, >Operon_20589... at 100.00%
+2	4786aa, >Operon_20713... at 100.00%
+3	4786aa, >Operon_20748... at 100.00%
+4	4786aa, >Operon_20779... at 100.00%
+5	4786aa, >Operon_28015... at 100.00%
+6	4770aa, >Operon_28055... at 99.75%
+7	2290aa, >Operon_41273... at 100.00%
+8	4786aa, >Operon_41301... at 100.00%
+9	4786aa, >Operon_48249... at 100.00%
+>Cluster 841
+0	4786aa, >Operon_30360... *
+>Cluster 842
+0	4785aa, >Operon_15721... *
+>Cluster 843
+0	4785aa, >Operon_28453... *
+>Cluster 844
+0	4785aa, >Operon_56835... *
+1	4785aa, >Operon_57162... at 99.96%
+>Cluster 845
+0	4785aa, >Operon_62512... *
+>Cluster 846
+0	4785aa, >Operon_62522... *
+>Cluster 847
+0	4784aa, >Operon_17723... *
+>Cluster 848
+0	4783aa, >Operon_31827... *
+>Cluster 849
+0	4783aa, >Operon_51529... *
+>Cluster 850
+0	4782aa, >Operon_8654... *
+>Cluster 851
+0	4781aa, >Operon_15528... *
+>Cluster 852
+0	4780aa, >Operon_2536... *
+>Cluster 853
+0	4780aa, >Operon_58337... *
+>Cluster 854
+0	4780aa, >Operon_60154... *
+1	4780aa, >Operon_60979... at 100.00%
+>Cluster 855
+0	4780aa, >Operon_61114... *
+>Cluster 856
+0	4779aa, >Operon_48622... *
+>Cluster 857
+0	4495aa, >Operon_55574... at 100.00%
+1	4778aa, >Operon_55584... *
+>Cluster 858
+0	4777aa, >Operon_29897... *
+>Cluster 859
+0	4775aa, >Operon_19780... *
+1	4775aa, >Operon_19814... at 100.00%
+2	4775aa, >Operon_33219... at 100.00%
+3	3575aa, >Operon_33322... at 100.00%
+>Cluster 860
+0	4361aa, >Operon_23054... at 99.91%
+1	4772aa, >Operon_23326... *
+2	2474aa, >Operon_23607... at 100.00%
+>Cluster 861
+0	4772aa, >Operon_49627... *
+>Cluster 862
+0	4771aa, >Operon_41769... *
+1	4771aa, >Operon_41843... at 100.00%
+>Cluster 863
+0	4770aa, >Operon_28306... *
+>Cluster 864
+0	4770aa, >Operon_29935... *
+>Cluster 865
+0	4770aa, >Operon_31341... *
+1	4770aa, >Operon_44060... at 100.00%
+>Cluster 866
+0	4769aa, >Operon_21110... *
+1	4769aa, >Operon_35393... at 100.00%
+2	4769aa, >Operon_49209... at 100.00%
+>Cluster 867
+0	4769aa, >Operon_46337... *
+>Cluster 868
+0	4766aa, >Operon_30875... *
+1	4766aa, >Operon_30989... at 100.00%
+2	4766aa, >Operon_31246... at 100.00%
+3	4766aa, >Operon_31272... at 100.00%
+>Cluster 869
+0	4765aa, >Operon_20621... *
+>Cluster 870
+0	4765aa, >Operon_26919... *
+>Cluster 871
+0	4765aa, >Operon_30085... *
+>Cluster 872
+0	4764aa, >Operon_34168... *
+>Cluster 873
+0	4764aa, >Operon_63129... *
+>Cluster 874
+0	4763aa, >Operon_14858... *
+>Cluster 875
+0	4762aa, >Operon_32511... *
+>Cluster 876
+0	4762aa, >Operon_32755... *
+>Cluster 877
+0	4761aa, >Operon_24321... *
+1	2304aa, >Operon_24331... at 99.13%
+2	4761aa, >Operon_25830... at 99.58%
+3	2445aa, >Operon_33714... at 99.71%
+>Cluster 878
+0	4761aa, >Operon_32094... *
+1	4761aa, >Operon_32375... at 99.68%
+>Cluster 879
+0	4761aa, >Operon_45681... *
+1	4761aa, >Operon_45768... at 100.00%
+>Cluster 880
+0	4760aa, >Operon_46743... *
+1	4760aa, >Operon_46973... at 100.00%
+2	2930aa, >Operon_47039... at 99.97%
+>Cluster 881
+0	4759aa, >Operon_17796... *
+>Cluster 882
+0	4759aa, >Operon_28495... *
+>Cluster 883
+0	4224aa, >Operon_21360... at 100.00%
+1	4051aa, >Operon_33248... at 100.00%
+2	4759aa, >Operon_33332... *
+3	4051aa, >Operon_33360... at 100.00%
+>Cluster 884
+0	4758aa, >Operon_11850... *
+1	3609aa, >Operon_12072... at 99.97%
+2	3609aa, >Operon_13747... at 99.97%
+3	3319aa, >Operon_13993... at 99.88%
+4	3319aa, >Operon_14687... at 99.88%
+5	3920aa, >Operon_16070... at 99.46%
+6	3609aa, >Operon_16412... at 99.97%
+>Cluster 885
+0	4758aa, >Operon_12849... *
+>Cluster 886
+0	4753aa, >Operon_19448... *
+>Cluster 887
+0	4753aa, >Operon_32206... *
+>Cluster 888
+0	4751aa, >Operon_22965... *
+>Cluster 889
+0	4750aa, >Operon_3938... *
+1	2240aa, >Operon_68322... at 99.73%
+2	2241aa, >Operon_68323... at 99.73%
+3	2240aa, >Operon_68346... at 99.73%
+>Cluster 890
+0	4750aa, >Operon_27359... *
+1	4750aa, >Operon_27434... at 99.81%
+>Cluster 891
+0	4750aa, >Operon_28530... *
+>Cluster 892
+0	4750aa, >Operon_66009... *
+1	4750aa, >Operon_66068... at 100.00%
+2	4750aa, >Operon_66112... at 100.00%
+>Cluster 893
+0	4748aa, >Operon_6486... *
+>Cluster 894
+0	4748aa, >Operon_9048... *
+>Cluster 895
+0	4746aa, >Operon_9080... *
+>Cluster 896
+0	4746aa, >Operon_48748... *
+>Cluster 897
+0	4745aa, >Operon_20803... *
+>Cluster 898
+0	4745aa, >Operon_23019... *
+>Cluster 899
+0	4744aa, >Operon_39463... *
+>Cluster 900
+0	4744aa, >Operon_69142... *
+>Cluster 901
+0	4743aa, >Operon_28005... *
+>Cluster 902
+0	4743aa, >Operon_65466... *
+1	4743aa, >Operon_65564... at 99.98%
+2	4743aa, >Operon_67242... at 99.98%
+>Cluster 903
+0	4741aa, >Operon_18854... *
+1	4741aa, >Operon_19041... at 100.00%
+2	4741aa, >Operon_35514... at 100.00%
+>Cluster 904
+0	4741aa, >Operon_30985... *
+>Cluster 905
+0	4739aa, >Operon_65808... *
+1	4739aa, >Operon_65958... at 100.00%
+>Cluster 906
+0	4738aa, >Operon_296... *
+1	4738aa, >Operon_68526... at 100.00%
+>Cluster 907
+0	4738aa, >Operon_19466... *
+1	4738aa, >Operon_33267... at 100.00%
+>Cluster 908
+0	4738aa, >Operon_32139... *
+>Cluster 909
+0	4737aa, >Operon_21053... *
+>Cluster 910
+0	4737aa, >Operon_21718... *
+1	4737aa, >Operon_26672... at 99.98%
+>Cluster 911
+0	4736aa, >Operon_17028... *
+>Cluster 912
+0	4736aa, >Operon_30470... *
+>Cluster 913
+0	4736aa, >Operon_41252... *
+1	4736aa, >Operon_41283... at 100.00%
+2	4736aa, >Operon_41322... at 100.00%
+>Cluster 914
+0	4736aa, >Operon_49775... *
+>Cluster 915
+0	4735aa, >Operon_2022... *
+>Cluster 916
+0	4735aa, >Operon_2810... *
+>Cluster 917
+0	4735aa, >Operon_32180... *
+1	4735aa, >Operon_32220... at 100.00%
+2	4735aa, >Operon_32278... at 100.00%
+>Cluster 918
+0	4735aa, >Operon_37097... *
+>Cluster 919
+0	4733aa, >Operon_32105... *
+1	4733aa, >Operon_32378... at 99.85%
+>Cluster 920
+0	4731aa, >Operon_19387... *
+1	4731aa, >Operon_19578... at 99.22%
+>Cluster 921
+0	4731aa, >Operon_20286... *
+>Cluster 922
+0	4731aa, >Operon_22646... *
+>Cluster 923
+0	4731aa, >Operon_65652... *
+>Cluster 924
+0	4729aa, >Operon_21525... *
+1	4729aa, >Operon_68900... at 100.00%
+>Cluster 925
+0	4729aa, >Operon_31315... *
+>Cluster 926
+0	4728aa, >Operon_27302... *
+>Cluster 927
+0	4727aa, >Operon_22209... *
+>Cluster 928
+0	4727aa, >Operon_44791... *
+>Cluster 929
+0	4726aa, >Operon_26466... *
+>Cluster 930
+0	4726aa, >Operon_48148... *
+>Cluster 931
+0	4725aa, >Operon_11522... *
+>Cluster 932
+0	4725aa, >Operon_58445... *
+>Cluster 933
+0	4720aa, >Operon_18956... *
+>Cluster 934
+0	4720aa, >Operon_25641... *
+1	4720aa, >Operon_35441... at 100.00%
+>Cluster 935
+0	4720aa, >Operon_44663... *
+1	4720aa, >Operon_44715... at 100.00%
+>Cluster 936
+0	4641aa, >Operon_176... at 99.22%
+1	4641aa, >Operon_197... at 99.22%
+2	4641aa, >Operon_2040... at 99.22%
+3	4641aa, >Operon_2051... at 99.22%
+4	4641aa, >Operon_2130... at 99.22%
+5	4641aa, >Operon_2152... at 99.22%
+6	4641aa, >Operon_2221... at 99.20%
+7	4719aa, >Operon_2570... *
+8	4641aa, >Operon_2960... at 99.22%
+9	4641aa, >Operon_5251... at 99.66%
+10	4641aa, >Operon_5393... at 99.22%
+11	4641aa, >Operon_7235... at 99.22%
+12	4641aa, >Operon_7359... at 99.98%
+13	4641aa, >Operon_8065... at 99.22%
+14	4641aa, >Operon_10079... at 99.16%
+15	4641aa, >Operon_12474... at 99.22%
+16	4641aa, >Operon_14322... at 99.22%
+17	4641aa, >Operon_15806... at 99.96%
+18	4641aa, >Operon_16904... at 99.96%
+19	4641aa, >Operon_17099... at 99.22%
+20	4641aa, >Operon_18386... at 99.98%
+21	4641aa, >Operon_18564... at 99.22%
+>Cluster 937
+0	4719aa, >Operon_48062... *
+>Cluster 938
+0	4719aa, >Operon_48899... *
+>Cluster 939
+0	4718aa, >Operon_15473... *
+>Cluster 940
+0	4718aa, >Operon_16405... *
+>Cluster 941
+0	4717aa, >Operon_2928... *
+>Cluster 942
+0	4717aa, >Operon_48448... *
+>Cluster 943
+0	4717aa, >Operon_62316... *
+>Cluster 944
+0	4714aa, >Operon_11476... *
+>Cluster 945
+0	4714aa, >Operon_12231... *
+>Cluster 946
+0	4714aa, >Operon_68824... *
+>Cluster 947
+0	4389aa, >Operon_45655... at 99.89%
+1	4713aa, >Operon_45670... *
+>Cluster 948
+0	4712aa, >Operon_484... *
+>Cluster 949
+0	4711aa, >Operon_41707... *
+>Cluster 950
+0	4710aa, >Operon_31473... *
+1	4710aa, >Operon_44187... at 100.00%
+>Cluster 951
+0	4710aa, >Operon_63068... *
+>Cluster 952
+0	4710aa, >Operon_63146... *
+1	4320aa, >Operon_63351... at 100.00%
+2	4710aa, >Operon_63582... at 100.00%
+3	4710aa, >Operon_64699... at 100.00%
+>Cluster 953
+0	4710aa, >Operon_63638... *
+>Cluster 954
+0	4708aa, >Operon_186... *
+1	4708aa, >Operon_206... at 100.00%
+2	4708aa, >Operon_4831... at 99.32%
+3	4708aa, >Operon_5260... at 100.00%
+4	4708aa, >Operon_5271... at 99.02%
+5	4708aa, >Operon_5282... at 99.02%
+6	4708aa, >Operon_5350... at 100.00%
+7	4708aa, >Operon_5455... at 100.00%
+8	4708aa, >Operon_5817... at 100.00%
+9	4708aa, >Operon_5851... at 100.00%
+10	4708aa, >Operon_5927... at 100.00%
+11	4708aa, >Operon_5938... at 100.00%
+12	3575aa, >Operon_5945... at 99.97%
+13	4708aa, >Operon_6517... at 100.00%
+14	4708aa, >Operon_6557... at 100.00%
+15	4708aa, >Operon_6598... at 100.00%
+16	4708aa, >Operon_6617... at 100.00%
+17	4708aa, >Operon_6639... at 100.00%
+18	4708aa, >Operon_6696... at 100.00%
+19	4708aa, >Operon_6778... at 100.00%
+20	4708aa, >Operon_6822... at 100.00%
+21	4708aa, >Operon_6832... at 99.02%
+22	4708aa, >Operon_6842... at 100.00%
+23	4708aa, >Operon_6849... at 100.00%
+24	4708aa, >Operon_6882... at 100.00%
+25	4708aa, >Operon_6900... at 100.00%
+26	4708aa, >Operon_7005... at 100.00%
+27	4708aa, >Operon_7040... at 100.00%
+28	4708aa, >Operon_8076... at 99.26%
+29	4708aa, >Operon_13514... at 99.34%
+>Cluster 955
+0	4708aa, >Operon_1851... *
+1	4708aa, >Operon_2804... at 99.79%
+>Cluster 956
+0	4708aa, >Operon_2075... *
+1	4708aa, >Operon_2101... at 100.00%
+2	4708aa, >Operon_2112... at 100.00%
+3	4708aa, >Operon_2427... at 100.00%
+4	4708aa, >Operon_6014... at 100.00%
+5	4708aa, >Operon_6039... at 99.98%
+6	4708aa, >Operon_6053... at 99.94%
+7	4708aa, >Operon_7281... at 100.00%
+8	4708aa, >Operon_8616... at 100.00%
+9	4708aa, >Operon_8902... at 99.96%
+10	4708aa, >Operon_8915... at 99.96%
+11	4708aa, >Operon_8928... at 99.98%
+12	4708aa, >Operon_8941... at 99.98%
+13	4708aa, >Operon_8954... at 99.98%
+14	4708aa, >Operon_8968... at 99.98%
+15	4708aa, >Operon_9689... at 100.00%
+16	4105aa, >Operon_17152... at 100.00%
+17	4708aa, >Operon_17168... at 100.00%
+18	4708aa, >Operon_68402... at 100.00%
+>Cluster 957
+0	4708aa, >Operon_2142... *
+1	4708aa, >Operon_2949... at 100.00%
+2	4708aa, >Operon_4749... at 100.00%
+3	4708aa, >Operon_9647... at 100.00%
+4	4708aa, >Operon_9658... at 100.00%
+5	4708aa, >Operon_9666... at 100.00%
+6	4708aa, >Operon_9678... at 100.00%
+7	4708aa, >Operon_15031... at 100.00%
+8	4708aa, >Operon_15041... at 100.00%
+9	4708aa, >Operon_15322... at 100.00%
+10	4708aa, >Operon_15333... at 100.00%
+11	4708aa, >Operon_17510... at 100.00%
+12	4708aa, >Operon_17521... at 100.00%
+13	4708aa, >Operon_18577... at 100.00%
+>Cluster 958
+0	4708aa, >Operon_2170... *
+1	4708aa, >Operon_6026... at 99.55%
+2	4708aa, >Operon_8790... at 99.55%
+3	4708aa, >Operon_8802... at 99.55%
+4	4708aa, >Operon_8815... at 99.55%
+5	4708aa, >Operon_8828... at 99.55%
+6	4708aa, >Operon_18526... at 99.55%
+>Cluster 959
+0	4708aa, >Operon_2185... *
+>Cluster 960
+0	4708aa, >Operon_5316... *
+>Cluster 961
+0	4379aa, >Operon_6088... at 99.91%
+1	4708aa, >Operon_6098... *
+2	4708aa, >Operon_13867... at 99.13%
+>Cluster 962
+0	4708aa, >Operon_16193... *
+>Cluster 963
+0	4708aa, >Operon_32660... *
+>Cluster 964
+0	4707aa, >Operon_21616... *
+1	4506aa, >Operon_28294... at 99.89%
+2	2857aa, >Operon_29189... at 99.89%
+3	2804aa, >Operon_41280... at 100.00%
+4	2831aa, >Operon_41884... at 100.00%
+>Cluster 965
+0	3779aa, >Operon_39720... at 100.00%
+1	4705aa, >Operon_39967... *
+2	4118aa, >Operon_40197... at 99.98%
+3	4705aa, >Operon_40324... at 100.00%
+4	4705aa, >Operon_40481... at 99.68%
+5	4284aa, >Operon_60950... at 100.00%
+>Cluster 966
+0	4610aa, >Operon_22430... at 100.00%
+1	4610aa, >Operon_24947... at 100.00%
+2	4703aa, >Operon_68723... *
+>Cluster 967
+0	4702aa, >Operon_2716... *
+>Cluster 968
+0	4702aa, >Operon_45281... *
+>Cluster 969
+0	4702aa, >Operon_45368... *
+1	3362aa, >Operon_50172... at 99.88%
+>Cluster 970
+0	4702aa, >Operon_49760... *
+>Cluster 971
+0	4702aa, >Operon_64247... *
+>Cluster 972
+0	4699aa, >Operon_9118... *
+>Cluster 973
+0	4699aa, >Operon_18716... *
+>Cluster 974
+0	4699aa, >Operon_18773... *
+1	4699aa, >Operon_19168... at 100.00%
+>Cluster 975
+0	4699aa, >Operon_22470... *
+1	3447aa, >Operon_23700... at 100.00%
+2	2778aa, >Operon_58126... at 100.00%
+3	4699aa, >Operon_68746... at 100.00%
+4	4699aa, >Operon_69249... at 100.00%
+>Cluster 976
+0	4699aa, >Operon_23263... *
+1	4699aa, >Operon_23380... at 99.98%
+2	4699aa, >Operon_24620... at 100.00%
+3	4699aa, >Operon_38596... at 100.00%
+4	4699aa, >Operon_39408... at 99.98%
+5	4699aa, >Operon_39588... at 99.98%
+6	4699aa, >Operon_39817... at 99.98%
+7	4699aa, >Operon_39881... at 100.00%
+8	3950aa, >Operon_40128... at 100.00%
+9	4699aa, >Operon_40429... at 99.98%
+10	4699aa, >Operon_40563... at 100.00%
+11	4699aa, >Operon_40989... at 99.77%
+12	4699aa, >Operon_41929... at 99.98%
+13	4699aa, >Operon_45895... at 100.00%
+14	4699aa, >Operon_59557... at 99.98%
+15	3560aa, >Operon_59726... at 100.00%
+16	4699aa, >Operon_59897... at 100.00%
+17	4699aa, >Operon_60100... at 100.00%
+18	4699aa, >Operon_60209... at 100.00%
+19	4699aa, >Operon_60348... at 99.98%
+20	4699aa, >Operon_60533... at 100.00%
+21	4699aa, >Operon_60647... at 99.98%
+22	4699aa, >Operon_60770... at 99.98%
+23	4699aa, >Operon_60812... at 100.00%
+24	4699aa, >Operon_60845... at 100.00%
+25	4699aa, >Operon_60930... at 100.00%
+26	4699aa, >Operon_61210... at 100.00%
+27	4699aa, >Operon_61583... at 99.98%
+28	4699aa, >Operon_61608... at 99.98%
+29	4699aa, >Operon_61681... at 100.00%
+30	4699aa, >Operon_62113... at 99.98%
+31	4699aa, >Operon_62349... at 99.57%
+32	4699aa, >Operon_68870... at 100.00%
+33	4699aa, >Operon_69015... at 99.98%
+>Cluster 977
+0	4699aa, >Operon_29385... *
+>Cluster 978
+0	4699aa, >Operon_38738... *
+1	4699aa, >Operon_59818... at 100.00%
+2	4699aa, >Operon_60285... at 100.00%
+>Cluster 979
+0	3465aa, >Operon_39927... at 99.42%
+1	4699aa, >Operon_40517... *
+2	2778aa, >Operon_59965... at 99.96%
+>Cluster 980
+0	4699aa, >Operon_40619... *
+>Cluster 981
+0	4699aa, >Operon_59524... *
+>Cluster 982
+0	4699aa, >Operon_66798... *
+1	4699aa, >Operon_67208... at 100.00%
+>Cluster 983
+0	4698aa, >Operon_32112... *
+1	4698aa, >Operon_32126... at 100.00%
+2	4698aa, >Operon_32486... at 100.00%
+3	4698aa, >Operon_32499... at 100.00%
+>Cluster 984
+0	3775aa, >Operon_48927... at 99.95%
+1	4698aa, >Operon_50422... *
+>Cluster 985
+0	4697aa, >Operon_2340... *
+>Cluster 986
+0	4697aa, >Operon_30310... *
+>Cluster 987
+0	4697aa, >Operon_44507... *
+>Cluster 988
+0	4696aa, >Operon_13315... *
+>Cluster 989
+0	4694aa, >Operon_44612... *
+>Cluster 990
+0	4692aa, >Operon_750... *
+>Cluster 991
+0	4692aa, >Operon_7958... *
+1	2930aa, >Operon_58656... at 100.00%
+>Cluster 992
+0	4690aa, >Operon_9735... *
+>Cluster 993
+0	4690aa, >Operon_29475... *
+>Cluster 994
+0	4689aa, >Operon_31406... *
+1	4689aa, >Operon_44125... at 100.00%
+>Cluster 995
+0	4688aa, >Operon_22489... *
+>Cluster 996
+0	4688aa, >Operon_24295... *
+>Cluster 997
+0	4688aa, >Operon_27843... *
+1	4688aa, >Operon_29447... at 100.00%
+>Cluster 998
+0	4688aa, >Operon_44395... *
+>Cluster 999
+0	4686aa, >Operon_35486... *
+>Cluster 1000
+0	4686aa, >Operon_44373... *
+>Cluster 1001
+0	4683aa, >Operon_4289... *
+1	4683aa, >Operon_5774... at 99.94%
+>Cluster 1002
+0	4683aa, >Operon_12207... *
+1	4683aa, >Operon_13368... at 100.00%
+2	4683aa, >Operon_14991... at 100.00%
+3	4683aa, >Operon_15053... at 100.00%
+4	4683aa, >Operon_15295... at 100.00%
+5	4683aa, >Operon_15347... at 100.00%
+6	4683aa, >Operon_15363... at 100.00%
+7	4683aa, >Operon_15390... at 100.00%
+>Cluster 1003
+0	4683aa, >Operon_29225... *
+1	2838aa, >Operon_31880... at 100.00%
+2	4300aa, >Operon_31885... at 99.33%
+3	2838aa, >Operon_38038... at 100.00%
+4	4300aa, >Operon_38043... at 99.33%
+>Cluster 1004
+0	4683aa, >Operon_65036... *
+>Cluster 1005
+0	4610aa, >Operon_66221... at 100.00%
+1	4683aa, >Operon_66267... *
+>Cluster 1006
+0	4682aa, >Operon_30255... *
+>Cluster 1007
+0	2637aa, >Operon_19341... at 99.73%
+1	2766aa, >Operon_34068... at 100.00%
+2	2541aa, >Operon_34219... at 100.00%
+3	4682aa, >Operon_34231... *
+>Cluster 1008
+0	4682aa, >Operon_69023... *
+>Cluster 1009
+0	4680aa, >Operon_12107... *
+>Cluster 1010
+0	4680aa, >Operon_34755... *
+>Cluster 1011
+0	4676aa, >Operon_24403... *
+>Cluster 1012
+0	4676aa, >Operon_29440... *
+>Cluster 1013
+0	4676aa, >Operon_33744... *
+>Cluster 1014
+0	4675aa, >Operon_11909... *
+>Cluster 1015
+0	4675aa, >Operon_43717... *
+>Cluster 1016
+0	4673aa, >Operon_19550... *
+1	4673aa, >Operon_35157... at 100.00%
+>Cluster 1017
+0	4673aa, >Operon_33738... *
+1	3008aa, >Operon_33757... at 100.00%
+>Cluster 1018
+0	4672aa, >Operon_48773... *
+>Cluster 1019
+0	4671aa, >Operon_13714... *
+>Cluster 1020
+0	3021aa, >Operon_19662... at 100.00%
+1	3132aa, >Operon_19665... at 99.01%
+2	3102aa, >Operon_19679... at 100.00%
+3	3132aa, >Operon_19836... at 99.01%
+4	3132aa, >Operon_19863... at 99.01%
+5	3132aa, >Operon_19877... at 99.01%
+6	3072aa, >Operon_32869... at 100.00%
+7	3072aa, >Operon_32884... at 100.00%
+8	3072aa, >Operon_32887... at 100.00%
+9	3072aa, >Operon_32918... at 100.00%
+10	4671aa, >Operon_32962... *
+11	3072aa, >Operon_33063... at 100.00%
+12	3072aa, >Operon_33114... at 100.00%
+13	3072aa, >Operon_33117... at 100.00%
+>Cluster 1021
+0	3171aa, >Operon_32830... at 100.00%
+1	3199aa, >Operon_32840... at 100.00%
+2	3199aa, >Operon_32850... at 100.00%
+3	3199aa, >Operon_32915... at 100.00%
+4	4671aa, >Operon_32978... *
+5	3199aa, >Operon_33013... at 100.00%
+6	4671aa, >Operon_33043... at 99.91%
+7	3171aa, >Operon_33098... at 100.00%
+8	3189aa, >Operon_33134... at 100.00%
+>Cluster 1022
+0	4464aa, >Operon_32826... at 100.00%
+1	4464aa, >Operon_32836... at 100.00%
+2	4671aa, >Operon_32995... *
+3	4464aa, >Operon_33030... at 100.00%
+4	4122aa, >Operon_33067... at 100.00%
+>Cluster 1023
+0	4390aa, >Operon_64395... at 99.34%
+1	4671aa, >Operon_64863... *
+>Cluster 1024
+0	4670aa, >Operon_1165... *
+>Cluster 1025
+0	4670aa, >Operon_27066... *
+1	4670aa, >Operon_27071... at 100.00%
+>Cluster 1026
+0	4670aa, >Operon_47518... *
+>Cluster 1027
+0	4668aa, >Operon_8011... *
+1	4668aa, >Operon_12466... at 100.00%
+2	4668aa, >Operon_12752... at 100.00%
+3	4668aa, >Operon_13113... at 100.00%
+>Cluster 1028
+0	4668aa, >Operon_9700... *
+>Cluster 1029
+0	4668aa, >Operon_10497... *
+>Cluster 1030
+0	4668aa, >Operon_15990... *
+>Cluster 1031
+0	4668aa, >Operon_49896... *
+>Cluster 1032
+0	4668aa, >Operon_63729... *
+>Cluster 1033
+0	4666aa, >Operon_1873... *
+1	4666aa, >Operon_68065... at 99.29%
+>Cluster 1034
+0	4666aa, >Operon_2262... *
+>Cluster 1035
+0	4666aa, >Operon_3989... *
+1	4666aa, >Operon_8596... at 99.25%
+2	4666aa, >Operon_8604... at 99.25%
+>Cluster 1036
+0	4666aa, >Operon_4436... *
+1	4666aa, >Operon_6649... at 99.44%
+2	4666aa, >Operon_6656... at 99.44%
+3	4666aa, >Operon_17532... at 99.31%
+>Cluster 1037
+0	4666aa, >Operon_5433... *
+1	4666aa, >Operon_5463... at 100.00%
+2	4666aa, >Operon_5535... at 100.00%
+3	4666aa, >Operon_5740... at 100.00%
+4	4666aa, >Operon_6608... at 100.00%
+5	4666aa, >Operon_6789... at 100.00%
+>Cluster 1038
+0	4666aa, >Operon_7259... *
+>Cluster 1039
+0	4666aa, >Operon_21084... *
+1	4666aa, >Operon_35720... at 100.00%
+>Cluster 1040
+0	4665aa, >Operon_43376... *
+1	4665aa, >Operon_43473... at 100.00%
+>Cluster 1041
+0	4664aa, >Operon_31536... *
+>Cluster 1042
+0	4662aa, >Operon_29064... *
+>Cluster 1043
+0	2662aa, >Operon_11084... at 100.00%
+1	2662aa, >Operon_11127... at 100.00%
+2	3202aa, >Operon_30870... at 100.00%
+3	4662aa, >Operon_30938... *
+4	3202aa, >Operon_30945... at 100.00%
+5	2662aa, >Operon_31046... at 100.00%
+6	3244aa, >Operon_31068... at 100.00%
+7	2662aa, >Operon_31269... at 100.00%
+>Cluster 1044
+0	4662aa, >Operon_43283... *
+>Cluster 1045
+0	4661aa, >Operon_6006... *
+>Cluster 1046
+0	4661aa, >Operon_9102... *
+>Cluster 1047
+0	4661aa, >Operon_37199... *
+>Cluster 1048
+0	2753aa, >Operon_66244... at 100.00%
+1	4661aa, >Operon_66290... *
+2	3824aa, >Operon_66324... at 99.76%
+3	4661aa, >Operon_66450... at 99.98%
+>Cluster 1049
+0	4660aa, >Operon_8187... *
+>Cluster 1050
+0	4660aa, >Operon_8523... *
+1	4660aa, >Operon_10998... at 100.00%
+2	4660aa, >Operon_13177... at 100.00%
+>Cluster 1051
+0	4660aa, >Operon_64309... *
+>Cluster 1052
+0	4659aa, >Operon_9015... *
+1	4659aa, >Operon_15617... at 100.00%
+>Cluster 1053
+0	4657aa, >Operon_20072... *
+>Cluster 1054
+0	4657aa, >Operon_20866... *
+1	4657aa, >Operon_35034... at 100.00%
+>Cluster 1055
+0	4657aa, >Operon_25425... *
+>Cluster 1056
+0	4657aa, >Operon_27416... *
+>Cluster 1057
+0	4656aa, >Operon_1554... *
+>Cluster 1058
+0	4656aa, >Operon_24382... *
+1	4656aa, >Operon_34373... at 100.00%
+>Cluster 1059
+0	4656aa, >Operon_58483... *
+>Cluster 1060
+0	4653aa, >Operon_9230... *
+>Cluster 1061
+0	4653aa, >Operon_12270... *
+1	4653aa, >Operon_16379... at 100.00%
+>Cluster 1062
+0	4653aa, >Operon_12994... *
+1	4653aa, >Operon_14429... at 100.00%
+2	4653aa, >Operon_16292... at 100.00%
+3	4653aa, >Operon_16314... at 100.00%
+>Cluster 1063
+0	4652aa, >Operon_932... *
+>Cluster 1064
+0	4652aa, >Operon_6727... *
+>Cluster 1065
+0	4652aa, >Operon_14680... *
+>Cluster 1066
+0	4651aa, >Operon_13886... *
+>Cluster 1067
+0	4651aa, >Operon_23522... *
+>Cluster 1068
+0	4651aa, >Operon_24678... *
+>Cluster 1069
+0	4651aa, >Operon_43804... *
+>Cluster 1070
+0	4651aa, >Operon_58400... *
+1	4651aa, >Operon_58415... at 100.00%
+>Cluster 1071
+0	4650aa, >Operon_688... *
+>Cluster 1072
+0	4650aa, >Operon_12235... *
+1	4650aa, >Operon_12314... at 100.00%
+2	4650aa, >Operon_12964... at 100.00%
+3	4650aa, >Operon_14452... at 100.00%
+4	4650aa, >Operon_14632... at 100.00%
+5	4650aa, >Operon_16749... at 100.00%
+>Cluster 1073
+0	4650aa, >Operon_13660... *
+>Cluster 1074
+0	4650aa, >Operon_16782... *
+>Cluster 1075
+0	4649aa, >Operon_11827... *
+>Cluster 1076
+0	4649aa, >Operon_63028... *
+1	4649aa, >Operon_63211... at 100.00%
+2	4649aa, >Operon_64408... at 100.00%
+3	4649aa, >Operon_64491... at 100.00%
+4	4649aa, >Operon_64496... at 99.98%
+5	4649aa, >Operon_64603... at 100.00%
+>Cluster 1077
+0	4648aa, >Operon_42957... *
+>Cluster 1078
+0	4647aa, >Operon_47593... *
+1	4647aa, >Operon_49532... at 100.00%
+>Cluster 1079
+0	4646aa, >Operon_17655... *
+>Cluster 1080
+0	4645aa, >Operon_10398... *
+>Cluster 1081
+0	4644aa, >Operon_3248... *
+>Cluster 1082
+0	4644aa, >Operon_15429... *
+>Cluster 1083
+0	4643aa, >Operon_45836... *
+1	3789aa, >Operon_46230... at 100.00%
+>Cluster 1084
+0	4643aa, >Operon_46120... *
+>Cluster 1085
+0	4641aa, >Operon_1790... *
+1	4641aa, >Operon_1800... at 100.00%
+2	4641aa, >Operon_6218... at 100.00%
+3	4641aa, >Operon_8638... at 100.00%
+4	4641aa, >Operon_8648... at 100.00%
+5	4641aa, >Operon_27201... at 99.98%
+6	4641aa, >Operon_68209... at 100.00%
+>Cluster 1086
+0	4641aa, >Operon_2462... *
+>Cluster 1087
+0	4641aa, >Operon_13110... *
+>Cluster 1088
+0	4641aa, >Operon_13965... *
+>Cluster 1089
+0	3295aa, >Operon_23540... at 100.00%
+1	4641aa, >Operon_23558... *
+2	4641aa, >Operon_23624... at 100.00%
+3	3051aa, >Operon_23769... at 100.00%
+4	4641aa, >Operon_23786... at 100.00%
+5	4641aa, >Operon_33496... at 99.76%
+6	4641aa, >Operon_33590... at 100.00%
+7	3984aa, >Operon_33619... at 100.00%
+>Cluster 1090
+0	4640aa, >Operon_3338... *
+>Cluster 1091
+0	4640aa, >Operon_69079... *
+>Cluster 1092
+0	4639aa, >Operon_57358... *
+>Cluster 1093
+0	4638aa, >Operon_17875... *
+1	4638aa, >Operon_17886... at 99.89%
+>Cluster 1094
+0	4638aa, >Operon_45336... *
+>Cluster 1095
+0	4636aa, >Operon_31017... *
+>Cluster 1096
+0	4636aa, >Operon_31492... *
+1	4636aa, >Operon_68022... at 100.00%
+>Cluster 1097
+0	4635aa, >Operon_27388... *
+1	2732aa, >Operon_27782... at 99.85%
+>Cluster 1098
+0	4635aa, >Operon_63336... *
+>Cluster 1099
+0	4633aa, >Operon_64283... *
+>Cluster 1100
+0	3355aa, >Operon_21555... at 100.00%
+1	4633aa, >Operon_68572... *
+>Cluster 1101
+0	4632aa, >Operon_14127... *
+>Cluster 1102
+0	4632aa, >Operon_20133... *
+>Cluster 1103
+0	4631aa, >Operon_7206... *
+>Cluster 1104
+0	4630aa, >Operon_14865... *
+>Cluster 1105
+0	4630aa, >Operon_21891... *
+>Cluster 1106
+0	4630aa, >Operon_50850... *
+>Cluster 1107
+0	4629aa, >Operon_46646... *
+1	4629aa, >Operon_46880... at 99.94%
+2	4629aa, >Operon_47262... at 99.91%
+>Cluster 1108
+0	4627aa, >Operon_360... *
+1	4627aa, >Operon_371... at 100.00%
+2	4627aa, >Operon_382... at 100.00%
+3	4627aa, >Operon_394... at 100.00%
+4	4627aa, >Operon_405... at 99.98%
+5	4627aa, >Operon_418... at 100.00%
+6	4627aa, >Operon_1126... at 100.00%
+7	4627aa, >Operon_1137... at 100.00%
+8	4627aa, >Operon_1150... at 100.00%
+9	4627aa, >Operon_1541... at 100.00%
+10	4627aa, >Operon_1688... at 100.00%
+11	4627aa, >Operon_1705... at 100.00%
+12	4627aa, >Operon_1999... at 100.00%
+13	4627aa, >Operon_2015... at 100.00%
+14	4627aa, >Operon_7293... at 100.00%
+15	4627aa, >Operon_7627... at 100.00%
+16	4627aa, >Operon_7826... at 100.00%
+17	4627aa, >Operon_8712... at 100.00%
+18	4627aa, >Operon_11707... at 99.96%
+19	4627aa, >Operon_11732... at 99.98%
+20	4627aa, >Operon_11762... at 100.00%
+21	4627aa, >Operon_12001... at 100.00%
+22	4627aa, >Operon_12012... at 100.00%
+23	4627aa, >Operon_12251... at 100.00%
+24	4627aa, >Operon_12306... at 100.00%
+25	4627aa, >Operon_12330... at 100.00%
+26	4627aa, >Operon_12341... at 100.00%
+27	4627aa, >Operon_12628... at 100.00%
+28	4627aa, >Operon_12639... at 100.00%
+29	4627aa, >Operon_12650... at 100.00%
+30	4627aa, >Operon_12661... at 100.00%
+31	4627aa, >Operon_12672... at 100.00%
+32	4627aa, >Operon_12685... at 100.00%
+33	4627aa, >Operon_12696... at 100.00%
+34	4627aa, >Operon_12707... at 100.00%
+35	4627aa, >Operon_12900... at 100.00%
+36	4627aa, >Operon_13001... at 100.00%
+37	4627aa, >Operon_13012... at 100.00%
+38	4627aa, >Operon_13023... at 100.00%
+39	4627aa, >Operon_13034... at 100.00%
+40	4627aa, >Operon_13667... at 100.00%
+41	4627aa, >Operon_13678... at 100.00%
+>Cluster 1109
+0	4627aa, >Operon_16994... *
+>Cluster 1110
+0	4627aa, >Operon_29522... *
+>Cluster 1111
+0	4626aa, >Operon_1947... *
+1	4626aa, >Operon_2227... at 100.00%
+>Cluster 1112
+0	4621aa, >Operon_539... *
+>Cluster 1113
+0	4621aa, >Operon_57861... *
+1	4298aa, >Operon_58505... at 99.98%
+>Cluster 1114
+0	4620aa, >Operon_18787... *
+1	4620aa, >Operon_18815... at 100.00%
+>Cluster 1115
+0	4620aa, >Operon_68286... *
+>Cluster 1116
+0	4619aa, >Operon_30602... *
+>Cluster 1117
+0	4617aa, >Operon_461... *
+>Cluster 1118
+0	4617aa, >Operon_62716... *
+>Cluster 1119
+0	2700aa, >Operon_34004... at 100.00%
+1	3601aa, >Operon_34079... at 99.97%
+2	4616aa, >Operon_34109... *
+3	4616aa, >Operon_34288... at 99.98%
+>Cluster 1120
+0	4613aa, >Operon_48935... *
+>Cluster 1121
+0	4613aa, >Operon_64390... *
+>Cluster 1122
+0	4612aa, >Operon_13925... *
+>Cluster 1123
+0	4611aa, >Operon_30782... *
+>Cluster 1124
+0	4610aa, >Operon_9193... *
+1	4610aa, >Operon_9205... at 100.00%
+>Cluster 1125
+0	4610aa, >Operon_29533... *
+>Cluster 1126
+0	4610aa, >Operon_32410... *
+1	4610aa, >Operon_37261... at 100.00%
+>Cluster 1127
+0	4609aa, >Operon_45708... *
+1	4609aa, >Operon_45738... at 100.00%
+>Cluster 1128
+0	4548aa, >Operon_66125... at 99.98%
+1	4395aa, >Operon_66128... at 100.00%
+2	4609aa, >Operon_66136... *
+>Cluster 1129
+0	4608aa, >Operon_30377... *
+>Cluster 1130
+0	4608aa, >Operon_50290... *
+>Cluster 1131
+0	4607aa, >Operon_1503... *
+1	4607aa, >Operon_12185... at 100.00%
+>Cluster 1132
+0	2604aa, >Operon_23565... at 99.96%
+1	4604aa, >Operon_23794... *
+2	2604aa, >Operon_33612... at 99.96%
+>Cluster 1133
+0	4603aa, >Operon_45452... *
+>Cluster 1134
+0	4602aa, >Operon_14274... *
+>Cluster 1135
+0	4602aa, >Operon_63936... *
+>Cluster 1136
+0	4601aa, >Operon_19490... *
+1	4601aa, >Operon_19539... at 100.00%
+2	4601aa, >Operon_25806... at 100.00%
+3	2674aa, >Operon_35102... at 100.00%
+4	4601aa, >Operon_35113... at 100.00%
+>Cluster 1137
+0	4601aa, >Operon_35569... *
+>Cluster 1138
+0	4596aa, >Operon_16449... *
+>Cluster 1139
+0	4595aa, >Operon_13606... *
+>Cluster 1140
+0	4593aa, >Operon_17990... *
+>Cluster 1141
+0	4593aa, >Operon_32369... *
+1	4593aa, >Operon_32552... at 100.00%
+2	4593aa, >Operon_51717... at 100.00%
+>Cluster 1142
+0	4593aa, >Operon_59783... *
+>Cluster 1143
+0	4592aa, >Operon_48120... *
+1	2956aa, >Operon_48125... at 100.00%
+>Cluster 1144
+0	4591aa, >Operon_42947... *
+>Cluster 1145
+0	4590aa, >Operon_24917... *
+1	4590aa, >Operon_25197... at 99.74%
+2	2858aa, >Operon_27365... at 100.00%
+3	2294aa, >Operon_27444... at 100.00%
+4	4590aa, >Operon_27448... at 100.00%
+5	2433aa, >Operon_27464... at 100.00%
+>Cluster 1146
+0	4586aa, >Operon_22873... *
+1	4586aa, >Operon_35048... at 100.00%
+>Cluster 1147
+0	4586aa, >Operon_64124... *
+>Cluster 1148
+0	4585aa, >Operon_20474... *
+>Cluster 1149
+0	4584aa, >Operon_42828... *
+>Cluster 1150
+0	4582aa, >Operon_26217... *
+1	4582aa, >Operon_26282... at 100.00%
+2	4582aa, >Operon_26311... at 100.00%
+3	4582aa, >Operon_26352... at 99.52%
+4	4582aa, >Operon_26611... at 100.00%
+>Cluster 1151
+0	2219aa, >Operon_22001... at 100.00%
+1	4581aa, >Operon_35598... *
+>Cluster 1152
+0	4580aa, >Operon_15612... *
+>Cluster 1153
+0	4580aa, >Operon_21351... *
+1	4580aa, >Operon_35912... at 100.00%
+>Cluster 1154
+0	4580aa, >Operon_27574... *
+>Cluster 1155
+0	4579aa, >Operon_40673... *
+>Cluster 1156
+0	4578aa, >Operon_24925... *
+>Cluster 1157
+0	4577aa, >Operon_39033... *
+>Cluster 1158
+0	4577aa, >Operon_47008... *
+1	4213aa, >Operon_47052... at 100.00%
+2	4577aa, >Operon_47358... at 100.00%
+3	4577aa, >Operon_48025... at 100.00%
+>Cluster 1159
+0	4575aa, >Operon_65198... *
+>Cluster 1160
+0	4574aa, >Operon_29214... *
+1	4574aa, >Operon_31872... at 100.00%
+2	4574aa, >Operon_38030... at 100.00%
+>Cluster 1161
+0	4574aa, >Operon_40600... *
+>Cluster 1162
+0	4572aa, >Operon_31417... *
+1	4572aa, >Operon_44136... at 100.00%
+>Cluster 1163
+0	4572aa, >Operon_47565... *
+>Cluster 1164
+0	4305aa, >Operon_65435... at 99.98%
+1	4295aa, >Operon_65443... at 100.00%
+2	4572aa, >Operon_65454... *
+>Cluster 1165
+0	4569aa, >Operon_29232... *
+>Cluster 1166
+0	4569aa, >Operon_29787... *
+1	4336aa, >Operon_35420... at 100.00%
+>Cluster 1167
+0	4568aa, >Operon_39006... *
+>Cluster 1168
+0	4565aa, >Operon_46577... *
+>Cluster 1169
+0	4564aa, >Operon_20597... *
+>Cluster 1170
+0	4563aa, >Operon_20154... *
+>Cluster 1171
+0	4561aa, >Operon_1619... *
+1	2995aa, >Operon_2095... at 100.00%
+2	4561aa, >Operon_4631... at 100.00%
+>Cluster 1172
+0	4561aa, >Operon_22659... *
+1	4561aa, >Operon_22706... at 100.00%
+2	4561aa, >Operon_22910... at 99.98%
+3	4561aa, >Operon_34819... at 100.00%
+4	4561aa, >Operon_45399... at 99.98%
+>Cluster 1173
+0	2776aa, >Operon_21799... at 99.82%
+1	4559aa, >Operon_34724... *
+2	3861aa, >Operon_34752... at 99.87%
+>Cluster 1174
+0	4557aa, >Operon_42610... *
+>Cluster 1175
+0	4554aa, >Operon_45715... *
+1	4554aa, >Operon_45803... at 100.00%
+>Cluster 1176
+0	4554aa, >Operon_55537... *
+>Cluster 1177
+0	4553aa, >Operon_35957... *
+1	4553aa, >Operon_35986... at 99.93%
+>Cluster 1178
+0	2282aa, >Operon_3528... at 99.21%
+1	2410aa, >Operon_3647... at 99.17%
+2	4552aa, >Operon_4649... *
+>Cluster 1179
+0	4551aa, >Operon_30136... *
+1	2712aa, >Operon_30441... at 99.19%
+>Cluster 1180
+0	4547aa, >Operon_30095... *
+>Cluster 1181
+0	4546aa, >Operon_17614... *
+>Cluster 1182
+0	4545aa, >Operon_34838... *
+>Cluster 1183
+0	4543aa, >Operon_56388... *
+>Cluster 1184
+0	4542aa, >Operon_30571... *
+>Cluster 1185
+0	3869aa, >Operon_19692... at 100.00%
+1	4541aa, >Operon_19732... *
+2	3680aa, >Operon_19786... at 100.00%
+3	4541aa, >Operon_19799... at 100.00%
+4	4541aa, >Operon_32771... at 100.00%
+5	4541aa, >Operon_32792... at 100.00%
+6	3232aa, >Operon_33138... at 100.00%
+7	4541aa, >Operon_33171... at 100.00%
+>Cluster 1186
+0	4539aa, >Operon_14940... *
+>Cluster 1187
+0	4539aa, >Operon_30525... *
+>Cluster 1188
+0	4539aa, >Operon_30612... *
+1	4539aa, >Operon_30686... at 99.25%
+>Cluster 1189
+0	4538aa, >Operon_27825... *
+>Cluster 1190
+0	4536aa, >Operon_28160... *
+>Cluster 1191
+0	4417aa, >Operon_23928... at 99.98%
+1	4533aa, >Operon_23952... *
+2	4533aa, >Operon_23971... at 100.00%
+3	4533aa, >Operon_23997... at 100.00%
+4	4533aa, >Operon_24021... at 99.98%
+5	3098aa, >Operon_31932... at 100.00%
+6	4533aa, >Operon_36627... at 100.00%
+7	4533aa, >Operon_42907... at 100.00%
+8	4533aa, >Operon_43101... at 100.00%
+9	4533aa, >Operon_43217... at 100.00%
+10	4533aa, >Operon_43476... at 100.00%
+11	4533aa, >Operon_45132... at 99.98%
+12	4533aa, >Operon_49173... at 100.00%
+>Cluster 1192
+0	4532aa, >Operon_32090... *
+>Cluster 1193
+0	4531aa, >Operon_48490... *
+>Cluster 1194
+0	4530aa, >Operon_2701... *
+>Cluster 1195
+0	4530aa, >Operon_12050... *
+1	4530aa, >Operon_12401... at 100.00%
+2	4530aa, >Operon_12434... at 99.96%
+3	4530aa, >Operon_13173... at 100.00%
+>Cluster 1196
+0	3945aa, >Operon_14183... at 100.00%
+1	4530aa, >Operon_14184... *
+>Cluster 1197
+0	4530aa, >Operon_16404... *
+>Cluster 1198
+0	4530aa, >Operon_21436... *
+1	4497aa, >Operon_21650... at 100.00%
+2	4530aa, >Operon_45207... at 99.65%
+3	4530aa, >Operon_68590... at 100.00%
+4	4530aa, >Operon_68864... at 100.00%
+>Cluster 1199
+0	4530aa, >Operon_31335... *
+1	4530aa, >Operon_44408... at 99.96%
+2	4530aa, >Operon_44478... at 99.96%
+3	4530aa, >Operon_44783... at 100.00%
+>Cluster 1200
+0	4528aa, >Operon_18949... *
+>Cluster 1201
+0	4527aa, >Operon_22206... *
+>Cluster 1202
+0	4526aa, >Operon_956... *
+>Cluster 1203
+0	4525aa, >Operon_29516... *
+>Cluster 1204
+0	4524aa, >Operon_18012... *
+>Cluster 1205
+0	4524aa, >Operon_27830... *
+>Cluster 1206
+0	4524aa, >Operon_42383... *
+1	4524aa, >Operon_42403... at 100.00%
+2	4524aa, >Operon_42460... at 100.00%
+3	4524aa, >Operon_42477... at 100.00%
+4	4524aa, >Operon_42534... at 100.00%
+5	4524aa, >Operon_42786... at 100.00%
+6	4524aa, >Operon_44981... at 100.00%
+7	4524aa, >Operon_45014... at 100.00%
+8	4524aa, >Operon_45031... at 100.00%
+9	4524aa, >Operon_45067... at 100.00%
+>Cluster 1207
+0	4523aa, >Operon_6741... *
+1	4523aa, >Operon_8271... at 99.93%
+>Cluster 1208
+0	4522aa, >Operon_35427... *
+1	4522aa, >Operon_47651... at 100.00%
+2	4522aa, >Operon_47673... at 100.00%
+3	4522aa, >Operon_47694... at 100.00%
+4	4522aa, >Operon_47766... at 100.00%
+>Cluster 1209
+0	4522aa, >Operon_37148... *
+>Cluster 1210
+0	4521aa, >Operon_44648... *
+1	4521aa, >Operon_44704... at 100.00%
+>Cluster 1211
+0	4520aa, >Operon_1223... *
+1	3430aa, >Operon_1290... at 99.97%
+>Cluster 1212
+0	4518aa, >Operon_6262... *
+>Cluster 1213
+0	4518aa, >Operon_16101... *
+>Cluster 1214
+0	4518aa, >Operon_17594... *
+>Cluster 1215
+0	4518aa, >Operon_26603... *
+>Cluster 1216
+0	4518aa, >Operon_28888... *
+>Cluster 1217
+0	4516aa, >Operon_19247... *
+>Cluster 1218
+0	4515aa, >Operon_5072... *
+>Cluster 1219
+0	4513aa, >Operon_16096... *
+>Cluster 1220
+0	4512aa, >Operon_10450... *
+>Cluster 1221
+0	4511aa, >Operon_16339... *
+>Cluster 1222
+0	4511aa, >Operon_43794... *
+1	4511aa, >Operon_45359... at 100.00%
+>Cluster 1223
+0	4511aa, >Operon_50432... *
+>Cluster 1224
+0	4510aa, >Operon_684... *
+>Cluster 1225
+0	4509aa, >Operon_23552... *
+1	2898aa, >Operon_23612... at 99.72%
+2	4509aa, >Operon_33641... at 99.89%
+3	2897aa, >Operon_34712... at 99.72%
+4	4509aa, >Operon_34721... at 99.91%
+>Cluster 1226
+0	4508aa, >Operon_23505... *
+1	4508aa, >Operon_25161... at 100.00%
+2	4508aa, >Operon_69167... at 100.00%
+>Cluster 1227
+0	4507aa, >Operon_26769... *
+>Cluster 1228
+0	4506aa, >Operon_30405... *
+>Cluster 1229
+0	4506aa, >Operon_46847... *
+1	4506aa, >Operon_47092... at 100.00%
+2	4506aa, >Operon_47276... at 100.00%
+3	4506aa, >Operon_47997... at 100.00%
+>Cluster 1230
+0	4506aa, >Operon_68028... *
+>Cluster 1231
+0	4505aa, >Operon_7166... *
+>Cluster 1232
+0	4505aa, >Operon_18537... *
+1	4505aa, >Operon_68248... at 100.00%
+>Cluster 1233
+0	4505aa, >Operon_64607... *
+>Cluster 1234
+0	4504aa, >Operon_12278... *
+>Cluster 1235
+0	4503aa, >Operon_4071... *
+>Cluster 1236
+0	4503aa, >Operon_12921... *
+>Cluster 1237
+0	4503aa, >Operon_24684... *
+>Cluster 1238
+0	4503aa, >Operon_35581... *
+>Cluster 1239
+0	4503aa, >Operon_41809... *
+>Cluster 1240
+0	4503aa, >Operon_41815... *
+>Cluster 1241
+0	4500aa, >Operon_5982... *
+>Cluster 1242
+0	4500aa, >Operon_28579... *
+>Cluster 1243
+0	4500aa, >Operon_32652... *
+1	4500aa, >Operon_45248... at 100.00%
+2	4500aa, >Operon_45945... at 100.00%
+>Cluster 1244
+0	4500aa, >Operon_43822... *
+1	4500aa, >Operon_46481... at 99.98%
+>Cluster 1245
+0	4500aa, >Operon_45513... *
+>Cluster 1246
+0	4500aa, >Operon_57670... *
+>Cluster 1247
+0	4499aa, >Operon_10104... *
+>Cluster 1248
+0	4499aa, >Operon_22953... *
+>Cluster 1249
+0	4497aa, >Operon_19534... *
+1	4497aa, >Operon_21335... at 100.00%
+2	2682aa, >Operon_33764... at 100.00%
+3	4497aa, >Operon_33789... at 100.00%
+>Cluster 1250
+0	4496aa, >Operon_30075... *
+>Cluster 1251
+0	4496aa, >Operon_30134... *
+>Cluster 1252
+0	4494aa, >Operon_47414... *
+>Cluster 1253
+0	4492aa, >Operon_4597... *
+1	3018aa, >Operon_6816... at 99.80%
+>Cluster 1254
+0	4492aa, >Operon_30183... *
+>Cluster 1255
+0	2670aa, >Operon_25752... at 99.74%
+1	4491aa, >Operon_35816... *
+>Cluster 1256
+0	4491aa, >Operon_41757... *
+>Cluster 1257
+0	4489aa, >Operon_2159... *
+1	4489aa, >Operon_3042... at 99.98%
+>Cluster 1258
+0	4488aa, >Operon_21819... *
+>Cluster 1259
+0	4488aa, >Operon_35165... *
+>Cluster 1260
+0	4488aa, >Operon_43773... *
+>Cluster 1261
+0	3951aa, >Operon_48919... at 100.00%
+1	4488aa, >Operon_50506... *
+>Cluster 1262
+0	4486aa, >Operon_19262... *
+>Cluster 1263
+0	4486aa, >Operon_46060... *
+>Cluster 1264
+0	4485aa, >Operon_24863... *
+1	4485aa, >Operon_24886... at 100.00%
+2	4056aa, >Operon_42886... at 100.00%
+3	4485aa, >Operon_43091... at 100.00%
+4	4485aa, >Operon_43190... at 100.00%
+5	3882aa, >Operon_43258... at 100.00%
+6	4485aa, >Operon_43446... at 100.00%
+7	4485aa, >Operon_43587... at 100.00%
+8	4485aa, >Operon_49098... at 100.00%
+>Cluster 1265
+0	4485aa, >Operon_43039... *
+1	2334aa, >Operon_45499... at 99.96%
+>Cluster 1266
+0	4484aa, >Operon_1908... *
+>Cluster 1267
+0	4484aa, >Operon_20040... *
+1	4484aa, >Operon_20041... at 100.00%
+2	4484aa, >Operon_35538... at 100.00%
+3	4484aa, >Operon_35549... at 100.00%
+>Cluster 1268
+0	4484aa, >Operon_48318... *
+>Cluster 1269
+0	3401aa, >Operon_39772... at 100.00%
+1	4484aa, >Operon_58877... *
+2	3898aa, >Operon_58948... at 99.87%
+3	4451aa, >Operon_59174... at 99.73%
+4	3596aa, >Operon_59320... at 99.97%
+5	3551aa, >Operon_59356... at 99.97%
+6	3551aa, >Operon_59745... at 100.00%
+7	3147aa, >Operon_59754... at 100.00%
+8	4088aa, >Operon_59860... at 100.00%
+>Cluster 1270
+0	4483aa, >Operon_29495... *
+>Cluster 1271
+0	4483aa, >Operon_30224... *
+>Cluster 1272
+0	4482aa, >Operon_21930... *
+1	4231aa, >Operon_21975... at 99.88%
+2	4482aa, >Operon_21988... at 99.82%
+3	3265aa, >Operon_22013... at 99.88%
+4	4482aa, >Operon_22680... at 99.82%
+5	4482aa, >Operon_22688... at 99.89%
+6	4482aa, >Operon_22716... at 99.87%
+7	4482aa, >Operon_22923... at 99.89%
+8	4482aa, >Operon_31981... at 99.89%
+9	4482aa, >Operon_34378... at 99.87%
+10	3280aa, >Operon_34604... at 99.73%
+11	3261aa, >Operon_34629... at 99.88%
+12	4482aa, >Operon_34729... at 99.89%
+13	4482aa, >Operon_34759... at 99.89%
+14	4482aa, >Operon_45395... at 99.89%
+15	4482aa, >Operon_45413... at 99.89%
+16	4482aa, >Operon_45435... at 99.89%
+>Cluster 1273
+0	4482aa, >Operon_30280... *
+>Cluster 1274
+0	4482aa, >Operon_49399... *
+>Cluster 1275
+0	4481aa, >Operon_19213... *
+>Cluster 1276
+0	4481aa, >Operon_21658... *
+>Cluster 1277
+0	4481aa, >Operon_45632... *
+>Cluster 1278
+0	4481aa, >Operon_68581... *
+>Cluster 1279
+0	4479aa, >Operon_22570... *
+>Cluster 1280
+0	4479aa, >Operon_25380... *
+>Cluster 1281
+0	4479aa, >Operon_35428... *
+1	4479aa, >Operon_47650... at 100.00%
+2	4479aa, >Operon_47674... at 100.00%
+3	4479aa, >Operon_47693... at 100.00%
+4	4479aa, >Operon_47765... at 100.00%
+>Cluster 1282
+0	4478aa, >Operon_55479... *
+>Cluster 1283
+0	4478aa, >Operon_62298... *
+>Cluster 1284
+0	4477aa, >Operon_588... *
+1	4477aa, >Operon_12878... at 100.00%
+>Cluster 1285
+0	4477aa, >Operon_11988... *
+>Cluster 1286
+0	4476aa, >Operon_17564... *
+>Cluster 1287
+0	4475aa, >Operon_22610... *
+1	4475aa, >Operon_22627... at 99.98%
+2	4475aa, >Operon_25417... at 100.00%
+3	4475aa, >Operon_68789... at 100.00%
+>Cluster 1288
+0	4475aa, >Operon_23339... *
+>Cluster 1289
+0	4475aa, >Operon_25680... *
+1	2622aa, >Operon_69426... at 100.00%
+>Cluster 1290
+0	4475aa, >Operon_58936... *
+>Cluster 1291
+0	4475aa, >Operon_65864... *
+>Cluster 1292
+0	4473aa, >Operon_35481... *
+>Cluster 1293
+0	4473aa, >Operon_38809... *
+1	4473aa, >Operon_43167... at 100.00%
+>Cluster 1294
+0	4473aa, >Operon_50843... *
+>Cluster 1295
+0	4473aa, >Operon_57636... *
+>Cluster 1296
+0	4473aa, >Operon_62398... *
+>Cluster 1297
+0	4472aa, >Operon_21588... *
+1	2889aa, >Operon_25702... at 100.00%
+>Cluster 1298
+0	4472aa, >Operon_22088... *
+>Cluster 1299
+0	4472aa, >Operon_24564... *
+>Cluster 1300
+0	4472aa, >Operon_25723... *
+1	2831aa, >Operon_69433... at 100.00%
+>Cluster 1301
+0	4472aa, >Operon_28299... *
+>Cluster 1302
+0	4472aa, >Operon_28312... *
+>Cluster 1303
+0	4470aa, >Operon_19217... *
+1	2579aa, >Operon_33729... at 99.92%
+>Cluster 1304
+0	4469aa, >Operon_27089... *
+>Cluster 1305
+0	4469aa, >Operon_47339... *
+1	4469aa, >Operon_48111... at 100.00%
+>Cluster 1306
+0	4468aa, >Operon_27335... *
+>Cluster 1307
+0	4468aa, >Operon_28364... *
+>Cluster 1308
+0	4467aa, >Operon_27058... *
+>Cluster 1309
+0	4467aa, >Operon_37407... *
+>Cluster 1310
+0	4467aa, >Operon_37820... *
+1	4467aa, >Operon_41549... at 99.35%
+>Cluster 1311
+0	4466aa, >Operon_36440... *
+>Cluster 1312
+0	4466aa, >Operon_67225... *
+>Cluster 1313
+0	4465aa, >Operon_3076... *
+>Cluster 1314
+0	4465aa, >Operon_57150... *
+>Cluster 1315
+0	4464aa, >Operon_6574... *
+>Cluster 1316
+0	4464aa, >Operon_46351... *
+>Cluster 1317
+0	3247aa, >Operon_26920... at 100.00%
+1	4463aa, >Operon_35942... *
+>Cluster 1318
+0	4461aa, >Operon_30655... *
+>Cluster 1319
+0	4461aa, >Operon_47168... *
+>Cluster 1320
+0	4461aa, >Operon_51591... *
+>Cluster 1321
+0	4459aa, >Operon_30202... *
+>Cluster 1322
+0	4457aa, >Operon_31283... *
+1	4457aa, >Operon_44737... at 100.00%
+>Cluster 1323
+0	4457aa, >Operon_44634... *
+>Cluster 1324
+0	2904aa, >Operon_65927... at 99.93%
+1	4457aa, >Operon_66451... *
+>Cluster 1325
+0	4456aa, >Operon_30842... *
+>Cluster 1326
+0	4455aa, >Operon_26710... *
+>Cluster 1327
+0	4454aa, >Operon_19019... *
+1	4454aa, >Operon_35861... at 99.98%
+>Cluster 1328
+0	4454aa, >Operon_30746... *
+>Cluster 1329
+0	4454aa, >Operon_44633... *
+1	3814aa, >Operon_44693... at 100.00%
+>Cluster 1330
+0	4453aa, >Operon_10331... *
+>Cluster 1331
+0	4452aa, >Operon_2563... *
+>Cluster 1332
+0	4452aa, >Operon_8986... *
+>Cluster 1333
+0	4452aa, >Operon_30805... *
+>Cluster 1334
+0	4452aa, >Operon_36314... *
+1	3991aa, >Operon_36320... at 100.00%
+2	4452aa, >Operon_36354... at 100.00%
+3	4452aa, >Operon_36380... at 100.00%
+4	4452aa, >Operon_36390... at 100.00%
+5	4452aa, >Operon_36409... at 100.00%
+6	4452aa, >Operon_36434... at 100.00%
+7	4452aa, >Operon_36484... at 100.00%
+8	4452aa, >Operon_36489... at 100.00%
+>Cluster 1335
+0	4451aa, >Operon_36175... *
+1	4451aa, >Operon_36523... at 100.00%
+>Cluster 1336
+0	4391aa, >Operon_48493... at 99.98%
+1	4450aa, >Operon_48592... *
+>Cluster 1337
+0	4449aa, >Operon_3172... *
+>Cluster 1338
+0	4449aa, >Operon_11680... *
+>Cluster 1339
+0	4449aa, >Operon_30209... *
+>Cluster 1340
+0	4449aa, >Operon_47935... *
+>Cluster 1341
+0	4449aa, >Operon_64708... *
+>Cluster 1342
+0	4448aa, >Operon_128... *
+1	4448aa, >Operon_656... at 100.00%
+2	4448aa, >Operon_2063... at 100.00%
+3	4448aa, >Operon_2198... at 100.00%
+4	4448aa, >Operon_2440... at 100.00%
+5	4448aa, >Operon_2506... at 100.00%
+6	3151aa, >Operon_5088... at 100.00%
+7	4448aa, >Operon_6195... at 99.87%
+8	4448aa, >Operon_7347... at 100.00%
+9	4448aa, >Operon_15376... at 100.00%
+10	4448aa, >Operon_17112... at 100.00%
+>Cluster 1343
+0	4448aa, >Operon_4276... *
+1	4448aa, >Operon_5339... at 99.98%
+2	4448aa, >Operon_5403... at 99.98%
+3	4448aa, >Operon_5444... at 99.98%
+4	4058aa, >Operon_5567... at 99.98%
+5	4448aa, >Operon_5752... at 99.98%
+6	4448aa, >Operon_5763... at 99.98%
+7	4448aa, >Operon_5804... at 99.98%
+8	4448aa, >Operon_5907... at 99.98%
+9	4448aa, >Operon_5920... at 99.98%
+10	4448aa, >Operon_6528... at 99.98%
+11	4448aa, >Operon_6568... at 99.98%
+12	4448aa, >Operon_6590... at 99.98%
+13	4448aa, >Operon_6628... at 99.98%
+14	4448aa, >Operon_6735... at 99.98%
+15	4448aa, >Operon_6866... at 99.98%
+16	4448aa, >Operon_6893... at 99.98%
+17	4448aa, >Operon_6911... at 99.98%
+18	4448aa, >Operon_6921... at 99.98%
+19	4448aa, >Operon_6932... at 99.98%
+20	4448aa, >Operon_6943... at 99.98%
+21	4448aa, >Operon_6956... at 99.98%
+22	4448aa, >Operon_6967... at 99.98%
+23	4448aa, >Operon_7031... at 99.98%
+24	4448aa, >Operon_7051... at 99.98%
+25	4448aa, >Operon_7063... at 99.98%
+26	4448aa, >Operon_13382... at 100.00%
+>Cluster 1344
+0	4448aa, >Operon_30476... *
+>Cluster 1345
+0	4448aa, >Operon_44574... *
+>Cluster 1346
+0	4447aa, >Operon_35321... *
+>Cluster 1347
+0	4443aa, >Operon_17692... *
+>Cluster 1348
+0	4443aa, >Operon_26473... *
+1	4443aa, >Operon_34746... at 100.00%
+>Cluster 1349
+0	4443aa, >Operon_37064... *
+>Cluster 1350
+0	4442aa, >Operon_19960... *
+1	2493aa, >Operon_21330... at 99.48%
+2	2856aa, >Operon_33828... at 99.26%
+>Cluster 1351
+0	4442aa, >Operon_28173... *
+>Cluster 1352
+0	4442aa, >Operon_47118... *
+1	4442aa, >Operon_47448... at 100.00%
+>Cluster 1353
+0	4439aa, >Operon_46413... *
+>Cluster 1354
+0	4439aa, >Operon_47934... *
+>Cluster 1355
+0	4439aa, >Operon_48784... *
+1	2461aa, >Operon_48818... at 100.00%
+>Cluster 1356
+0	4438aa, >Operon_64895... *
+>Cluster 1357
+0	4434aa, >Operon_22141... *
+>Cluster 1358
+0	4434aa, >Operon_30695... *
+>Cluster 1359
+0	4434aa, >Operon_34389... *
+>Cluster 1360
+0	4433aa, >Operon_25848... *
+>Cluster 1361
+0	4433aa, >Operon_31371... *
+1	4433aa, >Operon_44090... at 100.00%
+>Cluster 1362
+0	4433aa, >Operon_44451... *
+>Cluster 1363
+0	4338aa, >Operon_212... at 100.00%
+1	4432aa, >Operon_1436... *
+>Cluster 1364
+0	4432aa, >Operon_67185... *
+>Cluster 1365
+0	4431aa, >Operon_2270... *
+1	4431aa, >Operon_2284... at 100.00%
+2	4431aa, >Operon_2310... at 100.00%
+3	4431aa, >Operon_2324... at 100.00%
+>Cluster 1366
+0	4431aa, >Operon_45950... *
+>Cluster 1367
+0	4431aa, >Operon_47207... *
+1	4431aa, >Operon_49551... at 100.00%
+2	4431aa, >Operon_49556... at 100.00%
+>Cluster 1368
+0	4431aa, >Operon_52514... *
+>Cluster 1369
+0	4431aa, >Operon_65057... *
+>Cluster 1370
+0	4430aa, >Operon_31319... *
+1	4430aa, >Operon_44439... at 100.00%
+2	4430aa, >Operon_44767... at 100.00%
+>Cluster 1371
+0	4430aa, >Operon_45299... *
+1	4430aa, >Operon_49721... at 100.00%
+2	4430aa, >Operon_50145... at 100.00%
+3	4430aa, >Operon_50170... at 99.98%
+4	4430aa, >Operon_50225... at 100.00%
+>Cluster 1372
+0	4429aa, >Operon_5370... *
+>Cluster 1373
+0	4429aa, >Operon_25793... *
+>Cluster 1374
+0	4428aa, >Operon_49252... *
+>Cluster 1375
+0	4427aa, >Operon_18588... *
+1	4427aa, >Operon_18624... at 100.00%
+>Cluster 1376
+0	4427aa, >Operon_46167... *
+>Cluster 1377
+0	4427aa, >Operon_65217... *
+>Cluster 1378
+0	4425aa, >Operon_2972... *
+1	4425aa, >Operon_20478... at 100.00%
+2	4425aa, >Operon_20535... at 100.00%
+3	4425aa, >Operon_20572... at 99.48%
+4	4425aa, >Operon_20604... at 99.98%
+5	4425aa, >Operon_20673... at 100.00%
+6	4425aa, >Operon_20680... at 99.98%
+7	3777aa, >Operon_20693... at 100.00%
+8	4425aa, >Operon_20722... at 99.82%
+9	4425aa, >Operon_20754... at 99.98%
+10	4425aa, >Operon_21624... at 100.00%
+11	4425aa, >Operon_28046... at 99.95%
+12	4425aa, >Operon_28076... at 99.64%
+13	4425aa, >Operon_28278... at 100.00%
+14	4425aa, >Operon_29019... at 100.00%
+15	3408aa, >Operon_29193... at 100.00%
+16	4425aa, >Operon_41265... at 100.00%
+17	4425aa, >Operon_41318... at 100.00%
+18	4425aa, >Operon_48221... at 100.00%
+19	4425aa, >Operon_48237... at 100.00%
+>Cluster 1379
+0	4425aa, >Operon_43834... *
+>Cluster 1380
+0	4423aa, >Operon_32028... *
+>Cluster 1381
+0	4423aa, >Operon_64446... *
+>Cluster 1382
+0	4422aa, >Operon_20879... *
+>Cluster 1383
+0	4422aa, >Operon_47381... *
+>Cluster 1384
+0	4421aa, >Operon_25666... *
+1	4421aa, >Operon_69389... at 100.00%
+>Cluster 1385
+0	4419aa, >Operon_19299... *
+>Cluster 1386
+0	4419aa, >Operon_30823... *
+>Cluster 1387
+0	4419aa, >Operon_44545... *
+>Cluster 1388
+0	4419aa, >Operon_52556... *
+>Cluster 1389
+0	4419aa, >Operon_66322... *
+1	4419aa, >Operon_66330... at 100.00%
+>Cluster 1390
+0	4418aa, >Operon_1812... *
+1	4418aa, >Operon_5789... at 99.91%
+2	4418aa, >Operon_15005... at 99.71%
+3	4418aa, >Operon_15019... at 100.00%
+4	4418aa, >Operon_15281... at 100.00%
+5	4418aa, >Operon_15309... at 100.00%
+6	4418aa, >Operon_68179... at 100.00%
+>Cluster 1391
+0	4418aa, >Operon_17137... *
+>Cluster 1392
+0	4418aa, >Operon_28587... *
+>Cluster 1393
+0	4418aa, >Operon_62506... *
+>Cluster 1394
+0	4417aa, >Operon_9790... *
+>Cluster 1395
+0	4417aa, >Operon_32742... *
+>Cluster 1396
+0	4416aa, >Operon_10008... *
+>Cluster 1397
+0	4416aa, >Operon_11966... *
+>Cluster 1398
+0	4416aa, >Operon_48131... *
+>Cluster 1399
+0	4415aa, >Operon_5294... *
+1	4415aa, >Operon_5305... at 100.00%
+2	4415aa, >Operon_5328... at 100.00%
+3	4415aa, >Operon_7400... at 99.46%
+4	4415aa, >Operon_7715... at 100.00%
+5	4415aa, >Operon_11316... at 99.46%
+6	4415aa, >Operon_14614... at 100.00%
+>Cluster 1400
+0	4415aa, >Operon_7512... *
+>Cluster 1401
+0	4414aa, >Operon_5683... *
+>Cluster 1402
+0	4413aa, >Operon_26571... *
+>Cluster 1403
+0	4413aa, >Operon_31385... *
+1	4413aa, >Operon_44104... at 100.00%
+>Cluster 1404
+0	4411aa, >Operon_9833... *
+1	4411aa, >Operon_11133... at 100.00%
+>Cluster 1405
+0	4411aa, >Operon_20993... *
+>Cluster 1406
+0	4411aa, >Operon_45576... *
+>Cluster 1407
+0	4410aa, >Operon_4864... *
+>Cluster 1408
+0	4410aa, >Operon_22521... *
+1	4410aa, >Operon_25146... at 99.98%
+>Cluster 1409
+0	4410aa, >Operon_24513... *
+1	4410aa, >Operon_69278... at 100.00%
+>Cluster 1410
+0	4410aa, >Operon_28920... *
+>Cluster 1411
+0	4410aa, >Operon_36696... *
+1	4410aa, >Operon_36750... at 100.00%
+2	4410aa, >Operon_36813... at 100.00%
+3	4410aa, >Operon_36870... at 100.00%
+4	4410aa, >Operon_36909... at 100.00%
+5	4410aa, >Operon_36938... at 100.00%
+6	4410aa, >Operon_37001... at 100.00%
+7	4410aa, >Operon_37359... at 100.00%
+8	4410aa, >Operon_37425... at 99.98%
+9	4410aa, >Operon_37513... at 100.00%
+10	4410aa, >Operon_37538... at 100.00%
+11	4410aa, >Operon_37732... at 100.00%
+12	2416aa, >Operon_37791... at 100.00%
+13	4410aa, >Operon_37838... at 100.00%
+14	4410aa, >Operon_37902... at 100.00%
+15	4410aa, >Operon_37982... at 100.00%
+16	4410aa, >Operon_41088... at 100.00%
+17	3194aa, >Operon_41169... at 100.00%
+18	2677aa, >Operon_41170... at 99.96%
+19	3600aa, >Operon_41208... at 99.94%
+20	4410aa, >Operon_41216... at 99.95%
+21	4410aa, >Operon_41375... at 100.00%
+22	4410aa, >Operon_41450... at 100.00%
+23	4410aa, >Operon_41464... at 99.95%
+24	4410aa, >Operon_41542... at 100.00%
+25	4352aa, >Operon_41581... at 99.98%
+26	4410aa, >Operon_41596... at 100.00%
+27	4410aa, >Operon_41660... at 100.00%
+28	4410aa, >Operon_41735... at 100.00%
+29	4410aa, >Operon_41977... at 99.95%
+30	4410aa, >Operon_41991... at 100.00%
+31	4410aa, >Operon_42083... at 100.00%
+32	3194aa, >Operon_42579... at 100.00%
+>Cluster 1412
+0	4409aa, >Operon_21031... *
+>Cluster 1413
+0	4409aa, >Operon_31351... *
+1	4409aa, >Operon_44070... at 100.00%
+>Cluster 1414
+0	4408aa, >Operon_266... *
+>Cluster 1415
+0	4408aa, >Operon_49612... *
+>Cluster 1416
+0	4407aa, >Operon_14651... *
+>Cluster 1417
+0	4407aa, >Operon_16760... *
+>Cluster 1418
+0	4407aa, >Operon_23526... *
+>Cluster 1419
+0	4407aa, >Operon_46433... *
+>Cluster 1420
+0	4406aa, >Operon_21171... *
+1	4406aa, >Operon_21196... at 100.00%
+>Cluster 1421
+0	4406aa, >Operon_25055... *
+>Cluster 1422
+0	4406aa, >Operon_57816... *
+>Cluster 1423
+0	4406aa, >Operon_65597... *
+>Cluster 1424
+0	4405aa, >Operon_1029... *
+1	4405aa, >Operon_7858... at 99.98%
+>Cluster 1425
+0	4405aa, >Operon_1760... *
+1	4405aa, >Operon_4859... at 100.00%
+>Cluster 1426
+0	4405aa, >Operon_2415... *
+1	4405aa, >Operon_3126... at 99.93%
+2	4405aa, >Operon_3361... at 99.93%
+3	4405aa, >Operon_3574... at 99.93%
+4	4405aa, >Operon_4026... at 99.93%
+5	4405aa, >Operon_4154... at 99.93%
+6	4405aa, >Operon_4234... at 99.93%
+7	4405aa, >Operon_4251... at 99.93%
+8	4405aa, >Operon_4406... at 99.93%
+9	4405aa, >Operon_4443... at 99.93%
+10	4405aa, >Operon_6374... at 99.93%
+11	4405aa, >Operon_6665... at 99.98%
+12	4405aa, >Operon_7020... at 99.95%
+13	4405aa, >Operon_7854... at 99.93%
+14	4405aa, >Operon_7906... at 99.91%
+15	4405aa, >Operon_17842... at 99.95%
+>Cluster 1427
+0	4405aa, >Operon_2760... *
+1	4405aa, >Operon_4689... at 100.00%
+2	4405aa, >Operon_4995... at 100.00%
+3	4405aa, >Operon_5898... at 100.00%
+4	4405aa, >Operon_7755... at 100.00%
+>Cluster 1428
+0	4405aa, >Operon_3865... *
+>Cluster 1429
+0	4405aa, >Operon_5496... *
+>Cluster 1430
+0	4405aa, >Operon_5526... *
+1	4405aa, >Operon_68536... at 100.00%
+>Cluster 1431
+0	4405aa, >Operon_13327... *
+>Cluster 1432
+0	4404aa, >Operon_2383... *
+>Cluster 1433
+0	4402aa, >Operon_3341... *
+>Cluster 1434
+0	4402aa, >Operon_29665... *
+>Cluster 1435
+0	4402aa, >Operon_46390... *
+>Cluster 1436
+0	4402aa, >Operon_47853... *
+>Cluster 1437
+0	4401aa, >Operon_14010... *
+1	4401aa, >Operon_16518... at 99.89%
+>Cluster 1438
+0	4401aa, >Operon_14501... *
+>Cluster 1439
+0	4401aa, >Operon_25631... *
+1	4401aa, >Operon_26179... at 100.00%
+2	4401aa, >Operon_26811... at 100.00%
+3	4401aa, >Operon_35667... at 100.00%
+>Cluster 1440
+0	4401aa, >Operon_28352... *
+>Cluster 1441
+0	4401aa, >Operon_40793... *
+>Cluster 1442
+0	4401aa, >Operon_46252... *
+>Cluster 1443
+0	4401aa, >Operon_57992... *
+>Cluster 1444
+0	4285aa, >Operon_31951... at 99.98%
+1	4400aa, >Operon_31960... *
+>Cluster 1445
+0	4399aa, >Operon_710... *
+>Cluster 1446
+0	4399aa, >Operon_1736... *
+>Cluster 1447
+0	4399aa, >Operon_69102... *
+>Cluster 1448
+0	4397aa, >Operon_1950... *
+>Cluster 1449
+0	4397aa, >Operon_6240... *
+>Cluster 1450
+0	4397aa, >Operon_8838... *
+1	4397aa, >Operon_8868... at 100.00%
+>Cluster 1451
+0	4397aa, >Operon_13507... *
+>Cluster 1452
+0	4396aa, >Operon_6104... *
+1	4396aa, >Operon_6449... at 99.98%
+2	4396aa, >Operon_8251... at 99.98%
+>Cluster 1453
+0	4396aa, >Operon_13521... *
+>Cluster 1454
+0	4396aa, >Operon_31808... *
+>Cluster 1455
+0	4396aa, >Operon_44564... *
+>Cluster 1456
+0	4393aa, >Operon_37177... *
+>Cluster 1457
+0	4392aa, >Operon_7648... *
+>Cluster 1458
+0	4392aa, >Operon_15125... *
+>Cluster 1459
+0	4392aa, >Operon_30319... *
+>Cluster 1460
+0	4391aa, >Operon_36201... *
+1	4391aa, >Operon_36549... at 100.00%
+>Cluster 1461
+0	4391aa, >Operon_67704... *
+>Cluster 1462
+0	4390aa, >Operon_2483... *
+>Cluster 1463
+0	4390aa, >Operon_23883... *
+1	2390aa, >Operon_24063... at 100.00%
+2	2458aa, >Operon_49185... at 100.00%
+>Cluster 1464
+0	4390aa, >Operon_33666... *
+1	4390aa, >Operon_33680... at 100.00%
+>Cluster 1465
+0	4390aa, >Operon_40950... *
+1	4390aa, >Operon_41095... at 100.00%
+2	4390aa, >Operon_47969... at 100.00%
+>Cluster 1466
+0	4389aa, >Operon_10455... *
+>Cluster 1467
+0	4389aa, >Operon_29507... *
+>Cluster 1468
+0	4388aa, >Operon_32106... *
+>Cluster 1469
+0	4388aa, >Operon_44275... *
+>Cluster 1470
+0	4388aa, >Operon_46465... *
+>Cluster 1471
+0	4388aa, >Operon_49016... *
+>Cluster 1472
+0	4387aa, >Operon_21122... *
+1	4387aa, >Operon_36113... at 100.00%
+2	4387aa, >Operon_49216... at 100.00%
+>Cluster 1473
+0	4387aa, >Operon_48645... *
+>Cluster 1474
+0	3385aa, >Operon_433... at 100.00%
+1	4386aa, >Operon_3829... *
+>Cluster 1475
+0	4386aa, >Operon_67847... *
+>Cluster 1476
+0	3207aa, >Operon_23421... at 100.00%
+1	4384aa, >Operon_35274... *
+2	3211aa, >Operon_35318... at 100.00%
+>Cluster 1477
+0	4384aa, >Operon_46182... *
+>Cluster 1478
+0	4382aa, >Operon_30270... *
+>Cluster 1479
+0	4382aa, >Operon_65408... *
+>Cluster 1480
+0	4381aa, >Operon_30506... *
+>Cluster 1481
+0	4380aa, >Operon_38988... *
+>Cluster 1482
+0	4380aa, >Operon_45273... *
+>Cluster 1483
+0	4379aa, >Operon_13857... *
+>Cluster 1484
+0	4377aa, >Operon_27004... *
+1	4377aa, >Operon_27018... at 100.00%
+2	4377aa, >Operon_27032... at 100.00%
+3	4377aa, >Operon_27046... at 100.00%
+4	4377aa, >Operon_44730... at 100.00%
+5	4377aa, >Operon_44833... at 100.00%
+6	4377aa, >Operon_44847... at 100.00%
+7	4377aa, >Operon_44861... at 100.00%
+>Cluster 1485
+0	4377aa, >Operon_28442... *
+>Cluster 1486
+0	4374aa, >Operon_67750... *
+>Cluster 1487
+0	4373aa, >Operon_46045... *
+>Cluster 1488
+0	4370aa, >Operon_27178... *
+>Cluster 1489
+0	4370aa, >Operon_46837... *
+1	4370aa, >Operon_48093... at 99.95%
+>Cluster 1490
+0	4368aa, >Operon_13753... *
+>Cluster 1491
+0	4368aa, >Operon_16481... *
+>Cluster 1492
+0	4368aa, >Operon_16500... *
+>Cluster 1493
+0	4368aa, >Operon_16798... *
+>Cluster 1494
+0	4368aa, >Operon_17732... *
+>Cluster 1495
+0	4368aa, >Operon_18320... *
+>Cluster 1496
+0	4367aa, >Operon_43349... *
+>Cluster 1497
+0	4367aa, >Operon_49436... *
+>Cluster 1498
+0	4365aa, >Operon_15239... *
+>Cluster 1499
+0	4359aa, >Operon_14232... *
+>Cluster 1500
+0	4359aa, >Operon_14478... *
+>Cluster 1501
+0	4359aa, >Operon_18314... *
+>Cluster 1502
+0	4359aa, >Operon_67928... *
+>Cluster 1503
+0	4358aa, >Operon_68577... *
+>Cluster 1504
+0	4354aa, >Operon_1652... *
+>Cluster 1505
+0	4354aa, >Operon_28315... *
+>Cluster 1506
+0	4353aa, >Operon_11237... *
+>Cluster 1507
+0	4351aa, >Operon_59764... *
+>Cluster 1508
+0	4351aa, >Operon_68760... *
+>Cluster 1509
+0	4347aa, >Operon_34667... *
+>Cluster 1510
+0	4346aa, >Operon_35700... *
+>Cluster 1511
+0	4339aa, >Operon_1417... *
+1	4338aa, >Operon_15784... at 100.00%
+2	3611aa, >Operon_68154... at 99.86%
+>Cluster 1512
+0	4337aa, >Operon_3152... *
+>Cluster 1513
+0	4335aa, >Operon_46800... *
+>Cluster 1514
+0	4333aa, >Operon_18500... *
+>Cluster 1515
+0	4125aa, >Operon_21937... at 99.90%
+1	4333aa, >Operon_34335... *
+2	2389aa, >Operon_34357... at 99.96%
+>Cluster 1516
+0	4331aa, >Operon_45215... *
+>Cluster 1517
+0	3704aa, >Operon_21584... at 99.27%
+1	4328aa, >Operon_24285... *
+>Cluster 1518
+0	4324aa, >Operon_66401... *
+>Cluster 1519
+0	4321aa, >Operon_10570... *
+>Cluster 1520
+0	4321aa, >Operon_49059... *
+>Cluster 1521
+0	4318aa, >Operon_18794... *
+>Cluster 1522
+0	4312aa, >Operon_46215... *
+>Cluster 1523
+0	4308aa, >Operon_19302... *
+>Cluster 1524
+0	4300aa, >Operon_63790... *
+1	4300aa, >Operon_64015... at 100.00%
+2	4300aa, >Operon_64468... at 100.00%
+3	4300aa, >Operon_64751... at 100.00%
+4	4300aa, >Operon_64844... at 100.00%
+5	4300aa, >Operon_65483... at 100.00%
+6	4300aa, >Operon_67298... at 100.00%
+7	4300aa, >Operon_67311... at 100.00%
+>Cluster 1525
+0	4298aa, >Operon_46031... *
+>Cluster 1526
+0	4297aa, >Operon_4177... *
+>Cluster 1527
+0	4297aa, >Operon_10200... *
+1	2297aa, >Operon_11042... at 100.00%
+2	4297aa, >Operon_15275... at 99.79%
+>Cluster 1528
+0	4295aa, >Operon_65212... *
+>Cluster 1529
+0	4293aa, >Operon_26472... *
+>Cluster 1530
+0	4292aa, >Operon_47941... *
+>Cluster 1531
+0	4290aa, >Operon_25880... *
+>Cluster 1532
+0	4290aa, >Operon_51612... *
+>Cluster 1533
+0	4285aa, >Operon_1488... *
+>Cluster 1534
+0	4285aa, >Operon_25205... *
+>Cluster 1535
+0	4282aa, >Operon_27658... *
+1	4282aa, >Operon_27683... at 100.00%
+2	4282aa, >Operon_27763... at 100.00%
+>Cluster 1536
+0	4282aa, >Operon_47780... *
+>Cluster 1537
+0	3368aa, >Operon_33582... at 99.70%
+1	4281aa, >Operon_33663... *
+>Cluster 1538
+0	4280aa, >Operon_38334... *
+>Cluster 1539
+0	4276aa, >Operon_18882... *
+>Cluster 1540
+0	4276aa, >Operon_64871... *
+>Cluster 1541
+0	4273aa, >Operon_48413... *
+>Cluster 1542
+0	4271aa, >Operon_28564... *
+>Cluster 1543
+0	4270aa, >Operon_50512... *
+>Cluster 1544
+0	4270aa, >Operon_58605... *
+1	4263aa, >Operon_59273... at 100.00%
+2	4263aa, >Operon_61538... at 100.00%
+>Cluster 1545
+0	4267aa, >Operon_27894... *
+>Cluster 1546
+0	4267aa, >Operon_63216... *
+>Cluster 1547
+0	4266aa, >Operon_4505... *
+1	4266aa, >Operon_19084... at 100.00%
+>Cluster 1548
+0	4264aa, >Operon_25108... *
+>Cluster 1549
+0	4264aa, >Operon_37138... *
+>Cluster 1550
+0	4264aa, >Operon_66183... *
+1	4264aa, >Operon_66198... at 100.00%
+>Cluster 1551
+0	4263aa, >Operon_29568... *
+>Cluster 1552
+0	4263aa, >Operon_32469... *
+1	3810aa, >Operon_58526... at 99.58%
+>Cluster 1553
+0	4261aa, >Operon_46306... *
+1	4261aa, >Operon_46309... at 100.00%
+>Cluster 1554
+0	4258aa, >Operon_28460... *
+>Cluster 1555
+0	4256aa, >Operon_50735... *
+>Cluster 1556
+0	4252aa, >Operon_14816... *
+>Cluster 1557
+0	4252aa, >Operon_30058... *
+1	4252aa, >Operon_30618... at 99.98%
+2	4252aa, >Operon_30672... at 99.98%
+>Cluster 1558
+0	4252aa, >Operon_51562... *
+1	4252aa, >Operon_52493... at 100.00%
+>Cluster 1559
+0	4250aa, >Operon_15514... *
+>Cluster 1560
+0	4249aa, >Operon_4173... *
+>Cluster 1561
+0	4249aa, >Operon_17433... *
+>Cluster 1562
+0	4247aa, >Operon_24397... *
+1	2741aa, >Operon_24438... at 99.71%
+>Cluster 1563
+0	4246aa, >Operon_54969... *
+>Cluster 1564
+0	4243aa, >Operon_20444... *
+1	4243aa, >Operon_20470... at 100.00%
+2	4243aa, >Operon_35637... at 100.00%
+3	4243aa, >Operon_35819... at 100.00%
+4	4243aa, >Operon_36117... at 100.00%
+>Cluster 1565
+0	4243aa, >Operon_21152... *
+>Cluster 1566
+0	4240aa, >Operon_11793... *
+>Cluster 1567
+0	4240aa, >Operon_66042... *
+>Cluster 1568
+0	4240aa, >Operon_68454... *
+>Cluster 1569
+0	4237aa, >Operon_20168... *
+1	4237aa, >Operon_34915... at 100.00%
+>Cluster 1570
+0	4234aa, >Operon_13411... *
+>Cluster 1571
+0	4234aa, >Operon_44675... *
+>Cluster 1572
+0	4231aa, >Operon_5231... *
+>Cluster 1573
+0	4231aa, >Operon_65667... *
+>Cluster 1574
+0	2961aa, >Operon_31673... at 100.00%
+1	2935aa, >Operon_31674... at 99.97%
+2	3571aa, >Operon_31679... at 99.97%
+3	3571aa, >Operon_32361... at 100.00%
+4	3571aa, >Operon_32431... at 100.00%
+5	4230aa, >Operon_32434... *
+6	3571aa, >Operon_40880... at 100.00%
+>Cluster 1575
+0	4230aa, >Operon_50050... *
+>Cluster 1576
+0	4228aa, >Operon_18234... *
+>Cluster 1577
+0	4228aa, >Operon_19164... *
+1	4228aa, >Operon_19184... at 100.00%
+>Cluster 1578
+0	4228aa, >Operon_44895... *
+>Cluster 1579
+0	4228aa, >Operon_48529... *
+1	4228aa, >Operon_48668... at 99.91%
+>Cluster 1580
+0	4225aa, >Operon_15750... *
+>Cluster 1581
+0	4161aa, >Operon_49695... at 100.00%
+1	4225aa, >Operon_50549... *
+>Cluster 1582
+0	4222aa, >Operon_47844... *
+>Cluster 1583
+0	4221aa, >Operon_1212... *
+>Cluster 1584
+0	4219aa, >Operon_13277... *
+>Cluster 1585
+0	4219aa, >Operon_29733... *
+>Cluster 1586
+0	4219aa, >Operon_44218... *
+>Cluster 1587
+0	3489aa, >Operon_7602... at 99.80%
+1	4218aa, >Operon_12802... *
+2	3224aa, >Operon_12820... at 99.78%
+3	3224aa, >Operon_13217... at 99.78%
+4	3224aa, >Operon_16171... at 99.78%
+>Cluster 1588
+0	4217aa, >Operon_55791... *
+>Cluster 1589
+0	4216aa, >Operon_1170... *
+1	3224aa, >Operon_2603... at 99.13%
+2	3212aa, >Operon_10225... at 99.00%
+3	4216aa, >Operon_15759... at 100.00%
+>Cluster 1590
+0	4216aa, >Operon_10125... *
+>Cluster 1591
+0	4216aa, >Operon_19659... *
+1	4216aa, >Operon_35767... at 100.00%
+>Cluster 1592
+0	4216aa, >Operon_22064... *
+>Cluster 1593
+0	4216aa, >Operon_47144... *
+>Cluster 1594
+0	4213aa, >Operon_895... *
+>Cluster 1595
+0	4213aa, >Operon_8108... *
+>Cluster 1596
+0	4213aa, >Operon_15201... *
+>Cluster 1597
+0	4213aa, >Operon_22060... *
+>Cluster 1598
+0	4213aa, >Operon_22070... *
+>Cluster 1599
+0	4213aa, >Operon_26214... *
+>Cluster 1600
+0	4213aa, >Operon_29869... *
+>Cluster 1601
+0	4213aa, >Operon_32332... *
+>Cluster 1602
+0	4213aa, >Operon_32358... *
+>Cluster 1603
+0	2258aa, >Operon_25554... at 100.00%
+1	4213aa, >Operon_34485... *
+>Cluster 1604
+0	4213aa, >Operon_45096... *
+>Cluster 1605
+0	4213aa, >Operon_50782... *
+>Cluster 1606
+0	4213aa, >Operon_63920... *
+>Cluster 1607
+0	4212aa, >Operon_14526... *
+>Cluster 1608
+0	4210aa, >Operon_683... *
+>Cluster 1609
+0	4210aa, >Operon_15445... *
+>Cluster 1610
+0	4210aa, >Operon_22033... *
+>Cluster 1611
+0	4210aa, >Operon_22062... *
+>Cluster 1612
+0	4210aa, >Operon_22492... *
+1	4210aa, >Operon_25308... at 100.00%
+2	4113aa, >Operon_68765... at 100.00%
+>Cluster 1613
+0	4210aa, >Operon_24083... *
+>Cluster 1614
+0	2215aa, >Operon_29640... at 100.00%
+1	4210aa, >Operon_29685... *
+2	4210aa, >Operon_31531... at 100.00%
+>Cluster 1615
+0	4210aa, >Operon_36235... *
+1	4210aa, >Operon_43006... at 100.00%
+2	4210aa, >Operon_43239... at 100.00%
+3	4210aa, >Operon_43427... at 100.00%
+4	4210aa, >Operon_43622... at 100.00%
+5	4210aa, >Operon_43632... at 100.00%
+6	4210aa, >Operon_43668... at 100.00%
+7	4210aa, >Operon_44962... at 100.00%
+8	4210aa, >Operon_45325... at 100.00%
+>Cluster 1616
+0	4210aa, >Operon_57441... *
+>Cluster 1617
+0	4210aa, >Operon_57699... *
+>Cluster 1618
+0	4210aa, >Operon_58899... *
+>Cluster 1619
+0	4207aa, >Operon_19368... *
+>Cluster 1620
+0	4207aa, >Operon_22346... *
+>Cluster 1621
+0	3901aa, >Operon_21826... at 100.00%
+1	4207aa, >Operon_24769... *
+>Cluster 1622
+0	4207aa, >Operon_27515... *
+>Cluster 1623
+0	4207aa, >Operon_37226... *
+>Cluster 1624
+0	4204aa, >Operon_494... *
+>Cluster 1625
+0	4204aa, >Operon_859... *
+>Cluster 1626
+0	4204aa, >Operon_9315... *
+1	4168aa, >Operon_9387... at 99.93%
+>Cluster 1627
+0	4204aa, >Operon_15071... *
+>Cluster 1628
+0	4204aa, >Operon_23416... *
+1	3412aa, >Operon_23429... at 100.00%
+2	4204aa, >Operon_35297... at 100.00%
+3	3416aa, >Operon_36016... at 100.00%
+>Cluster 1629
+0	2249aa, >Operon_25564... at 100.00%
+1	4204aa, >Operon_34514... *
+>Cluster 1630
+0	4204aa, >Operon_48589... *
+>Cluster 1631
+0	4204aa, >Operon_48719... *
+>Cluster 1632
+0	4204aa, >Operon_50754... *
+>Cluster 1633
+0	4204aa, >Operon_50861... *
+>Cluster 1634
+0	4204aa, >Operon_63040... *
+1	4204aa, >Operon_67328... at 100.00%
+>Cluster 1635
+0	4204aa, >Operon_63531... *
+>Cluster 1636
+0	4204aa, >Operon_63676... *
+>Cluster 1637
+0	4204aa, >Operon_63883... *
+>Cluster 1638
+0	4204aa, >Operon_63962... *
+>Cluster 1639
+0	4162aa, >Operon_25739... at 99.98%
+1	4201aa, >Operon_35683... *
+>Cluster 1640
+0	4201aa, >Operon_45428... *
+1	4201aa, >Operon_46484... at 99.98%
+>Cluster 1641
+0	4199aa, >Operon_19395... *
+>Cluster 1642
+0	4150aa, >Operon_32300... at 100.00%
+1	4199aa, >Operon_36221... *
+>Cluster 1643
+0	4199aa, >Operon_55827... *
+>Cluster 1644
+0	4198aa, >Operon_20838... *
+1	4198aa, >Operon_23451... at 99.26%
+>Cluster 1645
+0	4196aa, >Operon_1026... *
+>Cluster 1646
+0	4195aa, >Operon_23919... *
+>Cluster 1647
+0	4195aa, >Operon_43830... *
+>Cluster 1648
+0	4192aa, >Operon_5416... *
+>Cluster 1649
+0	4192aa, >Operon_12144... *
+>Cluster 1650
+0	4192aa, >Operon_41806... *
+>Cluster 1651
+0	4192aa, >Operon_60660... *
+>Cluster 1652
+0	4189aa, >Operon_44803... *
+>Cluster 1653
+0	4189aa, >Operon_46027... *
+1	3099aa, >Operon_46329... at 100.00%
+>Cluster 1654
+0	4187aa, >Operon_35241... *
+>Cluster 1655
+0	4186aa, >Operon_1410... *
+>Cluster 1656
+0	4186aa, >Operon_28948... *
+>Cluster 1657
+0	4183aa, >Operon_16014... *
+>Cluster 1658
+0	4183aa, >Operon_26080... *
+>Cluster 1659
+0	4183aa, >Operon_30253... *
+>Cluster 1660
+0	4183aa, >Operon_47771... *
+>Cluster 1661
+0	4180aa, >Operon_15254... *
+>Cluster 1662
+0	2509aa, >Operon_29279... at 100.00%
+1	4180aa, >Operon_31726... *
+>Cluster 1663
+0	4180aa, >Operon_42078... *
+>Cluster 1664
+0	4180aa, >Operon_47615... *
+>Cluster 1665
+0	4179aa, >Operon_21613... *
+>Cluster 1666
+0	4177aa, >Operon_16504... *
+>Cluster 1667
+0	4177aa, >Operon_17552... *
+>Cluster 1668
+0	4177aa, >Operon_26030... *
+>Cluster 1669
+0	4177aa, >Operon_48467... *
+>Cluster 1670
+0	4174aa, >Operon_19238... *
+>Cluster 1671
+0	4174aa, >Operon_26850... *
+1	4174aa, >Operon_26885... at 100.00%
+2	4174aa, >Operon_26900... at 100.00%
+3	4174aa, >Operon_43521... at 100.00%
+4	4174aa, >Operon_43542... at 100.00%
+5	4174aa, >Operon_43563... at 100.00%
+>Cluster 1672
+0	4168aa, >Operon_9378... *
+1	4014aa, >Operon_9450... at 99.95%
+>Cluster 1673
+0	4168aa, >Operon_10511... *
+>Cluster 1674
+0	4168aa, >Operon_16944... *
+>Cluster 1675
+0	4168aa, >Operon_20948... *
+>Cluster 1676
+0	4168aa, >Operon_20968... *
+>Cluster 1677
+0	4021aa, >Operon_35303... at 99.03%
+1	4168aa, >Operon_36032... *
+2	3927aa, >Operon_36092... at 100.00%
+>Cluster 1678
+0	4167aa, >Operon_11829... *
+>Cluster 1679
+0	4165aa, >Operon_37307... *
+>Cluster 1680
+0	4163aa, >Operon_22516... *
+>Cluster 1681
+0	4163aa, >Operon_40532... *
+>Cluster 1682
+0	4162aa, >Operon_2367... *
+>Cluster 1683
+0	4162aa, >Operon_2987... *
+>Cluster 1684
+0	4162aa, >Operon_11901... *
+>Cluster 1685
+0	4129aa, >Operon_848... at 99.93%
+1	4129aa, >Operon_1304... at 99.93%
+2	4129aa, >Operon_3781... at 99.93%
+3	4161aa, >Operon_9008... *
+4	4129aa, >Operon_13216... at 99.93%
+5	4129aa, >Operon_14046... at 99.93%
+>Cluster 1686
+0	4161aa, >Operon_48369... *
+>Cluster 1687
+0	2986aa, >Operon_25350... at 99.97%
+1	4160aa, >Operon_28468... *
+2	4098aa, >Operon_29179... at 99.80%
+>Cluster 1688
+0	4155aa, >Operon_24190... *
+>Cluster 1689
+0	4147aa, >Operon_67435... *
+>Cluster 1690
+0	4144aa, >Operon_20549... *
+>Cluster 1691
+0	4142aa, >Operon_48541... *
+1	4142aa, >Operon_48599... at 100.00%
+>Cluster 1692
+0	4128aa, >Operon_28714... *
+>Cluster 1693
+0	4128aa, >Operon_31904... *
+>Cluster 1694
+0	4126aa, >Operon_3399... *
+>Cluster 1695
+0	4125aa, >Operon_29311... *
+>Cluster 1696
+0	4125aa, >Operon_39801... *
+1	4125aa, >Operon_40107... at 100.00%
+2	2711aa, >Operon_61350... at 99.74%
+>Cluster 1697
+0	4120aa, >Operon_49601... *
+>Cluster 1698
+0	3565aa, >Operon_25573... at 99.97%
+1	4111aa, >Operon_34847... *
+>Cluster 1699
+0	4107aa, >Operon_50410... *
+>Cluster 1700
+0	4095aa, >Operon_45307... *
+>Cluster 1701
+0	4091aa, >Operon_41917... *
+>Cluster 1702
+0	4091aa, >Operon_49615... *
+>Cluster 1703
+0	4086aa, >Operon_36010... *
+>Cluster 1704
+0	4085aa, >Operon_19151... *
+1	3583aa, >Operon_35873... at 99.69%
+>Cluster 1705
+0	4083aa, >Operon_11974... *
+>Cluster 1706
+0	4082aa, >Operon_21486... *
+1	4082aa, >Operon_22578... at 100.00%
+>Cluster 1707
+0	4081aa, >Operon_16997... *
+>Cluster 1708
+0	4071aa, >Operon_57124... *
+>Cluster 1709
+0	4070aa, >Operon_42810... *
+>Cluster 1710
+0	4070aa, >Operon_62442... *
+>Cluster 1711
+0	4069aa, >Operon_42355... *
+>Cluster 1712
+0	4068aa, >Operon_12982... *
+1	4068aa, >Operon_14448... at 100.00%
+2	4068aa, >Operon_16311... at 100.00%
+3	4068aa, >Operon_16333... at 100.00%
+>Cluster 1713
+0	4062aa, >Operon_32182... *
+>Cluster 1714
+0	4061aa, >Operon_32024... *
+>Cluster 1715
+0	4056aa, >Operon_40041... *
+1	3701aa, >Operon_61404... at 100.00%
+>Cluster 1716
+0	4054aa, >Operon_26796... *
+>Cluster 1717
+0	4049aa, >Operon_30083... *
+>Cluster 1718
+0	4041aa, >Operon_21431... *
+>Cluster 1719
+0	4030aa, >Operon_24211... *
+>Cluster 1720
+0	4028aa, >Operon_35344... *
+>Cluster 1721
+0	4027aa, >Operon_13967... *
+>Cluster 1722
+0	4026aa, >Operon_47760... *
+>Cluster 1723
+0	4020aa, >Operon_22944... *
+>Cluster 1724
+0	4014aa, >Operon_48208... *
+>Cluster 1725
+0	4014aa, >Operon_57420... *
+1	3977aa, >Operon_58245... at 100.00%
+>Cluster 1726
+0	4004aa, >Operon_11325... *
+>Cluster 1727
+0	4003aa, >Operon_28424... *
+>Cluster 1728
+0	4000aa, >Operon_25856... *
+1	3264aa, >Operon_26790... at 100.00%
+2	4000aa, >Operon_35710... at 100.00%
+>Cluster 1729
+0	4000aa, >Operon_66246... *
+>Cluster 1730
+0	3994aa, >Operon_11654... *
+>Cluster 1731
+0	3993aa, >Operon_51798... *
+>Cluster 1732
+0	3982aa, >Operon_42207... *
+>Cluster 1733
+0	3969aa, >Operon_24452... *
+>Cluster 1734
+0	2201aa, >Operon_42578... at 99.50%
+1	2406aa, >Operon_42637... at 99.92%
+2	3966aa, >Operon_42852... *
+>Cluster 1735
+0	3966aa, >Operon_47876... *
+>Cluster 1736
+0	3963aa, >Operon_24571... *
+>Cluster 1737
+0	3953aa, >Operon_31758... *
+>Cluster 1738
+0	3941aa, >Operon_27256... *
+>Cluster 1739
+0	3939aa, >Operon_42849... *
+1	3939aa, >Operon_42874... at 100.00%
+>Cluster 1740
+0	3932aa, >Operon_6468... *
+>Cluster 1741
+0	3930aa, >Operon_22392... *
+1	3930aa, >Operon_68718... at 100.00%
+>Cluster 1742
+0	3929aa, >Operon_18933... *
+>Cluster 1743
+0	3925aa, >Operon_6442... *
+>Cluster 1744
+0	3924aa, >Operon_8219... *
+>Cluster 1745
+0	3916aa, >Operon_4115... *
+>Cluster 1746
+0	3910aa, >Operon_8348... *
+>Cluster 1747
+0	3516aa, >Operon_21886... at 99.49%
+1	3902aa, >Operon_21899... *
+>Cluster 1748
+0	3898aa, >Operon_20323... *
+>Cluster 1749
+0	3893aa, >Operon_18340... *
+>Cluster 1750
+0	3892aa, >Operon_16078... *
+>Cluster 1751
+0	3888aa, >Operon_27991... *
+>Cluster 1752
+0	3882aa, >Operon_67431... *
+>Cluster 1753
+0	3880aa, >Operon_34681... *
+>Cluster 1754
+0	3879aa, >Operon_1385... *
+>Cluster 1755
+0	3879aa, >Operon_22913... *
+>Cluster 1756
+0	3876aa, >Operon_43390... *
+>Cluster 1757
+0	3876aa, >Operon_44526... *
+>Cluster 1758
+0	3874aa, >Operon_50631... *
+>Cluster 1759
+0	3868aa, >Operon_32426... *
+>Cluster 1760
+0	3866aa, >Operon_20316... *
+>Cluster 1761
+0	3864aa, >Operon_62559... *
+1	2946aa, >Operon_62562... at 100.00%
+>Cluster 1762
+0	3857aa, >Operon_65842... *
+>Cluster 1763
+0	3853aa, >Operon_57904... *
+>Cluster 1764
+0	3843aa, >Operon_17968... *
+>Cluster 1765
+0	3841aa, >Operon_5865... *
+>Cluster 1766
+0	3839aa, >Operon_8705... *
+>Cluster 1767
+0	3839aa, >Operon_9640... *
+>Cluster 1768
+0	3833aa, >Operon_29480... *
+>Cluster 1769
+0	3824aa, >Operon_44871... *
+>Cluster 1770
+0	3823aa, >Operon_36098... *
+>Cluster 1771
+0	3812aa, >Operon_15854... *
+1	3812aa, >Operon_15881... at 100.00%
+2	3812aa, >Operon_15897... at 100.00%
+3	3812aa, >Operon_15913... at 100.00%
+4	3812aa, >Operon_15918... at 100.00%
+5	3812aa, >Operon_16224... at 100.00%
+6	3812aa, >Operon_16240... at 100.00%
+7	3812aa, >Operon_16256... at 100.00%
+8	3812aa, >Operon_16261... at 100.00%
+9	3812aa, >Operon_16277... at 100.00%
+10	3812aa, >Operon_16597... at 100.00%
+11	3812aa, >Operon_16624... at 100.00%
+12	3812aa, >Operon_16629... at 100.00%
+13	3812aa, >Operon_16656... at 100.00%
+14	3812aa, >Operon_16661... at 100.00%
+15	3812aa, >Operon_16677... at 100.00%
+16	3812aa, >Operon_16704... at 100.00%
+17	3812aa, >Operon_16720... at 100.00%
+18	3812aa, >Operon_16725... at 100.00%
+19	3812aa, >Operon_17344... at 100.00%
+20	3812aa, >Operon_17360... at 100.00%
+21	3812aa, >Operon_17376... at 100.00%
+22	3812aa, >Operon_17392... at 100.00%
+23	3812aa, >Operon_17408... at 100.00%
+24	3812aa, >Operon_17413... at 100.00%
+>Cluster 1772
+0	3811aa, >Operon_10567... *
+>Cluster 1773
+0	3810aa, >Operon_44501... *
+>Cluster 1774
+0	3809aa, >Operon_20491... *
+>Cluster 1775
+0	3808aa, >Operon_15103... *
+>Cluster 1776
+0	3806aa, >Operon_14972... *
+>Cluster 1777
+0	3800aa, >Operon_26064... *
+>Cluster 1778
+0	3792aa, >Operon_44557... *
+>Cluster 1779
+0	3789aa, >Operon_18639... *
+>Cluster 1780
+0	3789aa, >Operon_21905... *
+>Cluster 1781
+0	3783aa, >Operon_20321... *
+1	3771aa, >Operon_35077... at 100.00%
+>Cluster 1782
+0	3779aa, >Operon_69366... *
+>Cluster 1783
+0	3776aa, >Operon_67354... *
+>Cluster 1784
+0	3767aa, >Operon_8679... *
+>Cluster 1785
+0	3763aa, >Operon_22985... *
+>Cluster 1786
+0	3742aa, >Operon_20340... at 100.00%
+1	3762aa, >Operon_34929... *
+>Cluster 1787
+0	3759aa, >Operon_2119... *
+>Cluster 1788
+0	3754aa, >Operon_9478... *
+>Cluster 1789
+0	3742aa, >Operon_45061... *
+>Cluster 1790
+0	3739aa, >Operon_50069... *
+>Cluster 1791
+0	3729aa, >Operon_9983... *
+>Cluster 1792
+0	3724aa, >Operon_27820... *
+>Cluster 1793
+0	3721aa, >Operon_68988... *
+>Cluster 1794
+0	3716aa, >Operon_44892... *
+>Cluster 1795
+0	3710aa, >Operon_29547... *
+>Cluster 1796
+0	3699aa, >Operon_45150... *
+>Cluster 1797
+0	3698aa, >Operon_66762... *
+1	3698aa, >Operon_66818... at 100.00%
+2	3698aa, >Operon_66875... at 100.00%
+>Cluster 1798
+0	3696aa, >Operon_20015... *
+>Cluster 1799
+0	3688aa, >Operon_40877... *
+>Cluster 1800
+0	3683aa, >Operon_62544... *
+>Cluster 1801
+0	3680aa, >Operon_47174... *
+>Cluster 1802
+0	3678aa, >Operon_38771... *
+>Cluster 1803
+0	3675aa, >Operon_29564... *
+>Cluster 1804
+0	3672aa, >Operon_27280... *
+>Cluster 1805
+0	3671aa, >Operon_66417... *
+>Cluster 1806
+0	3661aa, >Operon_29185... *
+>Cluster 1807
+0	3658aa, >Operon_6443... *
+1	3658aa, >Operon_10152... at 100.00%
+2	3658aa, >Operon_10274... at 100.00%
+>Cluster 1808
+0	3656aa, >Operon_26989... *
+>Cluster 1809
+0	3655aa, >Operon_26785... *
+>Cluster 1810
+0	3652aa, >Operon_4363... *
+>Cluster 1811
+0	3652aa, >Operon_13795... *
+1	3652aa, >Operon_16559... at 100.00%
+>Cluster 1812
+0	3649aa, >Operon_49271... *
+>Cluster 1813
+0	3640aa, >Operon_20808... *
+>Cluster 1814
+0	3637aa, >Operon_35100... *
+>Cluster 1815
+0	3636aa, >Operon_14377... *
+>Cluster 1816
+0	3630aa, >Operon_46224... *
+>Cluster 1817
+0	3627aa, >Operon_24176... *
+>Cluster 1818
+0	3626aa, >Operon_19121... *
+1	3597aa, >Operon_19145... at 99.81%
+>Cluster 1819
+0	3619aa, >Operon_33615... *
+>Cluster 1820
+0	3617aa, >Operon_29668... *
+>Cluster 1821
+0	3616aa, >Operon_9307... *
+>Cluster 1822
+0	3615aa, >Operon_46332... *
+>Cluster 1823
+0	3613aa, >Operon_27881... *
+>Cluster 1824
+0	3607aa, >Operon_37589... *
+>Cluster 1825
+0	3600aa, >Operon_47942... *
+>Cluster 1826
+0	3599aa, >Operon_977... *
+>Cluster 1827
+0	3595aa, >Operon_36777... *
+>Cluster 1828
+0	3592aa, >Operon_6173... *
+>Cluster 1829
+0	3589aa, >Operon_32853... *
+>Cluster 1830
+0	3588aa, >Operon_35309... *
+>Cluster 1831
+0	3587aa, >Operon_58052... *
+1	2699aa, >Operon_60015... at 100.00%
+>Cluster 1832
+0	3584aa, >Operon_64275... *
+>Cluster 1833
+0	3241aa, >Operon_62516... at 99.97%
+1	3582aa, >Operon_62665... *
+>Cluster 1834
+0	3578aa, >Operon_31465... *
+>Cluster 1835
+0	3576aa, >Operon_46806... *
+>Cluster 1836
+0	3574aa, >Operon_8199... *
+>Cluster 1837
+0	3572aa, >Operon_4825... *
+>Cluster 1838
+0	3570aa, >Operon_22869... *
+>Cluster 1839
+0	3561aa, >Operon_335... *
+1	3561aa, >Operon_348... at 100.00%
+>Cluster 1840
+0	3555aa, >Operon_32262... *
+>Cluster 1841
+0	3549aa, >Operon_63174... *
+>Cluster 1842
+0	3547aa, >Operon_48829... *
+>Cluster 1843
+0	3533aa, >Operon_21849... at 100.00%
+1	3537aa, >Operon_33533... *
+>Cluster 1844
+0	3535aa, >Operon_64134... *
+>Cluster 1845
+0	3527aa, >Operon_49654... *
+1	3146aa, >Operon_65836... at 99.90%
+>Cluster 1846
+0	3523aa, >Operon_29717... *
+1	3404aa, >Operon_29729... at 100.00%
+2	3404aa, >Operon_29752... at 100.00%
+3	3421aa, >Operon_30034... at 100.00%
+>Cluster 1847
+0	3521aa, >Operon_20109... *
+>Cluster 1848
+0	3514aa, >Operon_35062... *
+>Cluster 1849
+0	3505aa, >Operon_22127... *
+>Cluster 1850
+0	3502aa, >Operon_44315... *
+>Cluster 1851
+0	3497aa, >Operon_9976... *
+>Cluster 1852
+0	3491aa, >Operon_30753... *
+>Cluster 1853
+0	3489aa, >Operon_51536... *
+>Cluster 1854
+0	2777aa, >Operon_50234... at 99.96%
+1	3487aa, >Operon_50492... *
+>Cluster 1855
+0	3481aa, >Operon_24316... *
+>Cluster 1856
+0	3479aa, >Operon_30090... *
+>Cluster 1857
+0	3478aa, >Operon_27253... *
+>Cluster 1858
+0	3478aa, >Operon_45974... *
+>Cluster 1859
+0	3476aa, >Operon_32163... *
+>Cluster 1860
+0	3475aa, >Operon_24088... *
+1	3397aa, >Operon_69075... at 100.00%
+>Cluster 1861
+0	3475aa, >Operon_27316... *
+>Cluster 1862
+0	3474aa, >Operon_35931... *
+>Cluster 1863
+0	3473aa, >Operon_68090... *
+>Cluster 1864
+0	3473aa, >Operon_68116... *
+>Cluster 1865
+0	3471aa, >Operon_34002... *
+>Cluster 1866
+0	3470aa, >Operon_11375... *
+>Cluster 1867
+0	3460aa, >Operon_19900... *
+1	3246aa, >Operon_19921... at 99.85%
+2	3460aa, >Operon_19945... at 100.00%
+>Cluster 1868
+0	3453aa, >Operon_50635... *
+>Cluster 1869
+0	3447aa, >Operon_20121... *
+>Cluster 1870
+0	3446aa, >Operon_14966... *
+>Cluster 1871
+0	3446aa, >Operon_45587... *
+>Cluster 1872
+0	3438aa, >Operon_36303... *
+>Cluster 1873
+0	3435aa, >Operon_20989... *
+>Cluster 1874
+0	3434aa, >Operon_35265... *
+>Cluster 1875
+0	3429aa, >Operon_27107... *
+>Cluster 1876
+0	3428aa, >Operon_44252... *
+>Cluster 1877
+0	3428aa, >Operon_50617... *
+>Cluster 1878
+0	3428aa, >Operon_66169... *
+>Cluster 1879
+0	3419aa, >Operon_48810... *
+>Cluster 1880
+0	3417aa, >Operon_48883... *
+>Cluster 1881
+0	3417aa, >Operon_68828... *
+>Cluster 1882
+0	3415aa, >Operon_30585... *
+>Cluster 1883
+0	3415aa, >Operon_45536... *
+>Cluster 1884
+0	3401aa, >Operon_23834... *
+>Cluster 1885
+0	3394aa, >Operon_34745... *
+>Cluster 1886
+0	3391aa, >Operon_12593... *
+>Cluster 1887
+0	3389aa, >Operon_68117... *
+>Cluster 1888
+0	3389aa, >Operon_68153... *
+>Cluster 1889
+0	3388aa, >Operon_11360... *
+>Cluster 1890
+0	3377aa, >Operon_18403... *
+>Cluster 1891
+0	3377aa, >Operon_66097... *
+>Cluster 1892
+0	3161aa, >Operon_24119... at 100.00%
+1	3161aa, >Operon_24307... at 100.00%
+2	3376aa, >Operon_25135... *
+>Cluster 1893
+0	3373aa, >Operon_64169... *
+>Cluster 1894
+0	3371aa, >Operon_9276... *
+>Cluster 1895
+0	3365aa, >Operon_25966... *
+>Cluster 1896
+0	3364aa, >Operon_13257... *
+>Cluster 1897
+0	3364aa, >Operon_27493... *
+>Cluster 1898
+0	3363aa, >Operon_7394... *
+>Cluster 1899
+0	3362aa, >Operon_26422... *
+>Cluster 1900
+0	3360aa, >Operon_7365... *
+>Cluster 1901
+0	3312aa, >Operon_47307... at 100.00%
+1	3357aa, >Operon_48105... *
+>Cluster 1902
+0	3349aa, >Operon_8300... *
+>Cluster 1903
+0	3347aa, >Operon_8575... *
+>Cluster 1904
+0	3070aa, >Operon_66804... at 99.97%
+1	3347aa, >Operon_67631... *
+>Cluster 1905
+0	3344aa, >Operon_15811... *
+>Cluster 1906
+0	3344aa, >Operon_48826... *
+>Cluster 1907
+0	3343aa, >Operon_14945... *
+>Cluster 1908
+0	3343aa, >Operon_28145... *
+>Cluster 1909
+0	3342aa, >Operon_45618... *
+>Cluster 1910
+0	3340aa, >Operon_26155... at 100.00%
+1	3340aa, >Operon_26831... at 100.00%
+2	3341aa, >Operon_36451... *
+>Cluster 1911
+0	3337aa, >Operon_32202... *
+>Cluster 1912
+0	3331aa, >Operon_42963... *
+>Cluster 1913
+0	3324aa, >Operon_69106... *
+>Cluster 1914
+0	3320aa, >Operon_46784... *
+>Cluster 1915
+0	3313aa, >Operon_41871... *
+1	3293aa, >Operon_48227... at 100.00%
+>Cluster 1916
+0	3308aa, >Operon_46444... *
+>Cluster 1917
+0	3308aa, >Operon_58396... *
+>Cluster 1918
+0	3307aa, >Operon_62906... *
+>Cluster 1919
+0	3305aa, >Operon_69028... *
+>Cluster 1920
+0	3284aa, >Operon_7110... *
+>Cluster 1921
+0	3284aa, >Operon_26927... *
+>Cluster 1922
+0	3284aa, >Operon_46004... *
+>Cluster 1923
+0	3282aa, >Operon_3066... *
+>Cluster 1924
+0	3281aa, >Operon_44806... *
+>Cluster 1925
+0	3279aa, >Operon_20263... *
+>Cluster 1926
+0	3276aa, >Operon_47180... *
+>Cluster 1927
+0	3274aa, >Operon_34693... *
+>Cluster 1928
+0	3274aa, >Operon_65834... *
+>Cluster 1929
+0	3273aa, >Operon_24340... *
+>Cluster 1930
+0	3271aa, >Operon_11656... *
+>Cluster 1931
+0	3270aa, >Operon_49093... *
+>Cluster 1932
+0	3268aa, >Operon_626... *
+>Cluster 1933
+0	3268aa, >Operon_62911... *
+>Cluster 1934
+0	3266aa, >Operon_29821... *
+1	2849aa, >Operon_29827... at 99.54%
+2	2756aa, >Operon_35872... at 99.38%
+>Cluster 1935
+0	3263aa, >Operon_34011... *
+>Cluster 1936
+0	3263aa, >Operon_46780... *
+>Cluster 1937
+0	3251aa, >Operon_19042... *
+>Cluster 1938
+0	3251aa, >Operon_27485... *
+>Cluster 1939
+0	3251aa, >Operon_35333... *
+>Cluster 1940
+0	3249aa, >Operon_65712... *
+>Cluster 1941
+0	3247aa, >Operon_43158... *
+>Cluster 1942
+0	3244aa, >Operon_63183... *
+>Cluster 1943
+0	3244aa, >Operon_63309... *
+>Cluster 1944
+0	3243aa, >Operon_47551... *
+>Cluster 1945
+0	3239aa, >Operon_42803... *
+>Cluster 1946
+0	3112aa, >Operon_24121... at 100.00%
+1	3236aa, >Operon_69240... *
+>Cluster 1947
+0	3233aa, >Operon_2325... *
+>Cluster 1948
+0	3231aa, >Operon_48373... *
+>Cluster 1949
+0	3228aa, >Operon_67867... *
+>Cluster 1950
+0	3226aa, >Operon_21191... *
+>Cluster 1951
+0	3225aa, >Operon_20809... *
+>Cluster 1952
+0	3217aa, >Operon_5952... *
+>Cluster 1953
+0	3197aa, >Operon_29388... *
+>Cluster 1954
+0	3193aa, >Operon_19354... *
+>Cluster 1955
+0	3190aa, >Operon_13641... *
+>Cluster 1956
+0	3185aa, >Operon_17275... *
+>Cluster 1957
+0	3185aa, >Operon_65425... *
+>Cluster 1958
+0	3178aa, >Operon_29283... *
+>Cluster 1959
+0	3176aa, >Operon_7341... *
+>Cluster 1960
+0	3156aa, >Operon_45666... *
+>Cluster 1961
+0	3152aa, >Operon_18641... *
+>Cluster 1962
+0	3147aa, >Operon_69247... *
+>Cluster 1963
+0	3144aa, >Operon_49193... *
+1	2493aa, >Operon_50188... at 99.96%
+>Cluster 1964
+0	3143aa, >Operon_18607... *
+>Cluster 1965
+0	2423aa, >Operon_23656... at 100.00%
+1	2423aa, >Operon_23762... at 100.00%
+2	3139aa, >Operon_24771... *
+3	3047aa, >Operon_69353... at 100.00%
+>Cluster 1966
+0	3126aa, >Operon_49302... *
+1	3118aa, >Operon_50696... at 100.00%
+>Cluster 1967
+0	3121aa, >Operon_36358... *
+>Cluster 1968
+0	3118aa, >Operon_24605... *
+>Cluster 1969
+0	3118aa, >Operon_49315... *
+>Cluster 1970
+0	3115aa, >Operon_11410... *
+>Cluster 1971
+0	3110aa, >Operon_14917... *
+>Cluster 1972
+0	3110aa, >Operon_26138... *
+1	2669aa, >Operon_47729... at 100.00%
+>Cluster 1973
+0	3107aa, >Operon_49005... *
+>Cluster 1974
+0	3106aa, >Operon_49246... *
+>Cluster 1975
+0	3105aa, >Operon_3728... *
+>Cluster 1976
+0	3105aa, >Operon_67332... *
+>Cluster 1977
+0	3101aa, >Operon_65993... *
+>Cluster 1978
+0	3097aa, >Operon_26410... *
+>Cluster 1979
+0	3096aa, >Operon_1369... *
+>Cluster 1980
+0	3091aa, >Operon_8081... *
+1	3091aa, >Operon_18367... at 99.77%
+>Cluster 1981
+0	3089aa, >Operon_44472... *
+>Cluster 1982
+0	3089aa, >Operon_48991... *
+>Cluster 1983
+0	2920aa, >Operon_23193... at 100.00%
+1	3088aa, >Operon_59382... *
+2	3050aa, >Operon_59439... at 100.00%
+>Cluster 1984
+0	3086aa, >Operon_14893... *
+>Cluster 1985
+0	3086aa, >Operon_35499... *
+>Cluster 1986
+0	3079aa, >Operon_7673... *
+>Cluster 1987
+0	3079aa, >Operon_8027... *
+>Cluster 1988
+0	3079aa, >Operon_50428... *
+>Cluster 1989
+0	3074aa, >Operon_47896... *
+>Cluster 1990
+0	3069aa, >Operon_43187... *
+>Cluster 1991
+0	3065aa, >Operon_22182... *
+>Cluster 1992
+0	3063aa, >Operon_46802... *
+>Cluster 1993
+0	3059aa, >Operon_27879... *
+>Cluster 1994
+0	3058aa, >Operon_29644... *
+>Cluster 1995
+0	3058aa, >Operon_43001... *
+>Cluster 1996
+0	2730aa, >Operon_21000... at 100.00%
+1	3055aa, >Operon_33761... *
+>Cluster 1997
+0	3055aa, >Operon_48960... *
+>Cluster 1998
+0	3053aa, >Operon_47799... *
+>Cluster 1999
+0	3046aa, >Operon_26460... *
+>Cluster 2000
+0	3044aa, >Operon_43939... *
+1	3044aa, >Operon_44056... at 100.00%
+2	3044aa, >Operon_44905... at 100.00%
+>Cluster 2001
+0	3043aa, >Operon_25064... *
+>Cluster 2002
+0	3037aa, >Operon_23767... *
+>Cluster 2003
+0	3034aa, >Operon_30828... *
+>Cluster 2004
+0	3029aa, >Operon_44396... *
+>Cluster 2005
+0	3025aa, >Operon_2868... *
+>Cluster 2006
+0	3020aa, >Operon_47865... *
+>Cluster 2007
+0	3020aa, >Operon_48009... *
+>Cluster 2008
+0	3019aa, >Operon_69318... *
+>Cluster 2009
+0	3011aa, >Operon_29758... *
+>Cluster 2010
+0	3008aa, >Operon_29762... *
+>Cluster 2011
+0	3002aa, >Operon_58563... *
+>Cluster 2012
+0	2999aa, >Operon_46024... *
+>Cluster 2013
+0	2999aa, >Operon_62438... *
+>Cluster 2014
+0	2993aa, >Operon_28314... *
+1	2916aa, >Operon_28514... at 100.00%
+>Cluster 2015
+0	2990aa, >Operon_21046... *
+>Cluster 2016
+0	2984aa, >Operon_66733... *
+>Cluster 2017
+0	2974aa, >Operon_46445... *
+>Cluster 2018
+0	2964aa, >Operon_58196... *
+>Cluster 2019
+0	2962aa, >Operon_26457... *
+>Cluster 2020
+0	2952aa, >Operon_29494... *
+>Cluster 2021
+0	2948aa, >Operon_4888... *
+>Cluster 2022
+0	2948aa, >Operon_58092... *
+>Cluster 2023
+0	2937aa, >Operon_30204... *
+>Cluster 2024
+0	2933aa, >Operon_30625... *
+>Cluster 2025
+0	2931aa, >Operon_5130... *
+1	2931aa, >Operon_7241... at 100.00%
+>Cluster 2026
+0	2928aa, >Operon_35137... *
+>Cluster 2027
+0	2925aa, >Operon_26776... *
+>Cluster 2028
+0	2920aa, >Operon_61184... *
+>Cluster 2029
+0	2919aa, >Operon_61663... *
+>Cluster 2030
+0	2913aa, >Operon_27540... *
+>Cluster 2031
+0	2911aa, >Operon_67964... *
+>Cluster 2032
+0	2905aa, >Operon_30189... *
+>Cluster 2033
+0	2904aa, >Operon_21512... *
+1	2835aa, >Operon_68896... at 100.00%
+>Cluster 2034
+0	2894aa, >Operon_31558... *
+>Cluster 2035
+0	2886aa, >Operon_21007... *
+>Cluster 2036
+0	2885aa, >Operon_67969... *
+>Cluster 2037
+0	2884aa, >Operon_42807... *
+>Cluster 2038
+0	2877aa, >Operon_27508... *
+>Cluster 2039
+0	2875aa, >Operon_35495... *
+>Cluster 2040
+0	2874aa, >Operon_19856... *
+1	2730aa, >Operon_32938... at 100.00%
+>Cluster 2041
+0	2868aa, >Operon_11506... *
+>Cluster 2042
+0	2865aa, >Operon_18032... *
+>Cluster 2043
+0	2865aa, >Operon_65389... *
+>Cluster 2044
+0	2860aa, >Operon_31965... *
+>Cluster 2045
+0	2856aa, >Operon_912... *
+1	2856aa, >Operon_923... at 100.00%
+>Cluster 2046
+0	2856aa, >Operon_23112... *
+>Cluster 2047
+0	2849aa, >Operon_29499... *
+>Cluster 2048
+0	2843aa, >Operon_45563... *
+>Cluster 2049
+0	2841aa, >Operon_898... *
+>Cluster 2050
+0	2841aa, >Operon_6418... *
+>Cluster 2051
+0	2837aa, >Operon_30889... *
+>Cluster 2052
+0	2832aa, >Operon_62379... *
+>Cluster 2053
+0	2822aa, >Operon_6710... *
+>Cluster 2054
+0	2822aa, >Operon_43928... *
+>Cluster 2055
+0	2820aa, >Operon_26535... *
+>Cluster 2056
+0	2815aa, >Operon_50795... *
+>Cluster 2057
+0	2810aa, >Operon_2771... *
+>Cluster 2058
+0	2808aa, >Operon_45521... *
+>Cluster 2059
+0	2798aa, >Operon_28975... *
+1	2798aa, >Operon_29112... at 100.00%
+>Cluster 2060
+0	2798aa, >Operon_39153... *
+>Cluster 2061
+0	2793aa, >Operon_32479... *
+>Cluster 2062
+0	2789aa, >Operon_39108... *
+>Cluster 2063
+0	2789aa, >Operon_57951... *
+>Cluster 2064
+0	2782aa, >Operon_26520... *
+>Cluster 2065
+0	2780aa, >Operon_11197... *
+1	2780aa, >Operon_11232... at 100.00%
+>Cluster 2066
+0	2779aa, >Operon_28574... *
+>Cluster 2067
+0	2778aa, >Operon_18647... *
+>Cluster 2068
+0	2767aa, >Operon_34122... *
+>Cluster 2069
+0	2765aa, >Operon_27220... *
+>Cluster 2070
+0	2764aa, >Operon_63656... *
+>Cluster 2071
+0	2762aa, >Operon_20119... *
+>Cluster 2072
+0	2762aa, >Operon_60042... *
+>Cluster 2073
+0	2758aa, >Operon_48778... *
+>Cluster 2074
+0	2758aa, >Operon_51537... *
+>Cluster 2075
+0	2756aa, >Operon_33304... *
+>Cluster 2076
+0	2753aa, >Operon_11619... *
+>Cluster 2077
+0	2749aa, >Operon_33459... *
+>Cluster 2078
+0	2746aa, >Operon_62533... *
+>Cluster 2079
+0	2743aa, >Operon_31295... *
+1	2743aa, >Operon_44747... at 100.00%
+>Cluster 2080
+0	2742aa, >Operon_31913... *
+>Cluster 2081
+0	2742aa, >Operon_65429... *
+>Cluster 2082
+0	2741aa, >Operon_12055... *
+>Cluster 2083
+0	2738aa, >Operon_17836... *
+>Cluster 2084
+0	2738aa, >Operon_44448... *
+>Cluster 2085
+0	2735aa, >Operon_14826... *
+>Cluster 2086
+0	2735aa, >Operon_24922... *
+>Cluster 2087
+0	2734aa, >Operon_22376... *
+>Cluster 2088
+0	2731aa, >Operon_20918... *
+>Cluster 2089
+0	2731aa, >Operon_65609... *
+>Cluster 2090
+0	2721aa, >Operon_22386... *
+>Cluster 2091
+0	2720aa, >Operon_32055... *
+>Cluster 2092
+0	2718aa, >Operon_227... *
+1	2718aa, >Operon_1428... at 100.00%
+2	2718aa, >Operon_1452... at 100.00%
+3	2450aa, >Operon_68172... at 100.00%
+>Cluster 2093
+0	2718aa, >Operon_3269... *
+>Cluster 2094
+0	2718aa, >Operon_14260... *
+>Cluster 2095
+0	2716aa, >Operon_44606... *
+>Cluster 2096
+0	2714aa, >Operon_15518... *
+>Cluster 2097
+0	2712aa, >Operon_28485... *
+>Cluster 2098
+0	2711aa, >Operon_25568... *
+>Cluster 2099
+0	2711aa, >Operon_42308... *
+>Cluster 2100
+0	2708aa, >Operon_22720... *
+>Cluster 2101
+0	2708aa, >Operon_43058... *
+>Cluster 2102
+0	2701aa, >Operon_38814... *
+>Cluster 2103
+0	2701aa, >Operon_43825... *
+>Cluster 2104
+0	2701aa, >Operon_49808... *
+>Cluster 2105
+0	2699aa, >Operon_58217... *
+>Cluster 2106
+0	2693aa, >Operon_8409... *
+>Cluster 2107
+0	2690aa, >Operon_11386... *
+>Cluster 2108
+0	2690aa, >Operon_45593... *
+1	2690aa, >Operon_45606... at 100.00%
+>Cluster 2109
+0	2687aa, >Operon_12868... *
+1	2687aa, >Operon_13604... at 100.00%
+2	2687aa, >Operon_14401... at 100.00%
+>Cluster 2110
+0	2684aa, >Operon_68541... *
+>Cluster 2111
+0	2683aa, >Operon_45663... *
+>Cluster 2112
+0	2683aa, >Operon_66344... *
+1	2683aa, >Operon_66365... at 100.00%
+>Cluster 2113
+0	2678aa, >Operon_1845... *
+>Cluster 2114
+0	2675aa, >Operon_9160... *
+>Cluster 2115
+0	2675aa, >Operon_21218... *
+>Cluster 2116
+0	2664aa, >Operon_26428... *
+>Cluster 2117
+0	2659aa, >Operon_10553... *
+>Cluster 2118
+0	2656aa, >Operon_28343... *
+1	2656aa, >Operon_41237... at 100.00%
+>Cluster 2119
+0	2654aa, >Operon_64419... *
+>Cluster 2120
+0	2650aa, >Operon_16048... *
+>Cluster 2121
+0	2646aa, >Operon_29973... *
+>Cluster 2122
+0	2640aa, >Operon_42878... *
+>Cluster 2123
+0	2630aa, >Operon_33465... *
+>Cluster 2124
+0	2629aa, >Operon_67916... *
+>Cluster 2125
+0	2628aa, >Operon_12363... *
+>Cluster 2126
+0	2628aa, >Operon_12952... *
+>Cluster 2127
+0	2626aa, >Operon_1644... *
+>Cluster 2128
+0	2474aa, >Operon_21796... at 99.96%
+1	2625aa, >Operon_26955... *
+>Cluster 2129
+0	2619aa, >Operon_26911... *
+>Cluster 2130
+0	2617aa, >Operon_31892... *
+1	2617aa, >Operon_38050... at 100.00%
+>Cluster 2131
+0	2607aa, >Operon_12914... *
+1	2607aa, >Operon_16062... at 100.00%
+2	2607aa, >Operon_16362... at 100.00%
+3	2389aa, >Operon_16766... at 100.00%
+>Cluster 2132
+0	2607aa, >Operon_13701... *
+1	2389aa, >Operon_14109... at 100.00%
+2	2389aa, >Operon_16786... at 100.00%
+>Cluster 2133
+0	2607aa, >Operon_13906... *
+1	2385aa, >Operon_14471... at 100.00%
+>Cluster 2134
+0	2607aa, >Operon_13938... *
+>Cluster 2135
+0	2601aa, >Operon_31659... *
+1	2300aa, >Operon_31797... at 99.70%
+>Cluster 2136
+0	2597aa, >Operon_29619... *
+>Cluster 2137
+0	2586aa, >Operon_47644... *
+>Cluster 2138
+0	2584aa, >Operon_48862... *
+>Cluster 2139
+0	2580aa, >Operon_29198... *
+>Cluster 2140
+0	2574aa, >Operon_722... *
+>Cluster 2141
+0	2574aa, >Operon_766... *
+>Cluster 2142
+0	2574aa, >Operon_864... *
+>Cluster 2143
+0	2574aa, >Operon_13822... *
+1	2574aa, >Operon_14553... at 100.00%
+2	2574aa, >Operon_14608... at 100.00%
+>Cluster 2144
+0	2574aa, >Operon_14294... *
+>Cluster 2145
+0	2574aa, >Operon_68376... *
+>Cluster 2146
+0	2571aa, >Operon_22058... *
+>Cluster 2147
+0	2560aa, >Operon_23608... *
+>Cluster 2148
+0	2554aa, >Operon_4552... *
+>Cluster 2149
+0	2553aa, >Operon_46767... *
+>Cluster 2150
+0	2549aa, >Operon_21372... *
+>Cluster 2151
+0	2540aa, >Operon_66171... *
+>Cluster 2152
+0	2539aa, >Operon_29450... *
+>Cluster 2153
+0	2531aa, >Operon_19374... *
+>Cluster 2154
+0	2526aa, >Operon_32689... *
+>Cluster 2155
+0	2524aa, >Operon_29519... *
+>Cluster 2156
+0	2517aa, >Operon_48952... *
+>Cluster 2157
+0	2513aa, >Operon_26738... *
+>Cluster 2158
+0	2512aa, >Operon_13407... *
+1	2512aa, >Operon_16909... at 100.00%
+>Cluster 2159
+0	2504aa, >Operon_23630... *
+>Cluster 2160
+0	2503aa, >Operon_35353... *
+1	2503aa, >Operon_36027... at 99.16%
+>Cluster 2161
+0	2500aa, >Operon_22242... *
+>Cluster 2162
+0	2500aa, >Operon_35982... *
+>Cluster 2163
+0	2499aa, >Operon_8351... *
+>Cluster 2164
+0	2499aa, >Operon_37276... *
+>Cluster 2165
+0	2499aa, >Operon_65646... *
+>Cluster 2166
+0	2487aa, >Operon_43687... *
+>Cluster 2167
+0	2486aa, >Operon_46020... *
+>Cluster 2168
+0	2480aa, >Operon_16428... *
+>Cluster 2169
+0	2472aa, >Operon_24835... *
+>Cluster 2170
+0	2465aa, >Operon_65633... *
+>Cluster 2171
+0	2464aa, >Operon_19281... *
+>Cluster 2172
+0	2461aa, >Operon_29561... *
+>Cluster 2173
+0	2456aa, >Operon_9614... *
+>Cluster 2174
+0	2456aa, >Operon_29623... *
+>Cluster 2175
+0	2455aa, >Operon_14000... *
+>Cluster 2176
+0	2450aa, >Operon_27079... *
+>Cluster 2177
+0	2444aa, >Operon_635... *
+>Cluster 2178
+0	2444aa, >Operon_49431... *
+>Cluster 2179
+0	2442aa, >Operon_48362... *
+>Cluster 2180
+0	2423aa, >Operon_25110... *
+>Cluster 2181
+0	2408aa, >Operon_15086... *
+>Cluster 2182
+0	2396aa, >Operon_31344... *
+1	2396aa, >Operon_44063... at 100.00%
+2	2396aa, >Operon_44200... at 100.00%
+>Cluster 2183
+0	2391aa, >Operon_8335... *
+>Cluster 2184
+0	2389aa, >Operon_13913... *
+>Cluster 2185
+0	2387aa, >Operon_48809... *
+>Cluster 2186
+0	2386aa, >Operon_67462... *
+>Cluster 2187
+0	2379aa, >Operon_3527... *
+1	2377aa, >Operon_3701... at 100.00%
+2	2377aa, >Operon_3742... at 100.00%
+3	2377aa, >Operon_3752... at 100.00%
+4	2377aa, >Operon_3800... at 100.00%
+5	2379aa, >Operon_3821... at 100.00%
+6	2379aa, >Operon_4238... at 100.00%
+7	2375aa, >Operon_4300... at 100.00%
+8	2377aa, >Operon_4410... at 100.00%
+9	2162aa, >Operon_4421... at 100.00%
+10	2162aa, >Operon_5040... at 100.00%
+>Cluster 2188
+0	2379aa, >Operon_33996... *
+>Cluster 2189
+0	2376aa, >Operon_22110... *
+>Cluster 2190
+0	2162aa, >Operon_1108... at 99.21%
+1	2161aa, >Operon_1751... at 99.17%
+2	2209aa, >Operon_2213... at 99.19%
+3	2162aa, >Operon_2638... at 100.00%
+4	2368aa, >Operon_2649... *
+5	2162aa, >Operon_2650... at 100.00%
+6	2162aa, >Operon_2663... at 99.95%
+>Cluster 2191
+0	2365aa, >Operon_30526... *
+>Cluster 2192
+0	2362aa, >Operon_3384... *
+>Cluster 2193
+0	2349aa, >Operon_30234... *
+>Cluster 2194
+0	2337aa, >Operon_26476... *
+>Cluster 2195
+0	2335aa, >Operon_31637... *
+>Cluster 2196
+0	2315aa, >Operon_65861... *
+>Cluster 2197
+0	2314aa, >Operon_63259... *
+>Cluster 2198
+0	2285aa, >Operon_19305... at 100.00%
+1	2285aa, >Operon_19336... at 100.00%
+2	2285aa, >Operon_19348... at 100.00%
+3	2283aa, >Operon_34063... at 100.00%
+4	2291aa, >Operon_34110... at 100.00%
+5	2271aa, >Operon_34206... at 99.96%
+6	2311aa, >Operon_34292... *
+>Cluster 2199
+0	2301aa, >Operon_24016... *
+>Cluster 2200
+0	2295aa, >Operon_20686... *
+>Cluster 2201
+0	2295aa, >Operon_65695... *
+>Cluster 2202
+0	2294aa, >Operon_29510... *
+>Cluster 2203
+0	2293aa, >Operon_32010... *
+1	2293aa, >Operon_33725... at 100.00%
+>Cluster 2204
+0	2292aa, >Operon_26963... *
+>Cluster 2205
+0	2289aa, >Operon_29708... *
+>Cluster 2206
+0	2269aa, >Operon_45959... *
+>Cluster 2207
+0	2267aa, >Operon_48277... *
+>Cluster 2208
+0	2256aa, >Operon_58895... *
+>Cluster 2209
+0	2248aa, >Operon_41406... *
+>Cluster 2210
+0	2246aa, >Operon_57371... *
+>Cluster 2211
+0	2242aa, >Operon_49135... *
+>Cluster 2212
+0	2235aa, >Operon_47124... *
+>Cluster 2213
+0	2230aa, >Operon_754... *
+1	2162aa, >Operon_1755... at 99.86%
+2	2162aa, >Operon_1868... at 99.95%
+3	2162aa, >Operon_5735... at 100.00%
+4	2162aa, >Operon_7517... at 100.00%
+5	2162aa, >Operon_7642... at 100.00%
+6	2162aa, >Operon_7970... at 100.00%
+7	2162aa, >Operon_7971... at 100.00%
+8	2162aa, >Operon_8048... at 100.00%
+9	2162aa, >Operon_8059... at 99.95%
+10	2162aa, >Operon_12534... at 99.95%
+11	2162aa, >Operon_12574... at 100.00%
+12	2162aa, >Operon_14084... at 100.00%
+13	2162aa, >Operon_18401... at 100.00%
+14	2162aa, >Operon_68232... at 100.00%
+>Cluster 2214
+0	2213aa, >Operon_63137... *
+>Cluster 2215
+0	2210aa, >Operon_49434... *
+>Cluster 2216
+0	2207aa, >Operon_10533... *
+>Cluster 2217
+0	2207aa, >Operon_26528... *
+>Cluster 2218
+0	2183aa, >Operon_36651... *
+>Cluster 2219
+0	2162aa, >Operon_120... *
+>Cluster 2220
+0	2162aa, >Operon_712... *
+>Cluster 2221
+0	2162aa, >Operon_765... *
+>Cluster 2222
+0	2162aa, >Operon_1107... *
+>Cluster 2223
+0	2162aa, >Operon_1315... *
+>Cluster 2224
+0	2162aa, >Operon_1316... *
+>Cluster 2225
+0	2162aa, >Operon_1971... *
+1	2162aa, >Operon_2576... at 100.00%
+2	2162aa, >Operon_12740... at 100.00%
+3	2162aa, >Operon_12750... at 100.00%
+>Cluster 2226
+0	2162aa, >Operon_2212... *
+1	2162aa, >Operon_68224... at 99.58%
+>Cluster 2227
+0	2162aa, >Operon_4050... *
+1	2162aa, >Operon_6212... at 99.86%
+>Cluster 2228
+0	2162aa, >Operon_8582... *
+1	2162aa, >Operon_14629... at 100.00%
+>Cluster 2229
+0	2162aa, >Operon_9246... *
+>Cluster 2230
+0	2162aa, >Operon_14706... *
+>Cluster 2231
+0	2162aa, >Operon_14752... *
+>Cluster 2232
+0	2162aa, >Operon_15851... *

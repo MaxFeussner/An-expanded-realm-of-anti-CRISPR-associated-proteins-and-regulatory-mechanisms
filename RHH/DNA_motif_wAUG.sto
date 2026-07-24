@@ -1,0 +1,88 @@
+# STOCKHOLM 1.0
+#=GF AU CMfinder (infernal 1.1)
+
+#=GS NZ_CALFOU010000059.1 WT 1.00
+#=GS NZ_JBHRLI010000038.1 WT 1.00
+#=GS BK033324.1           WT 1.00
+#=GS VSDV01000022.1       WT 1.00
+#=GS NZ_CABTCR010000003.1 WT 1.00
+#=GS NZ_AEWB02000040.1    WT 0.95
+#=GS BK036971.1           WT 1.00
+#=GS NZ_CAKQUF010000015.1 WT 1.00
+#=GS BK034384.1           WT 1.00
+#=GS SWJY01000010.1       WT 1.00
+#=GS OR148981.1           WT 1.00
+#=GS JAWERN010000077.1    WT 1.00
+#=GS JBHMMU010000003.1    WT 1.00
+#=GS NZ_CP187172.1        WT 1.00
+#=GS NZ_CP097618.1        WT 1.00
+#=GS DAOHFP010000061.1    WT 1.00
+#=GS JBHMOJ010000001.1    WT 1.00
+#=GS DAOHAS010000037.1    WT 1.00
+#=GS JBHMPC010000003.1    WT 1.00
+#=GS NZ_JABKAI010000033.1 WT 1.00
+
+#=GS NZ_CALFOU010000059.1 DE 18..59	63.1126
+#=GS NZ_JBHRLI010000038.1 DE 19..60	61.3949
+#=GS BK033324.1           DE 17..61	49.0483
+#=GS VSDV01000022.1       DE 15..59	61.5807
+#=GS NZ_CABTCR010000003.1 DE 16..60	62.6346
+#=GS NZ_AEWB02000040.1    DE 29..88	20.9949
+#=GS BK036971.1           DE 16..60	59.159
+#=GS NZ_CAKQUF010000015.1 DE 29..89	29.6079
+#=GS BK034384.1           DE 8..59	37.83
+#=GS SWJY01000010.1       DE 17..60	66.224
+#=GS OR148981.1           DE 11..54	67.6578
+#=GS JAWERN010000077.1    DE 3..45	49.0224
+#=GS JBHMMU010000003.1    DE 73..114	37.0586
+#=GS NZ_CP187172.1        DE 49..89	34.1009
+#=GS NZ_CP097618.1        DE 49..82	38.7392
+#=GS DAOHFP010000061.1    DE 73..106	36.9932
+#=GS JBHMOJ010000001.1    DE 73..106	33.5639
+#=GS DAOHAS010000037.1    DE 54..94	37.9556
+#=GS JBHMPC010000003.1    DE 22..55	37.3373
+#=GS NZ_JABKAI010000033.1 DE 28..88	34.8435
+
+NZ_CALFOU010000059.1         UGUA-UAUU--GUAC---UAUA-UACA-----------CAUAGCCAAGAGAUA
+#=GR NZ_CALFOU010000059.1 SS <<<<.<<<...........>>>.>>>>..........................
+NZ_JBHRLI010000038.1         UGUA-UAUU--GCAU---AAUA-UACA-----------CAUAGCCAAGAGAUG
+#=GR NZ_JBHRLI010000038.1 SS <<<<.<<<<.........>>>>.>>>>..........................
+BK033324.1                   U-UA-UAUU--AAUU---AAUA-UACA------CA---CAUAGCCAAGAGAUA
+#=GR BK033324.1           SS <.<<.<<<<.........>>>>.>>.>..........................
+VSDV01000022.1               CGUA-UAUU--AUAU---AAUA-UACG-------A--CCAUAGCCAAGAGAUA
+#=GR VSDV01000022.1       SS <<<<.<<<<.........>>>>.>>>>..........................
+NZ_CABTCR010000003.1         UCUA-UAUU--AUAU---AAUA-UACA------CA---CAUAGCCAAGAGAUA
+#=GR NZ_CABTCR010000003.1 SS <.<<.<<<<.........>>>>.>>.>..........................
+NZ_AEWB02000040.1            AUUA-UAUA--GUAC---GAUA-UAAUAU---ACACCCCGUAAGCAAGAGGGA
+#=GR NZ_AEWB02000040.1    SS <<<<.<<<...........>>>.>>>>..........................
+BK036971.1                   UCUA-UAUU--AUAU---AAUA-UACG------CA---CAUAGCCAAGAGAUA
+#=GR BK036971.1           SS <.<<.<<<<.........>>>>.>>.>..........................
+NZ_CAKQUF010000015.1         CUUA-UAUU--GUAC---AAUA-UAAUAUGAACCA---CGUAAGCAAGAGGGA
+#=GR NZ_CAKQUF010000015.1 SS .<<<.<<<<.........>>>>.>>>...........................
+BK034384.1                   UAUAAUAUUUGAAAUUAUUGUACUAUAU-----CA---CAUAGCCAAGAGAUG
+#=GR BK034384.1           SS <<<<.<<<...........>>>.>>>>..........................
+SWJY01000010.1               UGUA-UAUU--AUAU---AAUA-UACA-------A--UCAUAGCCAAGAGAUA
+#=GR SWJY01000010.1       SS <<<<.<<<<.........>>>>.>>>>..........................
+OR148981.1                   UGUA-UAUU--AUAU---AAUA-UACA------UA---CAUAGCCAAGAGAUA
+#=GR OR148981.1           SS <<<<.<<<<.........>>>>.>>>>..........................
+JAWERN010000077.1            UGUA-UAUU--GCAC---CAUA-UACA-----------CAUAGCCAAGAGAAA
+#=GR JAWERN010000077.1    SS <<<<.<<<...........>>>.>>>>..........................
+JBHMMU010000003.1            UUUA-UAUG--CUAG---UAUA-UAAA-------A---CAUAGC-AAGCAAAA
+#=GR JBHMMU010000003.1    SS <<<<.<<<<.........>>>>.>>>>..........................
+NZ_CP187172.1                U-UA-UAUG--GUAC---UAUA-UAAA-----------CAACUUAACGGGAUA
+#=GR NZ_CP187172.1        SS <.<<.<<<<.........>>>>.>>.>..........................
+NZ_CP097618.1                UGUA-UAUG--AAAU---CAUA-UACA-------------AAUUAAAGAGAGA
+#=GR NZ_CP097618.1        SS <<<<.<<<<.........>>>>.>>>>..........................
+DAOHFP010000061.1            UGUA-UAUG--UAAU---CAUA-UACA-----------CAUUG--AAGAG---
+#=GR DAOHFP010000061.1    SS <<<<.<<<<.........>>>>.>>>>..........................
+JBHMOJ010000001.1            UUUA-UAUG--CUAG---UAUA-UAAA-------A---CAUAG---AGAG---
+#=GR JBHMOJ010000001.1    SS <<<<.<<<<.........>>>>.>>>>..........................
+DAOHAS010000037.1            U-UA-UAUG--GUAC---CAUA-UAAA-----------CAAGUUAAAGGGAAA
+#=GR DAOHAS010000037.1    SS <.<<.<<<<.........>>>>.>>.>..........................
+JBHMPC010000003.1            UGUA-UAUG--UAAU---CAUA-UACA-------------AAUUAAAGAGAGA
+#=GR JBHMPC010000003.1    SS <<<<.<<<<.........>>>>.>>>>..........................
+NZ_JABKAI010000033.1         GUUA-UAUU--AUAU---AAUA-UAAUAUUAAUCA---CGUAAGCAAGAGGGA
+#=GR NZ_JABKAI010000033.1 SS <<<<.<<<<.........>>>>.>>>>..........................
+#=GC SS_cons                 <<<<.<<<<..____...>>>>.>>>>.......:...:::::::::::::::
+#=GC RF                      xxxx.xxxx..xxxx...xxxx.xxxx.......x...xxxxxxxxxxxxxxx
+//

@@ -1,0 +1,2346 @@
+# cmsearch :: search CM(s) against a sequence database
+# INFERNAL 1.1.4 (Dec 2020)
+# Copyright (C) 2020 Howard Hughes Medical Institute.
+# Freely distributed under the BSD open source license.
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+# query CM file:                         /home/maximilian/PycharmProjects/CRISPR_ecrRNA/Aca_NZ/Aca12/Aca12_workflow/Aca12_100_upstream.fa.motif.h1_1.out/results/result_0.001_1.cm
+# target sequence database:              /home/maximilian/PycharmProjects/CRISPR_ecrRNA/Aca_NZ/Aca12/Aca12_new_operons_2710_2k_0.99
+# MSA of significant hits saved to file: /home/maximilian/PycharmProjects/CRISPR_ecrRNA/Aca_NZ/Aca12/Aca12_workflow/Aca12_100_upstream.fa.motif.h1_1.out/results/result_0.001_1.align
+# sequence reporting threshold:          E-value <= 10
+# sequence inclusion threshold:          E-value <= 0.001
+# search top-strand only:                on
+# number of worker threads:              8
+# - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+Query:       result_0.001  [CLEN=86]
+Hit scores:
+  rank     E-value  score  bias  sequence     start    end   mdl trunc   gc  description
+ -----   --------- ------ -----  ----------- ------ ------   --- ----- ----  -----------
+   (1) !   3.3e-15   98.6   0.6  Operon_776    1918   2003 +  cm    no 0.30  -
+   (2) !   3.3e-15   98.6   0.6  Operon_804    1370   1455 +  cm    no 0.30  -
+   (3) !   3.3e-15   98.6   0.6  Operon_2029   1918   2003 +  cm    no 0.30  -
+   (4) !   4.6e-15   97.9   0.8  Operon_1397   1918   2003 +  cm    no 0.33  -
+   (5) !   4.6e-15   97.9   0.8  Operon_1656   1918   2003 +  cm    no 0.33  -
+   (6) !   4.8e-15   97.8   0.4  Operon_522    1917   2003 +  cm    no 0.33  -
+   (7) !   5.1e-15   97.6   0.4  Operon_286    1918   2003 +  cm    no 0.34  -
+   (8) !   2.8e-14   93.6   0.0  Operon_273     694    777 +  cm    no 0.36  -
+   (9) !   2.9e-14   93.5   3.1  Operon_1398   1918   2003 +  cm    no 0.31  -
+  (10) !   3.2e-14   93.3   2.3  Operon_1333   1918   2003 +  cm    no 0.29  -
+  (11) !   6.9e-14   91.4   3.1  Operon_1594   1918   2003 +  cm    no 0.30  -
+  (12) !   7.1e-14   91.4   0.1  Operon_1377   1918   2003 +  cm    no 0.35  -
+  (13) !   7.1e-14   91.4   0.1  Operon_1447   1918   2003 +  cm    no 0.35  -
+  (14) !   9.6e-14   90.6   0.8  Operon_990    1920   2003 +  cm    no 0.31  -
+  (15) !   1.2e-13   90.2   0.0  Operon_544    1920   2003 +  cm    no 0.36  -
+  (16) !   1.2e-13   90.2   3.8  Operon_142    1917   2003 +  cm    no 0.30  -
+  (17) !   1.5e-13   89.6   2.2  Operon_1183    250    334 +  cm    no 0.32  -
+  (18) !   1.7e-13   89.3   0.0  Operon_151    1918   2003 +  cm    no 0.33  -
+  (19) !   2.2e-13   88.6   5.0  Operon_213    1917   2003 +  cm    no 0.30  -
+  (20) !   2.2e-13   88.6   5.0  Operon_907    1917   2003 +  cm    no 0.30  -
+  (21) !   2.3e-13   88.6   4.3  Operon_1382   1918   2003 +  cm    no 0.30  -
+  (22) !   2.9e-13   88.0   4.0  Operon_514    1917   2003 +  cm    no 0.31  -
+  (23) !   4.5e-13   87.0   0.1  Operon_1078   1662   1745 +  cm    no 0.35  -
+  (24) !   4.5e-13   87.0   0.1  Operon_1624   1920   2003 +  cm    no 0.35  -
+  (25) !   4.6e-13   86.9   3.0  Operon_186    1918   2003 +  cm    no 0.31  -
+  (26) !   4.9e-13   86.8   1.1  Operon_861    1919   2003 +  cm    no 0.32  -
+  (27) !   4.9e-13   86.8   1.1  Operon_935    1919   2003 +  cm    no 0.32  -
+  (28) !     5e-13   86.7   5.1  Operon_831    1917   2003 +  cm    no 0.30  -
+  (29) !   5.6e-13   86.5   0.0  Operon_219    1920   2003 +  cm    no 0.37  -
+  (30) !   5.9e-13   86.3   0.0  Operon_1581   1632   1716 +  cm    no 0.34  -
+  (31) !     1e-12   85.0   0.8  Operon_1091    764    848 +  cm    no 0.33  -
+  (32) !     1e-12   85.0   0.8  Operon_1791   1192   1276 +  cm    no 0.33  -
+  (33) !   1.1e-12   84.9   0.8  Operon_204    1134   1218 +  cm    no 0.32  -
+  (34) !   1.1e-12   84.9   0.8  Operon_1977    678    762 +  cm    no 0.32  -
+  (35) !   1.1e-12   84.9   0.3  Operon_822    1926   2009 +  cm    no 0.35  -
+  (36) !   1.1e-12   84.9   3.6  Operon_1542   1920   2003 +  cm    no 0.29  -
+  (37) !   1.3e-12   84.5   0.0  Operon_2070    959   1042 +  cm    no 0.36  -
+  (38) !   1.4e-12   84.4   0.1  Operon_1330   1919   2003 +  cm    no 0.36  -
+  (39) !   1.5e-12   84.1   0.3  Operon_154       1     84 +  cm    5' 0.35  -
+  (40) !     2e-12   83.5   1.7  Operon_1644   1918   2003 +  cm    no 0.30  -
+  (41) !   2.7e-12   82.7   7.5  Operon_577    1917   2003 +  cm    no 0.29  -
+  (42) !   2.9e-12   82.6   5.3  Operon_1473   1916   2003 +  cm    no 0.27  -
+  (43) !     4e-12   81.8   0.5  Operon_470    1919   2003 +  cm    no 0.32  -
+  (44) !   5.5e-12   81.0   2.0  Operon_1027   1918   2003 +  cm    no 0.31  -
+  (45) !   1.2e-11   79.2   8.7  Operon_197    1916   2003 +  cm    no 0.30  -
+  (46) !   1.4e-11   78.9   0.1  Operon_1672   1191   1275 +  cm    no 0.35  -
+  (47) !     2e-11   77.9   0.0  Operon_722    1919   2003 +  cm    no 0.39  -
+  (48) !     2e-11   77.9   0.0  Operon_890    1919   2003 +  cm    no 0.39  -
+  (49) !   6.7e-11   75.1   0.1  Operon_1531   1920   2003 +  cm    no 0.35  -
+  (50) !   1.8e-10   72.7   0.1  Operon_37     1936   2003 +  cm    no 0.31  -
+  (51) !   2.4e-10   72.1   0.1  Operon_50     1936   2003 +  cm    no 0.29  -
+  (52) !   2.6e-10   71.8   0.6  Operon_136    1935   2003 +  cm    no 0.30  -
+  (53) !   3.1e-10   71.4   2.3  Operon_961    1631   1715 +  cm    no 0.29  -
+  (54) !   4.2e-10   70.7   0.1  Operon_1497   1936   2003 +  cm    no 0.32  -
+  (55) !   1.3e-09   68.0   0.1  Operon_745    1924   2003 +  cm    no 0.36  -
+  (56) !   1.3e-09   68.0   0.1  Operon_909    1924   2003 +  cm    no 0.36  -
+  (57) !   1.3e-09   68.0   0.0  Operon_171    1937   2003 +  cm    no 0.31  -
+  (58) !   1.3e-09   68.0   0.0  Operon_986    1937   2003 +  cm    no 0.31  -
+  (59) !   2.1e-09   66.9   0.9  Operon_1030   1935   2003 +  cm    no 0.29  -
+  (60) !   2.4e-09   66.5   0.0  Operon_1900   1936   2003 +  cm    no 0.35  -
+  (61) !   3.7e-09   65.6   6.8  Operon_1927   1936   2003 +  cm    no 0.26  -
+  (62) !     4e-09   65.4   1.2  Operon_1571   1937   2003 +  cm    no 0.30  -
+  (63) !   4.4e-09   65.1   1.1  Operon_1078   1299   1366 +  cm    no 0.29  -
+  (64) !   4.4e-09   65.1   1.1  Operon_1624   1557   1624 +  cm    no 0.29  -
+  (65) !   4.9e-09   64.9   1.1  Operon_1406   1936   2003 +  cm    no 0.28  -
+  (66) !   5.1e-09   64.8   0.3  Operon_1791   1938   2023 +  cm    no 0.33  -
+  (67) !     8e-09   63.7   1.1  Operon_151    1440   1506 +  cm    no 0.28  -
+  (68) !   1.1e-08   63.0   1.2  Operon_1091   1510   1596 +  cm    no 0.32  -
+  (69) !   2.6e-08   60.9   0.9  Operon_273     330    398 +  cm    no 0.30  -
+  (70) !   3.5e-08   60.2   1.0  Operon_1051   1459   1526 +  cm    no 0.31  -
+  (71) !   5.3e-08   59.2   1.9  Operon_1672   1937   2023 +  cm    no 0.31  -
+  (72) !   5.8e-08   59.0   3.2  Operon_204    1880   1965 +  cm    no 0.29  -
+  (73) !   5.8e-08   59.0   3.2  Operon_1977   1424   1509 +  cm    no 0.29  -
+  (74) !   7.4e-08   58.4   0.0  Operon_849    1930   2003 +  cm    no 0.39  -
+  (75) !   1.2e-07   57.2   0.0  Operon_609    1932   2003 +  cm    no 0.40  -
+  (76) !   1.8e-07   56.3   0.0  Operon_693    1930   2003 +  cm    no 0.41  -
+  (77) !   3.3e-07   54.9   0.2  Operon_1531   1089   1169 +  cm    no 0.30  -
+  (78) !   3.8e-07   54.5   0.0  Operon_497    1931   2003 +  cm    no 0.45  -
+  (79) !   3.8e-07   54.5   0.0  Operon_501    1931   2003 +  cm    no 0.45  -
+  (80) !   3.8e-07   54.5   0.0  Operon_651    1931   2003 +  cm    no 0.45  -
+  (81) !   3.8e-07   54.5   0.0  Operon_689    1475   1547 +  cm    no 0.45  -
+  (82) !   8.2e-07   52.7   0.0  Operon_237    1930   2003 +  cm    no 0.39  -
+  (83) !   8.2e-07   52.7   0.0  Operon_628    1930   2003 +  cm    no 0.39  -
+  (84) !   8.2e-07   52.7   0.0  Operon_1917   1930   2003 +  cm    no 0.39  -
+  (85) !   8.4e-07   52.7   0.0  Operon_522    1368   1448 +  cm    no 0.32  -
+  (86) !   1.1e-06   52.0   0.0  Operon_520    1931   2003 +  cm    no 0.44  -
+  (87) !   1.3e-06   51.7   0.1  Operon_171    1109   1187 +  cm    no 0.30  -
+  (88) !   1.3e-06   51.7   0.1  Operon_986    1109   1187 +  cm    no 0.30  -
+  (89) !   1.5e-06   51.3   0.0  Operon_1016   1932   2003 +  cm    no 0.39  -
+  (90) !   1.5e-06   51.3   0.0  Operon_1275   1932   2003 +  cm    no 0.39  -
+  (91) !   1.9e-06   50.7   0.0  Operon_658    1882   1942 +  cm    no 0.31  -
+  (92) !   2.3e-06   50.3   0.1  Operon_544    1375   1455 +  cm    no 0.30  -
+  (93) !   2.5e-06   50.1   0.4  Operon_1416   1935   2003 +  cm    no 0.32  -
+  (94) !   2.5e-06   50.1   0.4  Operon_1457   1576   1644 +  cm    no 0.32  -
+  (95) !   2.7e-06   49.8   0.1  Operon_722     779    858 +  cm    no 0.31  -
+  (96) !   2.7e-06   49.8   0.1  Operon_890     779    858 +  cm    no 0.31  -
+  (97) !   3.9e-06   49.0   0.0  Operon_765       1     63 +  cm    5' 0.37  -
+  (98) !   4.1e-06   48.9   0.0  Operon_658    1044   1122 +  cm    no 0.32  -
+  (99) !   4.5e-06   48.6   1.7  Operon_237    1591   1659 +  cm    no 0.28  -
+ (100) !   4.5e-06   48.6   1.7  Operon_628    1591   1659 +  cm    no 0.28  -
+ (101) !   4.5e-06   48.6   1.7  Operon_1917   1591   1659 +  cm    no 0.28  -
+ (102) !   4.6e-06   48.6   0.1  Operon_1431   1935   2003 +  cm    no 0.33  -
+ (103) !   5.5e-06   48.2   1.8  Operon_693    1591   1659 +  cm    no 0.28  -
+ (104) !   6.8e-06   47.7   4.3  Operon_497    1592   1660 +  cm    no 0.25  -
+ (105) !   8.4e-06   47.2   0.4  Operon_1958   1936   2003 +  cm    no 0.29  -
+ (106) !   1.1e-05   46.6   1.1  Operon_849    1591   1659 +  cm    no 0.29  -
+ (107) !   1.5e-05   45.8   0.0  Operon_2070    413    486 +  cm    no 0.32  -
+ (108) !   1.9e-05   45.2   1.0  Operon_1361   1936   2003 +  cm    no 0.29  -
+ (109) !   2.1e-05   45.0   7.1  Operon_1016   1593   1661 +  cm    no 0.23  -
+ (110) !   2.1e-05   45.0   7.1  Operon_1275   1593   1661 +  cm    no 0.23  -
+ (111) !   2.7e-05   44.4   4.2  Operon_1245   1563   1631 +  cm    no 0.25  -
+ (112) !   2.8e-05   44.3   2.1  Operon_1027   1554   1695 +  cm    no 0.35  -
+ (113) !   4.4e-05   43.2   3.9  Operon_609    1593   1661 +  cm    no 0.26  -
+ (114) !     5e-05   42.9   5.3  Operon_501    1592   1660 +  cm    no 0.25  -
+ (115) !     5e-05   42.9   5.3  Operon_651    1592   1660 +  cm    no 0.25  -
+ (116) !     5e-05   42.9   5.3  Operon_689    1136   1204 +  cm    no 0.25  -
+ (117) !     5e-05   42.9   5.3  Operon_745    1623   1691 +  cm    no 0.25  -
+ (118) !     5e-05   42.9   5.3  Operon_909    1585   1653 +  cm    no 0.25  -
+ (119) !   5.2e-05   42.8   3.4  Operon_1333   1444   1510 +  cm    no 0.28  -
+ (120) !   5.8e-05   42.6   9.3  Operon_520    1591   1660 +  cm    no 0.23  -
+ ------ inclusion threshold ------
+ (121) ?     0.001   35.8   0.2  Operon_85      568    639 +  cm    no 0.29  -
+ (122) ?    0.0022   33.9   2.7  Operon_1810   1929   2003 +  cm    no 0.27  -
+ (123) ?     0.009   30.6   1.9  Operon_1958   2301   2366 +  cm    no 0.27  -
+ (124) ?     0.021   28.5   2.8  Operon_19      318    384 +  cm    no 0.24  -
+ (125) ?     0.027   27.9   1.3  Operon_1761   1929   2003 +  cm    no 0.28  -
+ (126) ?     0.041   27.0  10.9  Operon_6      1930   2003 +  cm    no 0.18  -
+ (127) ?     0.045   26.7   2.1  Operon_1744   1935   2003 +  cm    no 0.26  -
+ (128) ?     0.063   26.0   0.2  Operon_956    1938   2003 +  cm    no 0.30  -
+ (129) ?      0.12   24.4   3.3  Operon_1072   1577   1645 +  cm    no 0.25  -
+ (130) ?      0.12   24.4   2.6  Operon_1834   1929   2016 +  cm    no 0.27  -
+ (131) ?      0.12   24.4   1.0  Operon_1556   1935   2003 +  cm    no 0.28  -
+ (132) ?      0.12   24.4   1.0  Operon_1887   1935   2003 +  cm    no 0.28  -
+ (133) ?      0.13   24.3   0.5  Operon_1700   1935   2003 +  cm    no 0.29  -
+ (134) ?      0.14   24.0   0.4  Operon_1970    482    550 +  cm    no 0.26  -
+ (135) ?      0.15   23.9   0.3  Operon_1855   1935   2003 +  cm    no 0.29  -
+ (136) ?      0.17   23.6   3.1  Operon_1607   1936   2003 +  cm    no 0.25  -
+ (137) ?      0.17   23.6   3.1  Operon_1072    287    354 +  cm    no 0.25  -
+ (138) ?      0.19   23.4   0.1  Operon_1020      1     75 +  cm    5' 0.32  -
+ (139) ?      0.23   22.9   5.7  Operon_31      318    385 +  cm    no 0.25  -
+ (140) ?      0.24   22.8   6.1  Operon_1761   2841   2916 +  cm    no 0.21  -
+ (141) ?      0.27   22.5   4.5  Operon_990    2286   2338 +  cm    no 0.28  -
+ (142) ?      0.28   22.4   1.5  Operon_1487   1936   2003 +  cm    no 0.26  -
+ (143) ?       0.3   22.2   1.3  Operon_462    1932   2003 +  cm    no 0.28  -
+ (144) ?      0.34   21.9   8.2  Operon_1810   3118   3193 +  cm    no 0.20  -
+ (145) ?      0.34   21.9   8.2  Operon_1834   2841   2916 +  cm    no 0.20  -
+ (146) ?      0.38   21.7   1.0  Operon_1308   1935   2003 +  cm    no 0.28  -
+ (147) ?      0.46   21.2   0.3  Operon_1958   2885   2948 +  cm    no 0.27  -
+ (148) ?      0.47   21.2   0.0  Operon_1810   1819   1909 +  cm    no 0.31  -
+ (149) ?      0.52   20.9   0.8  Operon_961    1090   1231 +  cm    no 0.36  -
+ (150) ?      0.58   20.7   0.7  Operon_1672   1580   1646 +  cm    no 0.33  -
+ (151) ?      0.58   20.7   0.7  Operon_1791   1581   1647 +  cm    no 0.33  -
+ (152) ?      0.64   20.4   0.5  Operon_822    1395   1524 +  cm    no 0.37  -
+ (153) ?      0.68   20.3   0.6  Operon_1416   2735   2786 +  cm    no 0.23  -
+ (154) ?      0.68   20.3   0.6  Operon_1457   2376   2427 +  cm    no 0.23  -
+ (155) ?      0.78   20.0   0.0  Operon_1361   2976   3033 +  cm    no 0.31  -
+ (156) ?      0.89   19.7   0.0  Operon_1656    980   1047 +  cm    no 0.37  -
+ (157) ?      0.89   19.7   1.0  Operon_990    2576   2638 +  cm    no 0.29  -
+ (158) ?      0.99   19.4   7.0  Operon_16      317    384 +  cm    no 0.24  -
+ (159) ?       1.1   19.2   3.2  Operon_1731   1936   2003 +  cm    no 0.26  -
+ (160) ?       1.2   19.0   0.2  Operon_861    1378   1519 +  cm    no 0.38  -
+ (161) ?       1.2   19.0   0.2  Operon_935    1378   1519 +  cm    no 0.38  -
+ (162) ?       1.6   18.2   0.0  Operon_1761   1824   1919 +  cm    no 0.32  -
+ (163) ?       1.7   18.2   4.6  Operon_80      487    554 +  cm    no 0.22  -
+ (164) ?       1.7   18.1   4.1  Operon_6      1569   1651 +  cm    no 0.25  -
+ (165) ?       1.7   18.1   0.1  Operon_1416    814    893 +  cm    no 0.31  -
+ (166) ?       1.7   18.1   0.1  Operon_1457    455    534 +  cm    no 0.31  -
+ (167) ?       1.8   18.0   0.2  Operon_1361    380    464 +  cm    no 0.31  -
+ (168) ?       2.1   17.6   0.0  Operon_520    1511   1571 +  cm    no 0.39  -
+ (169) ?       2.4   17.3   0.0  Operon_1398    749    804 +  cm    no 0.32  -
+ (170) ?       2.4   17.3   0.0  Operon_1834   1860   1907 +  cm    no 0.38  -
+ (171) ?       3.1   16.7   0.0  Operon_1398   1837   1898 +  cm    no 0.32  -
+ (172) ?       5.8   15.2   0.0  Operon_1900   1854   1916 +  cm    no 0.33  -
+ (173) ?       7.9   14.5   0.0  Operon_1361    643    708 +  cm    no 0.38  -
+ (174) ?       8.6   14.3   0.0  Operon_1594   1837   1898 +  cm    no 0.34  -
+ (175) ?       9.3   14.1   0.0  Operon_142    1845   1897 +  cm    no 0.28  -
+ (176) ?       9.9   13.9   0.4  Operon_1431   2239   2293 +  cm    no 0.29  -
+
+
+Hit alignments:
+>> Operon_776  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (1) !   3.3e-15   98.6   0.6  cm        1       86 []        1918        2003 + .. 1.00    no 0.30
+
+                                                                                                            NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUUGACG+ACGUCAAG:AUU UGAUAUA+UAUAAUCAAGAUAAAGAAAGGGAG::C AAAAG::CUC A GGUAAAA AAAAUG
+    Operon_776 1918 AUACUUGACGAACGUCAAGUAUUUUGAUAUACUAUAAUCAAGAUAAAGAAAGGGAGAGCaAAAAGCUCUC-AUGGUAAAAUAAAAUG 2003
+                    **********************************************************************.8*************** PP
+
+>> Operon_804  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (2) !   3.3e-15   98.6   0.6  cm        1       86 []        1370        1455 + .. 1.00    no 0.30
+
+                                                                                                            NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUUGACG+ACGUCAAG:AUU UGAUAUA+UAUAAUCAAGAUAAAGAAAGGGAG::C AAAAG::CUC A GGUAAAA AAAAUG
+    Operon_804 1370 AUACUUGACGAACGUCAAGUAUUUUGAUAUACUAUAAUCAAGAUAAAGAAAGGGAGAGCaAAAAGCUCUC-AUGGUAAAAUAAAAUG 1455
+                    **********************************************************************.8*************** PP
+
+>> Operon_2029  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (3) !   3.3e-15   98.6   0.6  cm        1       86 []        1918        2003 + .. 1.00    no 0.30
+
+                                                                                                            NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUUGACG+ACGUCAAG:AUU UGAUAUA+UAUAAUCAAGAUAAAGAAAGGGAG::C AAAAG::CUC A GGUAAAA AAAAUG
+   Operon_2029 1918 AUACUUGACGAACGUCAAGUAUUUUGAUAUACUAUAAUCAAGAUAAAGAAAGGGAGAGCaAAAAGCUCUC-AUGGUAAAAUAAAAUG 2003
+                    **********************************************************************.8*************** PP
+
+>> Operon_1397  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (4) !   4.6e-15   97.9   0.8  cm        1       86 []        1918        2003 + .. 1.00    no 0.33
+
+                                                                                                            NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUUGACG+ACGUCAAG:A+++UG UAUAAUAUAAUCAAGAUAAAGAAAGGGAG::C AAAAG::CUC   GGUAAAA AAAAUG
+   Operon_1397 1918 AUACUUGACGAACGUCAAGUAAAGUGUUAUAAUAUAAUCAAGAUAAAGAAAGGGAGAGCaAAAAGCUCUC-GUGGUAAAACAAAAUG 2003
+                    **********************************************************************.8*************** PP
+
+>> Operon_1656  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (5) !   4.6e-15   97.9   0.8  cm        1       86 []        1918        2003 + .. 1.00    no 0.33
+
+                                                                                                            NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUUGACG+ACGUCAAG:A+++UG UAUAAUAUAAUCAAGAUAAAGAAAGGGAG::C AAAAG::CUC   GGUAAAA AAAAUG
+   Operon_1656 1918 AUACUUGACGAACGUCAAGUAAAGUGUUAUAAUAUAAUCAAGAUAAAGAAAGGGAGAGCaAAAAGCUCUC-GUGGUAAAACAAAAUG 2003
+                    **********************************************************************.8*************** PP
+
+>> Operon_522  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (6) !   4.8e-15   97.8   0.4  cm        1       86 []        1917        2003 + .. 1.00    no 0.33
+
+                                                                                                            NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:::UUGAC+UACGUCAA::: U+UG UAUAAUAUA UCAAGAUAAAG AAGGGAG:UC AAAAGA:CUCAAAGG+AAAA AAAAUG
+    Operon_522 1917 AGUGUUGACAUACGUCAACACCUGUGCUAUAAUAUAGUCAAGAUAAAGGAAGGGAGUUCaAAAAGAACUCAAAGGAAAAAUAAAAUG 2003
+                    *************************************************************************************** PP
+
+>> Operon_286  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (7) !   5.1e-15   97.6   0.4  cm        1       86 []        1918        2003 + .. 1.00    no 0.34
+
+                                                                                                            NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUUGACG+ACGUCAAG:A+++UGAUAUA+UAUAAUCAAGAUAAAGAAAGGGAG::C AAA G::CUC A GGUAAAA AAAAUG
+    Operon_286 1918 AUACUUGACGAACGUCAAGUAAAGUGAUAUACUAUAAUCAAGAUAAAGAAAGGGAGAGCgAAAGGCUCUC-AUGGUAAAAUAAAAUG 2003
+                    **********************************************************************.8*************** PP
+
+>> Operon_273  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (8) !   2.8e-14   93.6   0.0  cm        1       86 []         694         777 + .. 1.00    no 0.36
+
+                                                                                                          NC
+                   :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86 
+                   +UGCUUGACG+ACGUCAAGCA+UAUG UAUA+UAUAAUCAAGAUAA+G AAGGGAG::C AAAG::CUC   GGUAAA+AAAAAUG
+    Operon_273 694 UUGCUUGACGAACGUCAAGCAAUAUGGUAUACUAUAAUCAAGAUAAGGGAAGGGAGAACGAAAGUUCUC--UGGUAAAUAAAAAUG 777
+                   *********************************************************************..9************** PP
+
+>> Operon_1398  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+   (9) !   2.9e-14   93.5   3.1  cm        1       86 []        1918        2003 + .. 1.00    no 0.31
+
+                          v        v                                                                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUU ACG+ACGU AAG:A+++UGAUAUA+UAUAAUCAAGAUAA+GAAAGGGAG:UCAAAAGA:CUCAAAGG+AAA+ AAAAUG
+   Operon_1398 1918 AUACUUGACGAACGUGAAGUAAAGUGAUAUACUAUAAUCAAGAUAAGGAAAGGGAGUUCAAAAGAACUCAAAGGAAAAUCAAAAUG 2003
+                    ************************************************************************************** PP
+
+>> Operon_1333  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (10) !   3.2e-14   93.3   2.3  cm        1       86 []        1918        2003 + .. 0.99    no 0.29
+
+                      v                v                                                                    NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A: :UUGAC+UA GUCAA: :UUAUGAUAUAAUAUAAUCAAGAUAAAGAAAGGGAG::C AAAAG::CUC AAGGUAAAA AAAAUG
+   Operon_1333 1918 AUUGUUGACAUAAGUCAACUGUUAUGAUAUAAUAUAAUCAAGAUAAAGAAAGGGAGAGCaAAAAGCUCUC-AAGGUAAAACAAAAUG 2003
+                    **********************************************************************.8*************** PP
+
+>> Operon_1594  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (11) !   6.9e-14   91.4   3.1  cm        1       86 []        1918        2003 + .. 1.00    no 0.30
+
+                      v   v        v   v                                                                    NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU CUU ACG+ACGU AAG AU++UGAUAUA+UAUAAUCAAGAUAA+GAAAGGGAG:UC AAAAGA:CUC AAGGUAAAA AAAAUG
+   Operon_1594 1918 AUACUUGACGAACGUAAAGCAUAGUGAUAUACUAUAAUCAAGAUAAGGAAAGGGAGUUCaAAAAGAACUC-AAGGUAAAAUAAAAUG 2003
+                    **********************************************************************.8*************** PP
+
+>> Operon_1377  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (12) !   7.1e-14   91.4   0.1  cm        1       86 []        1918        2003 + .. 1.00    no 0.35
+
+                          v        v                                                                        NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUU ACG+ACGU AAG:AUU UG UAUA+UAUAAUCAAGAUAAAG AAGGGAG::C AAA G::CUC A GGUAAAA AAAAUG
+   Operon_1377 1918 AUACUUGACGAACGUAAAGUAUUUUGGUAUACUAUAAUCAAGAUAAAGGAAGGGAGAGCgAAAGGCUCUC-AUGGUAAAACAAAAUG 2003
+                    **********************************************************************.8*************** PP
+
+>> Operon_1447  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (13) !   7.1e-14   91.4   0.1  cm        1       86 []        1918        2003 + .. 1.00    no 0.35
+
+                          v        v                                                                        NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUU ACG+ACGU AAG:AUU UG UAUA+UAUAAUCAAGAUAAAG AAGGGAG::C AAA G::CUC A GGUAAAA AAAAUG
+   Operon_1447 1918 AUACUUGACGAACGUAAAGUAUUUUGGUAUACUAUAAUCAAGAUAAAGGAAGGGAGAGCgAAAGGCUCUC-AUGGUAAAACAAAAUG 2003
+                    **********************************************************************.8*************** PP
+
+>> Operon_990  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (14) !   9.6e-14   90.6   0.8  cm        1       86 []        1920        2003 + .. 0.99    no 0.31
+
+                          v        v                                                                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUU ACG+ACGU AAG:AUUAUGAUAUA+UAUAA CAAGAUAAAGAAAGGGAG::C AAAG::CUC A GGUAAAA AAAAUG
+    Operon_990 1920 AUACUUGACGAACGUAAAGUAUUAUGAUAUACUAUAACCAAGAUAAAGAAAGGGAGAAC-AAAGUUCUC-ACGGUAAAACAAAAUG 2003
+                    ***********************************************************.888******.89************** PP
+
+>> Operon_544  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (15) !   1.2e-13   90.2   0.0  cm        1       86 []        1920        2003 + .. 0.99    no 0.36
+
+                                                                                                           NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:::UUGAC+UACGUCAA:::+U+UGAUAUA+UAUAAUCAAGAUAAAGAAAGGG :G:: AAA::C: C  AGGUAAA AAAAAUG
+    Operon_544 1920 AUCGUUGACAUACGUCAACGGAUGUGAUAUACUAUAAUCAAGAUAAAGAAAGGGUCGAU-AAAAUCGGC-GAGGUAAACAAAAAUG 2003
+                    ***********************************************************.8889*****.8*************** PP
+
+>> Operon_142  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (16) !   1.2e-13   90.2   3.8  cm        1       86 []        1917        2003 + .. 1.00    no 0.30
+
+                          v        v                                                                        NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUU ACGUACGU AAG:AU++UG UAUAAU+ A  CAAGAUAA+GAAAGGGAG:UC AAAAGA:CUCAAAGG+AAA+ AAAAUG
+    Operon_142 1917 AUACUUGACGUACGUAAAGUAUAGUGUUAUAAUUAAGACAAGAUAAGGAAAGGGAGUUCaAAAAGAACUCAAAGGAAAAUCAAAAUG 2003
+                    *************************************************************************************** PP
+
+>> Operon_1183  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (17) !   1.5e-13   89.6   2.2  cm        1       86 []         250         334 + .. 1.00    no 0.32
+
+                         v        v                                                                       NC
+                   :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86 
+                   AU:CUU ACG+ACGU AAG:AU++UG UAUAAU+ A  CAAGAUAA+GAAAGGGAG:UCAAAAGA:CUC AAGGUAAAA AAAAUG
+   Operon_1183 250 AUACUUGACGAACGUAAAGUAUAGUGUUAUAAUUAAGACAAGAUAAGGAAAGGGAGUUCAAAAGAGCUC-AAGGUAAAACAAAAUG 334
+                   *********************************************************************.8*************** PP
+
+>> Operon_151  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (18) !   1.7e-13   89.3   0.0  cm        1       86 []        1918        2003 + .. 0.99    no 0.33
+
+                                                                                                            NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    +U:CUU:ACG+ACGU:AAG:AUUAUGAUAUA+UAUAAUCAAGAUAAAGAAAGGGAG: C   AAG :CUC A GGUAAAA AAAAUG
+    Operon_151 1918 UUACUUGACGAACGUUAAGUAUUAUGAUAUACUAUAAUCAAGAUAAAGAAAGGGAGAUCuCGAAGGUCUC-ACGGUAAAACAAAAUG 2003
+                    **********************************************************************.89************** PP
+
+>> Operon_213  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (19) !   2.2e-13   88.6   5.0  cm        1       86 []        1917        2003 + .. 1.00    no 0.30
+
+                          v        v                                                                        NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUU ACG+ACGU AAG:AU++UG UAUAAU+ A  CAAGAUAA+GAAAGGGAG:UC AAAAGA:CUCAAAGG+AAA+ AAAAUG
+    Operon_213 1917 AUACUUGACGAACGUAAAGUAUAGUGUUAUAAUUAAGACAAGAUAAGGAAAGGGAGUUCaAAAAGAACUCAAAGGAAAAUCAAAAUG 2003
+                    *************************************************************************************** PP
+
+>> Operon_907  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (20) !   2.2e-13   88.6   5.0  cm        1       86 []        1917        2003 + .. 1.00    no 0.30
+
+                          v        v                                                                        NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUU ACG+ACGU AAG:AU++UG UAUAAU+ A  CAAGAUAA+GAAAGGGAG:UC AAAAGA:CUCAAAGG+AAA+ AAAAUG
+    Operon_907 1917 AUACUUGACGAACGUAAAGUAUAGUGUUAUAAUUAAGACAAGAUAAGGAAAGGGAGUUCaAAAAGAACUCAAAGGAAAAUCAAAAUG 2003
+                    *************************************************************************************** PP
+
+>> Operon_1382  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (21) !   2.3e-13   88.6   4.3  cm        1       86 []        1918        2003 + .. 1.00    no 0.30
+
+                                                                              v     v                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUUGACG+ACGUCAAG:A++AUGAUA A+UAUAAUCAAGAUAAAGAAAGGGAG::  AAAA ::CUC A GGUAAAA AAAAUG
+   Operon_1382 1918 AUACUUGACGAACGUCAAGUAAAAUGAUAAACUAUAAUCAAGAUAAAGAAAGGGAGAGAgAAAAGCUCUC-AUGGUAAAAUAAAAUG 2003
+                    **********************************************************************.8*************** PP
+
+>> Operon_514  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (22) !   2.9e-13   88.0   4.0  cm        1       86 []        1917        2003 + .. 1.00    no 0.31
+
+                          v        v                                                                        NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUU ACG+ACGU AAG:A ++UG UAUAAU+ A  CAAGAUAA+GAAAGGGAG:UC AAAAGA:CUCAAAGG+AAA+ AAAAUG
+    Operon_514 1917 AUACUUGACGAACGUAAAGUACAGUGUUAUAAUUAAGACAAGAUAAGGAAAGGGAGUUCaAAAAGAACUCAAAGGAAAAUCAAAAUG 2003
+                    *************************************************************************************** PP
+
+>> Operon_1078  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (23) !   4.5e-13   87.0   0.1  cm        1       86 []        1662        1745 + .. 1.00    no 0.35
+
+                           v      v                                        v          v                    NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    +UGCUUG CG+ACG CAAGCA+UAUG UAUA+UAUAAUCAAGAUAA+GAAAGGGA ::C AAAG:: UC   GGUAAA+AAAAAUG
+   Operon_1078 1662 UUGCUUGACGAACGGCAAGCAAUAUGGUAUACUAUAAUCAAGAUAAGGAAAGGGAAAACGAAAGUUCUC--UGGUAAAUAAAAAUG 1745
+                    *********************************************************************..9************** PP
+
+>> Operon_1624  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (24) !   4.5e-13   87.0   0.1  cm        1       86 []        1920        2003 + .. 1.00    no 0.35
+
+                           v      v                                        v          v                    NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    +UGCUUG CG+ACG CAAGCA+UAUG UAUA+UAUAAUCAAGAUAA+GAAAGGGA ::C AAAG:: UC   GGUAAA+AAAAAUG
+   Operon_1624 1920 UUGCUUGACGAACGGCAAGCAAUAUGGUAUACUAUAAUCAAGAUAAGGAAAGGGAAAACGAAAGUUCUC--UGGUAAAUAAAAAUG 2003
+                    *********************************************************************..9************** PP
+
+>> Operon_186  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (25) !   4.6e-13   86.9   3.0  cm        1       86 []        1918        2003 + .. 1.00    no 0.31
+
+                          v        v                                                                        NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUU ACG+ACGU AAG:AU++UG UAUAAU+ A  CA GAUAA+GAAAGGGAG:UC AAAAGA:CUC AAGGUAAAA AAAAUG
+    Operon_186 1918 AUACUUGACGAACGUAAAGUAUAGUGUUAUAAUUAAGACAGGAUAAGGAAAGGGAGUUCaAAAAGAACUC-AAGGUAAAACAAAAUG 2003
+                    **********************************************************************.8*************** PP
+
+>> Operon_861  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (26) !   4.9e-13   86.8   1.1  cm        1       86 []        1919        2003 + .. 0.99    no 0.32
+
+                         v          v                                                                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CU :ACG+ACGU: AG:AU++UGAUAUAAU UAAUCAAGAUAA+GAAAGGGAG:UC AAA GA:CUC   GGUAAAA AAAAUG
+    Operon_861 1919 AUACUUGACGAACGUUUAGUAUAGUGAUAUAAUGUAAUCAAGAUAAGGAAAGGGAGAUCaAAAGGAUCUC--UGGUAAAAGAAAAUG 2003
+                    ***********************************************************99*********..9************** PP
+
+>> Operon_935  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (27) !   4.9e-13   86.8   1.1  cm        1       86 []        1919        2003 + .. 0.99    no 0.32
+
+                         v          v                                                                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CU :ACG+ACGU: AG:AU++UGAUAUAAU UAAUCAAGAUAA+GAAAGGGAG:UC AAA GA:CUC   GGUAAAA AAAAUG
+    Operon_935 1919 AUACUUGACGAACGUUUAGUAUAGUGAUAUAAUGUAAUCAAGAUAAGGAAAGGGAGAUCaAAAGGAUCUC--UGGUAAAAGAAAAUG 2003
+                    ***********************************************************99*********..9************** PP
+
+>> Operon_831  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (28) !     5e-13   86.7   5.1  cm        1       86 []        1917        2003 + .. 1.00    no 0.30
+
+                         v          v                                                                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CU :ACG+ACGU: AG:AU++UGAUAUAAU+ A UCAAGAUAAAGAAAGGGAG:UC AAA GA:CUCAAAGG+AAA AAAAAUG
+    Operon_831 1917 AUACUUGACGAACGUUUAGUAUAGUGAUAUAAUUAAGUCAAGAUAAAGAAAGGGAGAUCaAAAGGAUCUCAAAGGAAAAGAAAAAUG 2003
+                    ************************************************************9************************** PP
+
+>> Operon_219  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (29) !   5.6e-13   86.5   0.0  cm        1       86 []        1920        2003 + .. 0.98    no 0.37
+
+                     v                  v                                                                  NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A ::UUGAC+UACGUCAA:: +UAUG UAUA+UAUAAUCAAGAUAAAG AAGGG::G:: AAA::C::C  AGGUAAA AAAAAUG
+    Operon_219 1920 AGUGUUGACAUACGUCAACGGAUAUGCUAUACUAUAAUCAAGAUAAAGGAAGGGCCGAU-AAAAUCGGC-UAGGUAAACAAAAAUG 2003
+                    ***********************************************************.8889*****.79************** PP
+
+>> Operon_1581  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (30) !   5.9e-13   86.3   0.0  cm        1       86 []        1632        1716 + .. 1.00    no 0.34
+
+                     vv                vv                                                                  NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A  CUUGACGU CGUCAAG  ++AUGAUAUA+UAUAAUCAAGAUAAAGAAAGGG G::CAA  G::C C A GGUAAAA AAAAUG
+   Operon_1581 1632 ACACUUGACGUUCGUCAAGCAAAAUGAUAUACUAUAAUCAAGAUAAAGAAAGGGGGAACAAGUGUUCUC-ACGGUAAAAUAAAAUG 1716
+                    *********************************************************************.89************** PP
+
+>> Operon_1091  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (31) !     1e-12   85.0   0.8  cm        1       86 []         764         848 + .. 1.00    no 0.33
+
+                          vv    vv                                                                         NC
+                   :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86 
+                    U:CUUG  GUAC  CAAG:AU++UGAUAUAAU+ AAUCAAGAUAAAGAAAGGGAG:UC A AAGA:CUC  AGGUAAAA AAAAUG
+   Operon_1091 764 GUACUUGACGUACAGCAAGUAUAGUGAUAUAAUUCAAUCAAGAUAAAGAAAGGGAGAUCaAGAAGAUCUC--AGGUAAAAGAAAAUG 848
+                   ***********************************************************999********..9************** PP
+
+>> Operon_1791  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (32) !     1e-12   85.0   0.8  cm        1       86 []        1192        1276 + .. 1.00    no 0.33
+
+                           vv    vv                                                                         NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                     U:CUUG  GUAC  CAAG:AU++UGAUAUAAU+ AAUCAAGAUAAAGAAAGGGAG:UC A AAGA:CUC  AGGUAAAA AAAAUG
+   Operon_1791 1192 GUACUUGACGUACAGCAAGUAUAGUGAUAUAAUUCAAUCAAGAUAAAGAAAGGGAGAUCaAGAAGAUCUC--AGGUAAAAGAAAAUG 1276
+                    ***********************************************************999********..9************** PP
+
+>> Operon_204  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (33) !   1.1e-12   84.9   0.8  cm        1       86 []        1134        1218 + .. 1.00    no 0.32
+
+                           vv    vv                                                                         NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                     U:CUUG  GUAC  CAAG:AU++UGAUAUAAU+ AAUCAAGAUAAAGAAAGGGAG:UC A AAGA:CUC  AGGUAAAA AAAAUG
+    Operon_204 1134 GUACUUGACGUACAGCAAGUAUAGUGAUAUAAUUCAAUCAAGAUAAAGAAAGGGAGAUCaAUAAGAUCUC--AGGUAAAAGAAAAUG 1218
+                    ***********************************************************999********..9************** PP
+
+>> Operon_1977  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (34) !   1.1e-12   84.9   0.8  cm        1       86 []         678         762 + .. 1.00    no 0.32
+
+                          vv    vv                                                                         NC
+                   :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86 
+                    U:CUUG  GUAC  CAAG:AU++UGAUAUAAU+ AAUCAAGAUAAAGAAAGGGAG:UC A AAGA:CUC  AGGUAAAA AAAAUG
+   Operon_1977 678 GUACUUGACGUACAGCAAGUAUAGUGAUAUAAUUCAAUCAAGAUAAAGAAAGGGAGAUCaAUAAGAUCUC--AGGUAAAAGAAAAUG 762
+                   ***********************************************************999********..9************** PP
+
+>> Operon_822  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (35) !   1.1e-12   84.9   0.3  cm        1       86 []        1926        2009 + .. 0.99    no 0.35
+
+                            v    v                                                                         NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUUGA G+AC UCAAG:A+UAUGAUAUAAUAUAAUCAAGAUAAAG AAGGG::G:: AA ::C::C   GGUAAA+ AAAAUG
+    Operon_822 1926 AUACUUGACGAACAUCAAGUAAUAUGAUAUAAUAUAAUCAAGAUAAAGGAAGGGCCGAA-AAGUUCGGC-GGGGUAAAUGAAAAUG 2009
+                    **********************************************************9.999******.89************** PP
+
+>> Operon_1542  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (36) !   1.1e-12   84.9   3.6  cm        1       86 []        1920        2003 + .. 0.99    no 0.29
+
+                          v        v                                                                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUU ACG+ACGU AAG:AU++U  UAUA+UAUAAUCAAGAUAA+GAAAGGGAG::: AAA:::CUC AAGGUAAAA AAAAUG
+   Operon_1542 1920 AUACUUGACGAACGUAAAGUAUAGUAGUAUACUAUAAUCAAGAUAAGGAAAGGGAGAAU-AAAGUUCUC-AAGGUAAAAUAAAAUG 2003
+                    ***********************************************************.8889*****.8*************** PP
+
+>> Operon_2070  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (37) !   1.3e-12   84.5   0.0  cm        1       86 []         959        1042 + .. 0.90    no 0.36
+
+                                                                                                           NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:::UUGAC+UACGUCAA:::+UAUG UAUA+UAUAAUCAAGAUAAA  AA GG::G:: AAA::C::C  AGGUAAA AAAAAUG
+   Operon_2070  959 AUCGUUGACAUACGUCAACGGAUAUGCUAUACUAUAAUCAAGAUAAAAGAAAGGCCGAU-AAAAUCGGC-GAGGUAAACAAAAAUG 1042
+                    *********************************************55555556777777.666777777.9*************** PP
+
+>> Operon_1330  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (38) !   1.4e-12   84.4   0.1  cm        1       86 []        1919        2003 + .. 0.98    no 0.36
+
+                     v                  v                                                                  NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A ::UUGAC+UACGUCAA:: +UA G UAUA+UAUAAUCAAGAUAAAG AAGGG::G:: AAA::C::CAA G +AAA AAAAAUG
+   Operon_1330 1919 AGUGUUGACAUACGUCAACAGAUACGCUAUACUAUAAUCAAGAUAAAGGAAGGGCCGAU-AAAAUCGGCAAGGUAAAACAAAAAUG 2003
+                    ***********************************************************.8889*****9999999********** PP
+
+>> Operon_154  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (39) !   1.5e-12   84.1   0.3  cm        4       86 ~]           1          84 + ~. 1.00    5' 0.35
+
+                                       ??                                                                   NC
+                  ~~~~~<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001  1 <[3]*cuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86
+                       :UUGAC+UACGUCAA:   U+UG UA AAUAUA UCAAGAUAAAG AAGGGAG:UC AAAAGA:CUCAAAGG+AAAA AAAAUG
+    Operon_154  1 <[0]*GUUGACAUACGUCAACACCUGUGCUACAAUAUAGUCAAGAUAAAGGAAGGGAGUUCaAAAAGAACUCAAAGGAAAAAUAAAAUG 84
+                  .....************************************************************************************ PP
+
+>> Operon_1644  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (40) !     2e-12   83.5   1.7  cm        1       86 []        1918        2003 + .. 1.00    no 0.30
+
+                         v          v                                                                        NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------.<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGG.Gagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CU :ACG+ACGU: AG:AU++UGAUAUAAU UAAUCAAGAUAA+GAAAGG GAG:UC AAAAGA:CUC  AGGUAAA+AAAAAUG
+   Operon_1644 1918 AUACUUGACGAACGUUUAGUAUAGUGAUAUAAUGUAAUCAAGAUAAGGAAAGGuGAGAUCgAAAAGAUCUC--AGGUAAAUAAAAAUG 2003
+                    ***********************************************************************..9************** PP
+
+>> Operon_577  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (41) !   2.7e-12   82.7   7.5  cm        1       86 []        1917        2003 + .. 1.00    no 0.29
+
+                          v        v                                                                        NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUU ACG+ACGU AAG:AU++UG UAUAAU+ A   AAGAUAA+GAAAGGGAG:UC AAAAGA:CUCAAAGG+AAA+ AAAAUG
+    Operon_577 1917 AUACUUGACGAACGUAAAGUAUAGUGUUAUAAUUAAGAAAAGAUAAGGAAAGGGAGUUCaAAAAGAACUCAAAGGAAAAUCAAAAUG 2003
+                    *************************************************************************************** PP
+
+>> Operon_1473  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (42) !   2.9e-12   82.6   5.3  cm        1       86 []        1916        2003 + .. 0.97    no 0.27
+
+                         v          v                                                                        NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>:::.:::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaa.GGuAAAaaAAAAUG 86  
+                    AU:CU :ACG+ACGU: AG:AU++UGAUAUAAU+UAAUCAAGAUAAAGAAAGGGAG:UC AAAAGA:CUCAAA GG+AA  AAAAAUG
+   Operon_1473 1916 AUACUUGACGAACGUUUAGUAUAGUGAUAUAAUUUAAUCAAGAUAAAGAAAGGGAGUUCaAAAAGAACUCAAAuGGAAAUGAAAAAUG 2003
+                    **********************************************************************876599999999****** PP
+
+>> Operon_470  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (43) !     4e-12   81.8   0.5  cm        1       86 []        1919        2003 + .. 0.99    no 0.32
+
+                          vv      vv                                                                        NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------.<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGG.GaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUU  CG+ACG  AAG:AUUAUGAUAUA+UAUAAUCAAGAUAA+GAAAGG GAG::CAAAAG::CUC   GGU AAA AAAAUG
+    Operon_470 1919 AUACUUGACGAACGCAAAGUAUUAUGAUAUACUAUAAUCAAGAUAAGGAAAGGaGAGAACAAAAGUUCUC--UGGUGAAACAAAAUG 2003
+                    ****************************************************99****************..99************* PP
+
+>> Operon_1027  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (44) !   5.5e-12   81.0   2.0  cm        1       86 []        1918        2003 + .. 0.99    no 0.31
+
+                      v    v      v    v                                                                    NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU CUUG :G+AC: CAAG A+UAUG UAUA+UAUAAUCAAGAUAA+G AAG GAG:UC AAAAGA:CUC AAGGU AAA AAAAUG
+   Operon_1027 1918 AUACUUGAUGAACGACAAGCAAUAUGGUAUACUAUAAUCAAGAUAAGGGAAGAGAGAUCaAAAAGAUCUC-AAGGUGAAAUAAAAUG 2003
+                    **********************************************************************.89************** PP
+
+>> Operon_197  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (45) !   1.2e-11   79.2   8.7  cm        1       86 []        1916        2003 + .. 0.99    no 0.30
+
+                          vv      vv                                                                         NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<..____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc..AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUU  CG+ACG  AAG:AU++UG UAUAAU+ A UCAAGAUAAAGAAA GGAG:UC  AAAAGA:CUCAAAGG+AAA AAAAAUG
+    Operon_197 1916 AUACUUGACGAACGGAAAGUAUAGUGCUAUAAUUAAGUCAAGAUAAAGAAAAGGAGAUCaaAAAAGAUCUCAAAGGAAAAGAAAAAUG 2003
+                    ***********************************************************999999*********************** PP
+
+>> Operon_1672  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (46) !   1.4e-11   78.9   0.1  cm        1       86 []        1191        1275 + .. 1.00    no 0.35
+
+                           vv    vv                                                                         NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUUG  GUAC  CAAG:AU +UGAUAUAAU+ AA CAAGAUAAAGAAAGGGAG:UC A AAGA:CUC  AGGUAA A  AAAUG
+   Operon_1672 1191 AUACUUGACGUACAGCAAGUAUGGUGAUAUAAUUCAACCAAGAUAAAGAAAGGGAGAUCaAGAAGAUCUC--AGGUAAGAUGAAAUG 1275
+                    ***********************************************************999********..9************** PP
+
+>> Operon_722  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (47) !     2e-11   77.9   0.0  cm        1       86 []        1919        2003 + .. 0.97    no 0.39
+
+                                                                                                            NC
+                    :<<<<<<<<____>>>>>>>>------------------------.--------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUA.AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:::UUGAC+UACGUCAA:::+UAUG UAUA+UAUAAUCAAGA A  AG AAGGG::G:: AAA::C::C    GUAAA AAAAAUG
+    Operon_722 1919 AUCGUUGACAUACGUCAACGGAUAUGCUAUACUAUAAUCAAGAAAuGAGGAAGGGCCGAA-AAAUUCGGC-GGAGUAAACAAAAAUG 2003
+                    ***********************************************************9.888******.56677*********** PP
+
+>> Operon_890  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (48) !     2e-11   77.9   0.0  cm        1       86 []        1919        2003 + .. 0.97    no 0.39
+
+                                                                                                            NC
+                    :<<<<<<<<____>>>>>>>>------------------------.--------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUA.AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:::UUGAC+UACGUCAA:::+UAUG UAUA+UAUAAUCAAGA A  AG AAGGG::G:: AAA::C::C    GUAAA AAAAAUG
+    Operon_890 1919 AUCGUUGACAUACGUCAACGGAUAUGCUAUACUAUAAUCAAGAAAuGAGGAAGGGCCGAA-AAAUUCGGC-GGAGUAAACAAAAAUG 2003
+                    ***********************************************************9.888******.56677*********** PP
+
+>> Operon_1531  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (49) !   6.7e-11   75.1   0.1  cm        1       86 []        1920        2003 + .. 0.97    no 0.35
+
+                      v                v                                      v    v                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A: :UUGA:+UAC:UCAA: :+UAUG U UA+UAUAAU AAGAUAAAG AAGGG::G:  AAA :C::C AAGGUAAA AAAAAUG
+   Operon_1531 1920 AUCGUUGAUAUACGUCAACAGAUAUGCUUUACUAUAAUAAAGAUAAAGGAAGGGCCGAG-AAAAUCGGC-AAGGUAAACAAAAAUG 2003
+                    **********************************************************9.55569****.8*************** PP
+
+>> Operon_37  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (50) !   1.8e-10   72.7   0.1  cm        1       86 []        1936        2003 + .. 0.99    no 0.31
+
+                                                                                                           NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUUGACG+ACGUCAAG:AU++UGAUAUA+UAUAAUCAAGAUAA+GAAA                    AGG+AA  AAAAAUG
+     Operon_37 1936 AUACUUGACGAACGUCAAGUAUAGUGAUAUACUAUAAUCAAGAUAAGGAAA------------------CGAGGAAAUCAAAAAUG 2003
+                    *************************************************99..................78*************** PP
+
+>> Operon_50  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (51) !   2.4e-10   72.1   0.1  cm        1       86 []        1936        2003 + .. 0.99    no 0.29
+
+                                                                                                           NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUUGACGUACGUCAAG:AUU UGAUAUA+UAUAAUCAAGAUAA+GAAA                    AGG+AA  AAAAAUG
+     Operon_50 1936 AUACUUGACGUACGUCAAGUAUUUUGAUAUACUAUAAUCAAGAUAAGGAAA------------------CGAGGAAAUCAAAAAUG 2003
+                    *************************************************99..................78*************** PP
+
+>> Operon_136  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (52) !   2.6e-10   71.8   0.6  cm        1       86 []        1935        2003 + .. 0.96    no 0.30
+
+                                                                                                           NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUUGACG+ACGUCAAG:A+++UGAUAUA+UAUAAUCAAGAUAAAG AA           A        AGG+AA  AAAAAUG
+    Operon_136 1935 AUACUUGACGAACGUCAAGUAAAGUGAUAUACUAUAAUCAAGAUAAAGGAA-----------A------CGAGGAAAUCAAAAAUG 2003
+                    *********************************************999865...........3......79*************** PP
+
+>> Operon_961  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (53) !   3.1e-10   71.4   2.3  cm        1       86 []        1631        1715 + .. 0.99    no 0.29
+
+                         v  v    v  v                                     v             v                   NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CU :A G+AC U: AG:AU++UGAUAU AU+UAAUCAAGAUAAAGAAA GG G:UC AAA GA:C C   GGUAAA AAAAAUG
+    Operon_961 1631 AUACUUGACGAACAUUUAGUAUAGUGAUAUGAUUUAAUCAAGAUAAAGAAAAGGAGAUCaAAACGAUCAC--GGGUAAAGAAAAAUG 1715
+                    ************************************************************9*********..89************* PP
+
+>> Operon_1497  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (54) !   4.2e-10   70.7   0.1  cm        1       86 []        1936        2003 + .. 0.99    no 0.32
+
+                                                                                                           NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU CUUGACG+ACGUCAAG AU++UGAUAUA+UAUAAUCAAGAUAA+GAAA                    AGG+AA  AAAAAUG
+   Operon_1497 1936 AUGCUUGACGAACGUCAAGUAUAGUGAUAUACUAUAAUCAAGAUAAGGAAA------------------CGAGGAAAUCAAAAAUG 2003
+                    *************************************************99..................78*************** PP
+
+>> Operon_745  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (55) !   1.3e-09   68.0   0.1  cm        1       86 []        1924        2003 + .. 0.98    no 0.36
+
+                     v                  v                                                                   NC
+                    :<<<<<<<<____>>>>>>>>------------------------.--------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUA.AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + G:::G:CG+  G:C:::C U+AU  UAUAAUAUA      AUA A+GAAAGGGAG:UCAAAAGA:CUCAAAGG+AAAA AAAAUG
+    Operon_745 1924 UAGAGGGGCGAU-GCCCCUCCUAAU-CUAUAAUAUA-----AAUAuAGGAAAGGGAGUUCAAAAGAACUCAAAGGAAAAACAAAAUG 2003
+                    **********99.************.*********9.....788889**************************************** PP
+
+>> Operon_909  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (56) !   1.3e-09   68.0   0.1  cm        1       86 []        1924        2003 + .. 0.98    no 0.36
+
+                     v                  v                                                                   NC
+                    :<<<<<<<<____>>>>>>>>------------------------.--------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUA.AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + G:::G:CG+  G:C:::C U+AU  UAUAAUAUA      AUA A+GAAAGGGAG:UCAAAAGA:CUCAAAGG+AAAA AAAAUG
+    Operon_909 1924 UAGAGGGGCGAU-GCCCCUCCUAAU-CUAUAAUAUA-----AAUAuAGGAAAGGGAGUUCAAAAGAACUCAAAGGAAAAACAAAAUG 2003
+                    **********99.************.*********9.....788889**************************************** PP
+
+>> Operon_171  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (57) !   1.3e-09   68.0   0.0  cm        1       86 []        1937        2003 + .. 0.96    no 0.31
+
+                                                                                                           NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:::UUGAC+UACGUCAA:::+U+UG UAUA+UAUAAUCAAGAUAAAGAAAG                   AGG AAA+AAAAAUG
+    Operon_171 1937 AUUGUUGACAUACGUCAACGGAUGUGCUAUACUAUAAUCAAGAUAAAGAAAG------------------CAGG-AAAUAAAAAUG 2003
+                    **************************************************96..................4677.9999******* PP
+
+>> Operon_986  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (58) !   1.3e-09   68.0   0.0  cm        1       86 []        1937        2003 + .. 0.96    no 0.31
+
+                                                                                                           NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:::UUGAC+UACGUCAA:::+U+UG UAUA+UAUAAUCAAGAUAAAGAAAG                   AGG AAA+AAAAAUG
+    Operon_986 1937 AUUGUUGACAUACGUCAACGGAUGUGCUAUACUAUAAUCAAGAUAAAGAAAG------------------CAGG-AAAUAAAAAUG 2003
+                    **************************************************96..................4677.9999******* PP
+
+>> Operon_1030  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (59) !   2.1e-09   66.9   0.9  cm        1       86 []        1935        2003 + .. 0.96    no 0.29
+
+                      v   v        v   v                                                                   NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU CUU ACG+ACGU AAG AUUAUGAUAUA+U UAAUCAAGAUAAAG AA           A      A AGG+AA  AAAAAUG
+   Operon_1030 1935 AUACUUGACGAACGUAAAGCAUUAUGAUAUACUGUAAUCAAGAUAAAGGAA-----------A------AGAGGAAAUCAAAAAUG 2003
+                    *********************************************999965...........3......68*************** PP
+
+>> Operon_1900  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (60) !   2.4e-09   66.5   0.0  cm        1       86 []        1936        2003 + .. 0.99    no 0.35
+
+                      v                v                                                                   NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU CUUGACG+ CGUCAAG AU++UG UAUA+UAUAAUCAAGAUAA+GAAA                    AGG+AA  AAAAAUG
+   Operon_1900 1936 AUACUUGACGAGCGUCAAGCAUAGUGGUAUACUAUAAUCAAGAUAAGGAAA------------------CGAGGAAAUCAAAAAUG 2003
+                    *************************************************99..................78*************** PP
+
+>> Operon_1927  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (61) !   3.7e-09   65.6   6.8  cm        1       86 []        1936        2003 + .. 0.98    no 0.26
+
+                          v        v                                                                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUU ACG+ACGU AAG:AU+AUGAUAUAAU UAAUCAAGAUAAAG AAG                  AAGG+AAA AAAAAUG
+   Operon_1927 1936 AUACUUGACGAACGUAAAGUAUAAUGAUAUAAUGUAAUCAAGAUAAAGGAAG------------------AAGGAAAAGAAAAAUG 2003
+                    *************************************************996..................79************** PP
+
+>> Operon_1571  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (62) !     4e-09   65.4   1.2  cm        1       86 []        1937        2003 + .. 0.96    no 0.30
+
+                          v        v                                                                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                     U:CUU ACG+ACGU AAG:AU++UGAUAUA+U UAAUCAAGAUAAAG AAG                  AAGG AAA+AAAAAUG
+   Operon_1571 1937 GUACUUGACGAACGUAAAGUAUAGUGAUAUACUGUAAUCAAGAUAAAGGAAG------------------AAGG-AAAUAAAAAUG 2003
+                    *************************************************996..................5677.9999******* PP
+
+>> Operon_1078  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (63) !   4.4e-09   65.1   1.1  cm        1       86 []        1299        1366 + .. 0.98    no 0.29
+
+                          v        v                                                                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                     U:CUU ACGUACGU AAG:AU++UGAUAUAAU+ A UCAAGAUAAAG AA                  A AGG+AA  AAAAAUG
+   Operon_1078 1299 GUACUUGACGUACGUAAAGUAUAGUGAUAUAAUUAAGUCAAGAUAAAGGAA------------------AGAGGAAAUCAAAAAUG 1366
+                    *********************************************999988..................68*************** PP
+
+>> Operon_1624  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (64) !   4.4e-09   65.1   1.1  cm        1       86 []        1557        1624 + .. 0.98    no 0.29
+
+                          v        v                                                                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                     U:CUU ACGUACGU AAG:AU++UGAUAUAAU+ A UCAAGAUAAAG AA                  A AGG+AA  AAAAAUG
+   Operon_1624 1557 GUACUUGACGUACGUAAAGUAUAGUGAUAUAAUUAAGUCAAGAUAAAGGAA------------------AGAGGAAAUCAAAAAUG 1624
+                    *********************************************999988..................68*************** PP
+
+>> Operon_1406  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (65) !   4.9e-09   64.9   1.1  cm        1       86 []        1936        2003 + .. 0.94    no 0.28
+
+                          v        v                                                                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUU ACGUACGU AAG:AU+AUG UAUAAU+ A UCAAGAUAAAG AA           A      A AGG AAA+ AAAAUG
+   Operon_1406 1936 AUACUUGACGUACGUAAAGUAUAAUGCUAUAAUUAAGUCAAGAUAAAGGAA-----------A------AGAGG-AAAUCAAAAUG 2003
+                    *********************************************999976...........2......46777.9999******* PP
+
+>> Operon_1791  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (66) !   5.1e-09   64.8   0.3  cm        1       86 []        1938        2023 + .. 0.99    no 0.33
+
+                                                                         v  v v    v v  v                  NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    +UGCUUG:: UAC::CAAGCA+UAU  UAUA+U UAA CAAGAUAAAGAAAG  :: :  AA  : :: +A GG+AAAA  AAAU 
+   Operon_1791 1938 UUGCUUGCUUUACAGCAAGCAAUAUAGUAUACUGUAACCAAGAUAAAGAAAGAGGCAAAUAAGAUGGCAUACGGAAAAAGUAAAUA 2023
+                    *********************************************************99999999********************* PP
+
+>> Operon_151  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (67) !     8e-09   63.7   1.1  cm        1       86 []        1440        1506 + .. 0.96    no 0.28
+
+                          v        v                                                                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:CUU ACG+ACGU AAG:AU+AUG UAUAAU+ A UCAAGAUAAAG AA                  A AGG AAA+ AAAAUG
+    Operon_151 1440 AUACUUGACGAACGUAAAGUAUAAUGCUAUAAUUAAGUCAAGAUAAAGGAA------------------AGAGG-AAAUCAAAAUG 1506
+                    *********************************************999987..................56888.9999******* PP
+
+>> Operon_1091  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (68) !   1.1e-08   63.0   1.2  cm        1       86 []        1510        1596 + .. 0.90    no 0.32
+
+                                                                         v  v v     v v  v                  NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    +UGCUUG::GUA ::CAAGCA+UAU  UAUA+U UAA CAAGAUAAAGAAAG  :     AAAA    : +A GG+AAAA  AAAU 
+   Operon_1091 1510 UUGCUUGCUGUAAAGCAAGCAAUAUAGUAUACUGUAACCAAGAUAAAGAAAGAGGUAGAcAAAAAUGGCAUACGGAAAAAGUAAAUA 1596
+                    **************************************************9876666655555555555679*************** PP
+
+>> Operon_273  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (69) !   2.6e-08   60.9   0.9  cm        1       86 []         330         398 + .. 0.96    no 0.30
+
+                         vv      vv                                                                       NC
+                   :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86 
+                    U:CUU  CG+ACG  AAG:AU++UG UAUAAU+ A UCAAGAUAAAG AA           A      A AGG+AA  AAAAAUG
+    Operon_273 330 GUACUUGACGAACGCAAAGUAUAGUGUUAUAAUUAAGUCAAGAUAAAGGAA-----------A------AGAGGAAAUCAAAAAUG 398
+                   *********************************************999965...........3......68*************** PP
+
+>> Operon_1051  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (70) !   3.5e-08   60.2   1.0  cm        1       86 []        1459        1526 + .. 0.94    no 0.31
+
+                      v   v        v   v                                                                   NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                     U CUU ACG+ACGU AAG AU++UGAUAUAAU+ A UCAAGAUAAAG AA           A      A AGG AAA+ AAAAUG
+   Operon_1051 1459 GUACUUGACGAACGUAAAGCAUAGUGAUAUAAUUAAGUCAAGAUAAAGGAA-----------A------AGAGG-AAAUCAAAAUG 1526
+                    *********************************************999976...........2......46777.9999******* PP
+
+>> Operon_1672  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (71) !   5.3e-08   59.2   1.9  cm        1       86 []        1937        2023 + .. 0.90    no 0.31
+
+                                                                         v  v v     v v  v                  NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    +UGCUU:::GUA :::AAGCA+UAU  UAUA+U UAA CAAGAUAAAGAAAG  :     AAAA    : +A GG+AAAA  AAAU 
+   Operon_1672 1937 UUGCUUGCUGUAAAGUAAGCAAUAUAGUAUACUGUAACCAAGAUAAAGAAAGAGGUAGAcAAAAAUGGCAUACGGAAAAAGUAAAUA 2023
+                    **************************************************9876666655555555555679*************** PP
+
+>> Operon_204  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (72) !   5.8e-08   59.0   3.2  cm        1       86 []        1880        1965 + .. 0.96    no 0.29
+
+                      v                v                                 v  v v    v v  v                  NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    +U CUUG::GUA ::CAAG A+UAU  UAUA+U UAA CAAGAUAAAGAAAG  :  :  AAA :  : +A GG+AAAA  AAAU 
+    Operon_204 1880 UUACUUGCUGUAAAGCAAGCAAUAUAGUAUACUGUAACCAAGAUAAAGAAAGAGGUAAAUAAAAUGGCAUACGGAAAAAGUAAAUA 1965
+                    ****************************************************999999988888888888**************** PP
+
+>> Operon_1977  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (73) !   5.8e-08   59.0   3.2  cm        1       86 []        1424        1509 + .. 0.96    no 0.29
+
+                      v                v                                 v  v v    v v  v                  NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    +U CUUG::GUA ::CAAG A+UAU  UAUA+U UAA CAAGAUAAAGAAAG  :  :  AAA :  : +A GG+AAAA  AAAU 
+   Operon_1977 1424 UUACUUGCUGUAAAGCAAGCAAUAUAGUAUACUGUAACCAAGAUAAAGAAAGAGGUAAAUAAAAUGGCAUACGGAAAAAGUAAAUA 1509
+                    ****************************************************999999988888888888**************** PP
+
+>> Operon_849  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (74) !   7.4e-08   58.4   0.0  cm        1       86 []        1930        2003 + .. 0.96    no 0.39
+
+                     v                  v                                                                   NC
+                    :<<<<<<<<____>>>>>>>>------------------------.--------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUA.AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + G:::G:CG+  G:C:::C U+AU  UAU            A A AAGAAAGGGAG:UCAAAAGA:CUCAAAGG+AA  AAAAAUG
+    Operon_849 1930 UAGAGGGGCGAU-GCCCCUCCUAAU-CUAU-----------AACAuAAGAAAGGGAGUUCAAAAGAACUCAAAGGAAAUCAAAAAUG 2003
+                    **********99.************.****...........66666799************************************** PP
+
+>> Operon_609  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (75) !   1.2e-07   57.2   0.0  cm        1       86 []        1932        2003 + .. 0.94    no 0.40
+
+                                                                                                            NC
+                    :<<<<<<<<____>>>>>>>>------------------------.--------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUA.AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    +:G:::G:CG+  G:C:::C:U+AU   AUAAU           A A+GAAAGGGAG:UCAAAAGA:CUC  AGGUAAA+AAAAAUG
+    Operon_609 1932 UAGAGGGGCGAC-GCCCCUCUUAAU-CCAUAAU-----------AuAGGAAAGGGAGUUCAAAAGAACUC--AGGUAAAUAAAAAUG 2003
+                    *********987.************.9999555...........55689*********************..9************** PP
+
+>> Operon_693  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (76) !   1.8e-07   56.3   0.0  cm        1       86 []        1930        2003 + .. 0.96    no 0.41
+
+                     v                  v                                                                  NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + G:::G:CG+  G:C:::C U+AU  UAUAA  U          AAGAAAGGGAG:UCAAAAGA:CUCAAAGG+AA  AAAAAUG
+    Operon_693 1930 UAGAGGGGCGAU-GCCCCUCCUAAU-CUAUAACGU----------AAGAAAGGGAGUUCAAAAGAACUCAAAGGAAAUCAAAAAUG 2003
+                    **********99.************.****66665..........589************************************** PP
+
+>> Operon_1531  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (77) !   3.3e-07   54.9   0.2  cm        1       86 []        1089        1169 + .. 0.83    no 0.30
+
+                                                                          v  v          v  v                   NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____...>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAA...gaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:::UUGAC+UACGUCAA:::U AUGAUAUAAUAUA UCA        AAAGG: G: : AA A   : :C :  A G+AA AAAAAA G
+   Operon_1531 1089 AGUGUUGACAUACGUCAACACUCAUGAUAUAAUAUAGUCAG-------AAAGGUUGAUAgAACAgcuUUUCUA--AAGAAAUAAAAAAAG 1169
+                    ****************************************8.......7888755555543322343556655..7789*********** PP
+
+>> Operon_497  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (78) !   3.8e-07   54.5   0.0  cm        1       86 []        1931        2003 + .. 0.94    no 0.45
+
+                     v                  v                                                                   NC
+                    :<<<<<<<<____>>>>>>>>------------------------.--------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUA.AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + G:::G:CGU  G:C:::C U+AU   AUAAU           A A+GAAAGGGAG:UCAAAAGA:CUC AAGGUAAA  AAAAUG
+    Operon_497 1931 UAGAGGGGCGUC-GCCCCUCCUAAU-CCAUAAU-----------AuAGGAAAGGGAGUUCAAAAGAGCUC-AAGGUAAAGCAAAAUG 2003
+                    **********99.************.9999555...........55689*********************.8*************** PP
+
+>> Operon_501  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (79) !   3.8e-07   54.5   0.0  cm        1       86 []        1931        2003 + .. 0.94    no 0.45
+
+                     v                  v                                                                   NC
+                    :<<<<<<<<____>>>>>>>>------------------------.--------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUA.AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + G:::G:CGU  G:C:::C U+AU   AUAAU           A A+GAAAGGGAG:UCAAAAGA:CUC AAGGUAAA  AAAAUG
+    Operon_501 1931 UAGAGGGGCGUC-GCCCCUCCUAAU-CCAUAAU-----------AuAGGAAAGGGAGUUCAAAAGAGCUC-AAGGUAAAGCAAAAUG 2003
+                    **********99.************.9999555...........55689*********************.8*************** PP
+
+>> Operon_651  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (80) !   3.8e-07   54.5   0.0  cm        1       86 []        1931        2003 + .. 0.94    no 0.45
+
+                     v                  v                                                                   NC
+                    :<<<<<<<<____>>>>>>>>------------------------.--------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUA.AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + G:::G:CGU  G:C:::C U+AU   AUAAU           A A+GAAAGGGAG:UCAAAAGA:CUC AAGGUAAA  AAAAUG
+    Operon_651 1931 UAGAGGGGCGUC-GCCCCUCCUAAU-CCAUAAU-----------AuAGGAAAGGGAGUUCAAAAGAGCUC-AAGGUAAAGCAAAAUG 2003
+                    **********99.************.9999555...........55689*********************.8*************** PP
+
+>> Operon_689  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (81) !   3.8e-07   54.5   0.0  cm        1       86 []        1475        1547 + .. 0.94    no 0.45
+
+                     v                  v                                                                   NC
+                    :<<<<<<<<____>>>>>>>>------------------------.--------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUA.AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + G:::G:CGU  G:C:::C U+AU   AUAAU           A A+GAAAGGGAG:UCAAAAGA:CUC AAGGUAAA  AAAAUG
+    Operon_689 1475 UAGAGGGGCGUC-GCCCCUCCUAAU-CCAUAAU-----------AuAGGAAAGGGAGUUCAAAAGAGCUC-AAGGUAAAGCAAAAUG 1547
+                    **********99.************.9999555...........55689*********************.8*************** PP
+
+>> Operon_237  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (82) !   8.2e-07   52.7   0.0  cm        1       86 []        1930        2003 + .. 0.96    no 0.39
+
+                     v                  v                                     v    v                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + G:::G:CG+  G:C:::C U+AU  UAUAA  U          AAGAAAGGGAG:U AAAA A:CUCAAAGG+AA  AAAAAUG
+    Operon_237 1930 UAGAGGGGCGAU-GCCCCUCCUAAU-CUAUAACGU----------AAGAAAGGGAGUUCAAAAAAACUCAAAGGAAAUCAAAAAUG 2003
+                    **********99.************.****66665..........589************************************** PP
+
+>> Operon_628  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (83) !   8.2e-07   52.7   0.0  cm        1       86 []        1930        2003 + .. 0.96    no 0.39
+
+                     v                  v                                     v    v                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + G:::G:CG+  G:C:::C U+AU  UAUAA  U          AAGAAAGGGAG:U AAAA A:CUCAAAGG+AA  AAAAAUG
+    Operon_628 1930 UAGAGGGGCGAU-GCCCCUCCUAAU-CUAUAACGU----------AAGAAAGGGAGUUCAAAAAAACUCAAAGGAAAUCAAAAAUG 2003
+                    **********99.************.****66665..........589************************************** PP
+
+>> Operon_1917  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (84) !   8.2e-07   52.7   0.0  cm        1       86 []        1930        2003 + .. 0.96    no 0.39
+
+                     v                  v                                     v    v                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + G:::G:CG+  G:C:::C U+AU  UAUAA  U          AAGAAAGGGAG:U AAAA A:CUCAAAGG+AA  AAAAAUG
+   Operon_1917 1930 UAGAGGGGCGAU-GCCCCUCCUAAU-CUAUAACGU----------AAGAAAGGGAGUUCAAAAAAACUCAAAGGAAAUCAAAAAUG 2003
+                    **********99.************.****66665..........589************************************** PP
+
+>> Operon_522  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (85) !   8.4e-07   52.7   0.0  cm        1       86 []        1368        1448 + .. 0.83    no 0.32
+
+                                                                          v  v          v  v                   NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____...>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAA...gaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:::UUGAC+UACGUCAA::: U+UG UAUAAUAUA UCA        AAAGG: G: : AA A   : :C :  A G+AA AAAAAA G
+    Operon_522 1368 AGUGUUGACAUACGUCAACACCUGUGCUAUAAUAUACUCAG-------AAAGGUUGAUAgAACAgcuUUUCUA--AAGAAAUAAAAAAAG 1448
+                    ****************************************8.......7888755555543322343556655..7789*********** PP
+
+>> Operon_520  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (86) !   1.1e-06   52.0   0.0  cm        1       86 []        1931        2003 + .. 0.94    no 0.44
+
+                     v                  v                                                                   NC
+                    :<<<<<<<<____>>>>>>>>------------------------.--------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUA.AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + G:::G:C+   G:C:::C U+AU   AUAAU           A A+GAAAGGGAG:UCAAA GA:CUC AAGGUAAA  AAAAUG
+    Operon_520 1931 UAGAGGGGCAGU-GCCCCUCCUAAU-CCAUAAU-----------AuAGGAAAGGGAGUUCAAAGGAACUC-AAGGUAAAGCAAAAUG 2003
+                    *********999.************.9999555...........55689*********************.8*************** PP
+
+>> Operon_171  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (87) !   1.3e-06   51.7   0.1  cm        1       86 []        1109        1187 + .. 0.83    no 0.30
+
+                                                                          v  v          v  v                   NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____...>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAA...gaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:::UUGAC+UACGUCAA:::+U+UGAUAUAAUAUA UCA        AAAGG: G: : AA A   : :C :     +AAA+AAAAA G
+    Operon_171 1109 AGUGUUGACAUACGUCAACACAUGUGAUAUAAUAUAGUCAG-------AAAGGUUGAUAgAACAgcuUUUCUA----CAAAAUAAAAAAG 1187
+                    ****************************************8.......7888766666643333333555555....56*********** PP
+
+>> Operon_986  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (88) !   1.3e-06   51.7   0.1  cm        1       86 []        1109        1187 + .. 0.83    no 0.30
+
+                                                                          v  v          v  v                   NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____...>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAA...gaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:::UUGAC+UACGUCAA:::+U+UGAUAUAAUAUA UCA        AAAGG: G: : AA A   : :C :     +AAA+AAAAA G
+    Operon_986 1109 AGUGUUGACAUACGUCAACACAUGUGAUAUAAUAUAGUCAG-------AAAGGUUGAUAgAACAgcuUUUCUA----CAAAAUAAAAAAG 1187
+                    ****************************************8.......7888766666643333333555555....56*********** PP
+
+>> Operon_1016  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (89) !   1.5e-06   51.3   0.0  cm        1       86 []        1932        2003 + .. 0.94    no 0.39
+
+                                                                                                            NC
+                    :<<<<<<<<____>>>>>>>>------------------------.--------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUA.AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    +:G:::G::G+  ::C:::C:U+AU   AUAAU           A A+GAAAGGGAG:UCAA AGA:CUC  AGGUAAA+AAAAAUG
+   Operon_1016 1932 UAGAGGGGUGAC-GCCCCUCUUAAU-CCAUAAU-----------AuAGGAAAGGGAGUUCAAUAGAACUC--AGGUAAAUAAAAAUG 2003
+                    *********987.************.9999555...........55689*********************..9************** PP
+
+>> Operon_1275  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (90) !   1.5e-06   51.3   0.0  cm        1       86 []        1932        2003 + .. 0.94    no 0.39
+
+                                                                                                            NC
+                    :<<<<<<<<____>>>>>>>>------------------------.--------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUA.AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    +:G:::G::G+  ::C:::C:U+AU   AUAAU           A A+GAAAGGGAG:UCAA AGA:CUC  AGGUAAA+AAAAAUG
+   Operon_1275 1932 UAGAGGGGUGAC-GCCCCUCUUAAU-CCAUAAU-----------AuAGGAAAGGGAGUUCAAUAGAACUC--AGGUAAAUAAAAAUG 2003
+                    *********987.************.9999555...........55689*********************..9************** PP
+
+>> Operon_658  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (91) !   1.9e-06   50.7   0.0  cm        1       86 []        1882        1942 + .. 0.92    no 0.31
+
+                      v                v                                                 NC
+                    :<<<<<<<<____>>>>>>>>------------------------~~~~~~::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUA*[24]*aaaGGuAAAaaAAAAUG 86  
+                    A: :UUGAC+UACGUCAA: :+UAUG UAUAAUAUAAUCAAGA A      + AGG  AA+ AAAAUG
+    Operon_658 1882 AUCGUUGACAUACGUCAACAGAUAUGCUAUAAUAUAAUCAAGAAA*[ 0]*UGAGG-GAAUGAAAAUG 1942
+                    *****************************************8643......57787.778899***** PP
+
+>> Operon_544  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (92) !   2.3e-06   50.3   0.1  cm        1       86 []        1375        1455 + .. 0.83    no 0.30
+
+                                                                          v  v          v  v                   NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____...>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAA...gaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:::UUGAC+UACGUCAA:::U AUG UAUAAUAUA UCA        AAAGG: G: : AA A   : :C :  A  +AA AAAAAA G
+    Operon_544 1375 AGUGUUGACAUACGUCAACGCUCAUGUUAUAAUAUACUCAG-------AAAGGUUGAUAgAACAgcuUUUCUA--AAAAAAUAAAAAAAG 1455
+                    ****************************************8.......7888866665543332444666666..6677*********** PP
+
+>> Operon_1416  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (93) !   2.5e-06   50.1   0.4  cm        1       86 []        1935        2003 + .. 0.94    no 0.32
+
+                                                                                                             NC
+                    :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A ::UUGAC+UA GUCAA::  U+ GAUAUAAU UA  C  AAGAUAAAGA                    A AGGUAAAAA AAAUG
+   Operon_1416 1935 AGUGUUGACAUAUGUCAACGUGUGCGAUAUAAUGUAUACauAAGAUAAAGAG-------------------AGAGGUAAAAAGAAAUG 2003
+                    ***************************************55599***99985...................579************** PP
+
+>> Operon_1457  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (94) !   2.5e-06   50.1   0.4  cm        1       86 []        1576        1644 + .. 0.94    no 0.32
+
+                                                                                                             NC
+                    :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A ::UUGAC+UA GUCAA::  U+ GAUAUAAU UA  C  AAGAUAAAGA                    A AGGUAAAAA AAAUG
+   Operon_1457 1576 AGUGUUGACAUAUGUCAACGUGUGCGAUAUAAUGUAUACauAAGAUAAAGAG-------------------AGAGGUAAAAAGAAAUG 1644
+                    ***************************************55599***99985...................579************** PP
+
+>> Operon_722  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (95) !   2.7e-06   49.8   0.1  cm        1       86 []         779         858 + .. 0.83    no 0.31
+
+                                                                         v  v          v  v                   NC
+                   :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____...>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAA...gaccuCaaaGGuAAAaaAAAAUG 86 
+                   A:::UUGAC+UACGUCAA:::U AUGAUAUAAUAUA UCA        AAAGG: G: : AA A   : :C :     +AA AAAAAA G
+    Operon_722 779 AGUGUUGACAUACGUCAACACUCAUGAUAUAAUAUAGUCAG-------AAAGGUUGAUAgAACAgcuUUUCUAC---AAAACAAAAAAAG 858
+                   ****************************************8.......78888766666544334445666664...4599999****** PP
+
+>> Operon_890  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (96) !   2.7e-06   49.8   0.1  cm        1       86 []         779         858 + .. 0.83    no 0.31
+
+                                                                         v  v          v  v                   NC
+                   :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____...>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAA...gaccuCaaaGGuAAAaaAAAAUG 86 
+                   A:::UUGAC+UACGUCAA:::U AUGAUAUAAUAUA UCA        AAAGG: G: : AA A   : :C :     +AA AAAAAA G
+    Operon_890 779 AGUGUUGACAUACGUCAACACUCAUGAUAUAAUAUAGUCAG-------AAAGGUUGAUAgAACAgcuUUUCUAC---AAAACAAAAAAAG 858
+                   ****************************************8.......78888766666544334445666664...4599999****** PP
+
+>> Operon_765  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (97) !   3.9e-06   49.0   0.0  cm       22       86 ~]           1          63 + ~. 0.95    5' 0.37
+
+                                                                                           NC
+                  ~~~~~~------------------------.--------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001  1 <[21]*uuaUGaUAUAaUaUAAUCAAGAUA.AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86
+                         UAUG UAUA+UAUAAUCAAGA A  AG AAGGG::G:: AAA::C::C    GUAAA AAAAAUG
+    Operon_765  1 <[ 0]*-UAUGCUAUACUAUAAUCAAGAAAuGAGGAAGGGCCGAA-AAAUUCGGC-GGAGUAAACAAAAAUG 63
+                  .......*************************************9.888******.56677*********** PP
+
+>> Operon_658  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (98) !   4.1e-06   48.9   0.0  cm        1       86 []        1044        1122 + .. 0.82    no 0.32
+
+                                                                          v  v          v  v                   NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____...>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAA...gaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:::UUGAC+UACGUCAA:::U +UG UAUAAUA A UCA        AAAGG: G: : AA A   : :C :     +AAA+AAAAA G
+    Operon_658 1044 AGUGUUGACAUACGUCAACACUCGUGUUAUAAUAAAGUCAG-------AAAGGUUGAUAgAACAgcuUUUCUA----CAAAAUAAAAAAG 1122
+                    ***************************************98.......7888766666643333333555555....56*********** PP
+
+>> Operon_237  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+  (99) !   4.5e-06   48.6   1.7  cm        1       86 []        1591        1659 + .. 0.92    no 0.28
+
+                     v                  v                                                                     NC
+                    :<<<<<<<<____>>>>>>>>-------------------...-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA...AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A ::UUGAC+UACGUCAA::  UA   UAUAAU+ AAUCA   AGAUAA+GAAAG                  AAG  AAA+ AAAAUG
+    Operon_237 1591 AGUGUUGACAUACGUCAACAAGUAGUGUAUAAUUAAAUCAuaaAGAUAAGGAAAG------------------AAG--AAAUCAAAAUG 1659
+                    ***************************************5555999999999996..................455..99********* PP
+
+>> Operon_628  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (100) !   4.5e-06   48.6   1.7  cm        1       86 []        1591        1659 + .. 0.92    no 0.28
+
+                     v                  v                                                                     NC
+                    :<<<<<<<<____>>>>>>>>-------------------...-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA...AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A ::UUGAC+UACGUCAA::  UA   UAUAAU+ AAUCA   AGAUAA+GAAAG                  AAG  AAA+ AAAAUG
+    Operon_628 1591 AGUGUUGACAUACGUCAACAAGUAGUGUAUAAUUAAAUCAuaaAGAUAAGGAAAG------------------AAG--AAAUCAAAAUG 1659
+                    ***************************************5555999999999996..................455..99********* PP
+
+>> Operon_1917  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (101) !   4.5e-06   48.6   1.7  cm        1       86 []        1591        1659 + .. 0.92    no 0.28
+
+                     v                  v                                                                     NC
+                    :<<<<<<<<____>>>>>>>>-------------------...-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA...AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A ::UUGAC+UACGUCAA::  UA   UAUAAU+ AAUCA   AGAUAA+GAAAG                  AAG  AAA+ AAAAUG
+   Operon_1917 1591 AGUGUUGACAUACGUCAACAAGUAGUGUAUAAUUAAAUCAuaaAGAUAAGGAAAG------------------AAG--AAAUCAAAAUG 1659
+                    ***************************************5555999999999996..................455..99********* PP
+
+>> Operon_1431  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (102) !   4.6e-06   48.6   0.1  cm        1       86 []        1935        2003 + .. 0.92    no 0.33
+
+                     vv    v      v    vv                                                                  NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                       :UUG CG+  G CAA:  U++ G UAUA+UAUAA CAAGAUAAAG  A          A       A   G+AAA AAAAAUG
+   Operon_1431 1935 CUAGUUGACGAUUGGCAACGUUAGAGUUAUACUAUAACCAAGAUAAAGGUA----------A-------AGGAGAAAAGAAAAAUG 2003
+                    *********************************************888733..........2.......456678*********** PP
+
+>> Operon_693  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (103) !   5.5e-06   48.2   1.8  cm        1       86 []        1591        1659 + .. 0.92    no 0.28
+
+                     v                  v                                                                     NC
+                    :<<<<<<<<____>>>>>>>>-------------------...-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA...AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A ::UUGACGUA GUCAA:: +U+   UAUAAU+ AAUCA   AGAUAA+GAAAG                  AAG  AAA+ AAAAUG
+    Operon_693 1591 AGUGUUGACGUAUGUCAACAAAUGGUGUAUAAUUAAAUCAuaaAGAUAAGGAAAG------------------AAG--AAAUCAAAAUG 1659
+                    ***************************************5555999999999996..................455..99********* PP
+
+>> Operon_497  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (104) !   6.8e-06   47.7   4.3  cm        1       86 []        1592        1660 + .. 0.92    no 0.25
+
+                                                                                                              NC
+                    :<<<<<<<<____>>>>>>>>-------------------...-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA...AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU::UUGAC+UA GUCAA::A UA   UAUAAU+ AAUCA   AGAUAA+GAAAG                  AAG  AAAA AAAAUG
+    Operon_497 1592 AUUGUUGACAUAAGUCAACAACUAGUGUAUAAUUAAAUCAuaaAGAUAAGGAAAG------------------AAG--AAAACAAAAUG 1660
+                    ***************************************5555999999999996..................455..9999******* PP
+
+>> Operon_1958  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (105) !   8.4e-06   47.2   0.4  cm        1       86 []        1936        2003 + .. 0.91    no 0.29
+
+                                                                                                             NC
+                    :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A ::UUGACGUA GUCAA::  UA GAUAUAAU UA  C  AAGAUAAAGA A                    AGG  A A AAAAUG
+   Operon_1958 1936 AGUGUUGACGUAUGUCAACAUGUAAGAUAUAAUGUAUACauAAGAUAAAGAGA-------------------GAGG-UAUACAAAAUG 2003
+                    ***************************************5559****999854...................5778.6777999**** PP
+
+>> Operon_849  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (106) !   1.1e-05   46.6   1.1  cm        1       86 []        1591        1659 + .. 0.83    no 0.29
+
+                     v                  v                                                                   NC
+                    :<<<<<<<<____>>>>>>>>-------------------.-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA.AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A ::UUGACGUA GUCAA::  U+   UAUAAU+ AAUCA     AAAGA A G       AAA      A AGG AAA+ AAAAUG
+    Operon_849 1591 AGUGUUGACGUAUGUCAACAAGUGGUGUAUAAUUAAAUCAu----AAAGAUAAG-------AAA------AGAGG-AAAUCAAAAUG 1659
+                    ***************************************73....334443333.......333......56777.9999******* PP
+
+>> Operon_2070  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (107) !   1.5e-05   45.8   0.0  cm        1       86 []         413         486 + .. 0.83    no 0.32
+
+                                                                           v v    v v                     NC
+                   :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86 
+                   A:::UUGAC+UACGUCAA:::U++UGAUAUAAUAUA UCA        AAAGG :G U      A C:      U  A AAAAA G
+   Operon_2070 413 AGUGUUGACAUACGUCAACACUAGUGAUAUAAUAUAGUCAG-------AAAGGUUGAUA----GAACAG-CUUUUCUACAAAAAAG 486
+                   ****************************************8.......78876555444....333444.355667788999**** PP
+
+>> Operon_1361  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (108) !   1.9e-05   45.2   1.0  cm        1       86 []        1936        2003 + .. 0.91    no 0.29
+
+                     vv                vv                                                                    NC
+                    :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A  :UUGACGUA GUCAA:   UA GAUAUAAU UA  C  AAGAUAAAGA                    A AGGUAAA  AAAAUG
+   Operon_1361 1936 AACGUUGACGUAUGUCAACAAGUAAGAUAUAAUGUAUACauAAGAUAAAGAG-------------------AGAGGUAAA-CAAAAUG 2003
+                    ***************************************55599***99985...................468997776.7899*** PP
+
+>> Operon_1016  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (109) !   2.1e-05   45.0   7.1  cm        1       86 []        1593        1661 + .. 0.92    no 0.23
+
+                                                                                                              NC
+                    :<<<<<<<<____>>>>>>>>-------------------...-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA...AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU::UUGAC+UA GUCAA::A UA   UAUAAU+ AAUCA   AGAUAA+GAAAG                  AAG  AAAA AAAAUG
+   Operon_1016 1593 AUUGUUGACAUAAGUCAACAAGUAGUGUAUAAUUAAAUCAuaaAGAUAAGGAAAG------------------AAG--AAAAUAAAAUG 1661
+                    ***************************************5555999999999996..................455..89999****** PP
+
+>> Operon_1275  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (110) !   2.1e-05   45.0   7.1  cm        1       86 []        1593        1661 + .. 0.92    no 0.23
+
+                                                                                                              NC
+                    :<<<<<<<<____>>>>>>>>-------------------...-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA...AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU::UUGAC+UA GUCAA::A UA   UAUAAU+ AAUCA   AGAUAA+GAAAG                  AAG  AAAA AAAAUG
+   Operon_1275 1593 AUUGUUGACAUAAGUCAACAAGUAGUGUAUAAUUAAAUCAuaaAGAUAAGGAAAG------------------AAG--AAAAUAAAAUG 1661
+                    ***************************************5555999999999996..................455..89999****** PP
+
+>> Operon_1245  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (111) !   2.7e-05   44.4   4.2  cm        1       86 []        1563        1631 + .. 0.92    no 0.25
+
+                     v                  v                                                                     NC
+                    :<<<<<<<<____>>>>>>>>-------------------...-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA...AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A ::UUGAC+UA GUCAA::  UA   UAUAAU+ AAUCA   AGAUAA+GAAAG                  AAG  AAA+ AAAAUG
+   Operon_1245 1563 AAUGUUGACAUAUGUCAACAAGUAGUGUAUAAUUAAAUCAuaaAGAUAAGGAAAG------------------AAG--AAAUCAAAAUG 1631
+                    ***************************************5555999999999996..................455..99********* PP
+
+>> Operon_1027  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (112) !   2.8e-05   44.3   2.1  cm        1       86 []        1554        1695 + .. 0.92    no 0.35
+
+                          v        v                                                             NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------~~~~~~::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGG*[16]*aaaGGuAAAaaAAAAUG 86  
+                     U:CUU ACGUACGU AAG:AU AUGAUAUAAU UAAUCA  A   AG AAG        A GG AA AAAAAA G
+   Operon_1027 1554 GUACUUGACGUACGUAAAGUAUGAUGAUAUAAUGUAAUCAGAAAGGAGGAAGA*[72]*CAUGGCAAUAAAAAAAG 1695
+                    ****************************************9888888888853...9..589************** PP
+
+>> Operon_609  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (113) !   4.4e-05   43.2   3.9  cm        1       86 []        1593        1661 + .. 0.92    no 0.26
+
+                                                                                                              NC
+                    :<<<<<<<<____>>>>>>>>-------------------...-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA...AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU::UUGAC+UA GUCAA::A UA   UAUAAU+ AAUCA   AGAUAA+GAAAG                  AAG  AAAA AA AUG
+    Operon_609 1593 AUUGUUGACAUAAGUCAACAAGUAGUGUAUAAUUAAAUCAuaaAGAUAAGGAAAG------------------AAG--AAAACAAGAUG 1661
+                    ***************************************5555999999999996..................455..89999****** PP
+
+>> Operon_501  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (114) !     5e-05   42.9   5.3  cm        1       86 []        1592        1660 + .. 0.92    no 0.25
+
+                     v                  v                                                                     NC
+                    :<<<<<<<<____>>>>>>>>-------------------...-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA...AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + ::UUGAC+UA GUCAA:: +U+   UAUAAU+ AAUCA   AGAUAA+GAAAG                  AAG  AAAA AAAAUG
+    Operon_501 1592 UAUGUUGACAUAAGUCAACAAAUGGUGUAUAAUUAAAUCAuaaAGAUAAGGAAAG------------------AAG--AAAACAAAAUG 1660
+                    ***************************************5555999999999996..................455..9999******* PP
+
+>> Operon_651  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (115) !     5e-05   42.9   5.3  cm        1       86 []        1592        1660 + .. 0.92    no 0.25
+
+                     v                  v                                                                     NC
+                    :<<<<<<<<____>>>>>>>>-------------------...-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA...AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + ::UUGAC+UA GUCAA:: +U+   UAUAAU+ AAUCA   AGAUAA+GAAAG                  AAG  AAAA AAAAUG
+    Operon_651 1592 UAUGUUGACAUAAGUCAACAAAUGGUGUAUAAUUAAAUCAuaaAGAUAAGGAAAG------------------AAG--AAAACAAAAUG 1660
+                    ***************************************5555999999999996..................455..9999******* PP
+
+>> Operon_689  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (116) !     5e-05   42.9   5.3  cm        1       86 []        1136        1204 + .. 0.92    no 0.25
+
+                     v                  v                                                                     NC
+                    :<<<<<<<<____>>>>>>>>-------------------...-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA...AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + ::UUGAC+UA GUCAA:: +U+   UAUAAU+ AAUCA   AGAUAA+GAAAG                  AAG  AAAA AAAAUG
+    Operon_689 1136 UAUGUUGACAUAAGUCAACAAAUGGUGUAUAAUUAAAUCAuaaAGAUAAGGAAAG------------------AAG--AAAACAAAAUG 1204
+                    ***************************************5555999999999996..................455..9999******* PP
+
+>> Operon_745  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (117) !     5e-05   42.9   5.3  cm        1       86 []        1623        1691 + .. 0.92    no 0.25
+
+                     v                  v                                                                     NC
+                    :<<<<<<<<____>>>>>>>>-------------------...-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA...AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + ::UUGAC+UA GUCAA:: +U+   UAUAAU+ AAUCA   AGAUAA+GAAAG                  AAG  AAAA AAAAUG
+    Operon_745 1623 UAUGUUGACAUAAGUCAACAAAUGGUGUAUAAUUAAAUCAuaaAGAUAAGGAAAG------------------AAG--AAAACAAAAUG 1691
+                    ***************************************5555999999999996..................455..9999******* PP
+
+>> Operon_909  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (118) !     5e-05   42.9   5.3  cm        1       86 []        1585        1653 + .. 0.92    no 0.25
+
+                     v                  v                                                                     NC
+                    :<<<<<<<<____>>>>>>>>-------------------...-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA...AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    + ::UUGAC+UA GUCAA:: +U+   UAUAAU+ AAUCA   AGAUAA+GAAAG                  AAG  AAAA AAAAUG
+    Operon_909 1585 UAUGUUGACAUAAGUCAACAAAUGGUGUAUAAUUAAAUCAuaaAGAUAAGGAAAG------------------AAG--AAAACAAAAUG 1653
+                    ***************************************5555999999999996..................455..9999******* PP
+
+>> Operon_1333  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (119) !   5.2e-05   42.8   3.4  cm        1       86 []        1444        1510 + .. 0.94    no 0.28
+
+                     v                  v                                                                   NC
+                    :<<<<<<<<____>>>>>>>>------------------.--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC.AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A ::UUGAC++  GUCAA:: +++   UAUAAUAUA U  AAGAUAA+GAAAG                   AGG AAA+ AAAAUG
+   Operon_1333 1444 AGUGUUGACAAGAGUCAACAAAAGGUGUAUAAUAUAUUUaAAGAUAAGGAAAG-------------------AGG-AAAUCAAAAUG 1510
+                    *************************************99459********985...................667.9999******* PP
+
+>> Operon_520  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (120) !   5.8e-05   42.6   9.3  cm        1       86 []        1591        1660 + .. 0.93    no 0.23
+
+                     v                  v                                                                     NC
+                    :<<<<<<<<____>>>>>>>>-------------------...-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA...AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A ::UUGAC+UA GUCAA::  UA   UAUAAU+ AAUCA   AGAUAAAGAAAG                   A G+AAA AAAAAUG
+    Operon_520 1591 AAUGUUGACAUAAGUCAACAAGUAGUGUAUAAUUAAAUCAuaaAGAUAAAGAAAG-------------------AAGAAAACAAAAAUG 1660
+                    ***************************************55559********986...................5577*********** PP
+
+>> Operon_85  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (121) ?     0.001   35.8   0.2  cm        1       86 []         568         639 + .. 0.82    no 0.29
+
+                    v                  v                                                                         NC
+                   :<<<<<<<<____>>>>>>>>----....---------------...-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuACGuCaagcauuaU....GaUAUAaUaUAAUCA...AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86 
+                     ::UUGAC    GUCAA::  UAU    G UAUAAUAUAAUCA   AGAUAAAG AA           A        AGG+AAAA AAAAUG
+     Operon_85 568 CCUAUUGAC----GUCAAUACCUAUuuacGCUAUAAUAUAAUCAuaaAGAUAAAGGAA-----------A------CGAGGAAAAACAAAAUG 639
+                   *********....788887776554333399************544499999888755...........4......79*************** PP
+
+>> Operon_1810  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (122) ?    0.0022   33.9   2.7  cm        1       86 []        1929        2003 + .. 0.90    no 0.27
+
+                      vv v  v    v  v vv                                        v    v                       NC
+                    :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A   U :A GUA  U: A   +UA GAUAUAAUAUA U   AAGAUAAAGAAAG      C AA       A AGGUAAA  AAAAUG
+   Operon_1810 1929 AGCGUUGACGUAUAUUUAAAUAUACGAUAUAAUAUACUUguAAGAUAAAGAAAGA-----CGAA-------AGAGGUAAA-CAAAAUG 2003
+                    **************************************999************96.....2333.......569997776.7899*** PP
+
+>> Operon_1958  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (123) ?     0.009   30.6   1.9  cm        1       86 []        2301        2366 + .. 0.96    no 0.27
+
+                          v        v                                                                       NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    +:::UU :CG   G: AA:::UU+ GAU UA  +UAAU AA A AAAGAAAG                  AAGG AA +AAAAAUG
+   Operon_1958 2301 UACUUUAUCGCU-GAAAAAGUUUGGGAUGUAGCUUAAUUAAAAAAAAGAAAG------------------AAGG-AAGUAAAAAUG 2366
+                    **********99.************************************996..................5666.999******** PP
+
+>> Operon_19  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (124) ?     0.021   28.5   2.8  cm        1       86 []         318         384 + .. 0.90    no 0.24
+
+                     vv v  v    v  v vv                                                                    NC
+                   :<<<<<<<<____>>>>>>>>-------------------.-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA.AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86 
+                   A   U GA GUA  UC A   +UA G UAUAAUAUA   A A AUAA+GAAA                    AGG  A +AAAAAUG
+     Operon_19 318 AGGCUUGACGUAUAUCUAAAUAUACGUUAUAAUAUAUAUAgAAAUAAGGAAA-------------------GAGG-UAUUAAAAAUG 384
+                   *************************************999667777777776...................4777.78899****** PP
+
+>> Operon_1761  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (125) ?     0.027   27.9   1.3  cm        1       86 []        1929        2003 + .. 0.91    no 0.28
+
+                      vv v  v    v  v vv                                        v    v                       NC
+                    :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A   U :A GUA  U: A   +UA G UAUAAUAUA U   AAGAU AAGAAAG      C AA       A AGG  A + AAAAUG
+   Operon_1761 1929 AGGGUUGACGUAUAUUUAAAUAUACGCUAUAAUAUACUUguAAGAUGAAGAAAGA-----CGAA-------AGAGG-UAUUUAAAAUG 2003
+                    **************************************999************96.....2333.......45777.78899****** PP
+
+>> Operon_6  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (126) ?     0.041   27.0  10.9  cm        1       86 []        1930        2003 + .. 0.92    no 0.18
+
+                     v v v          v v v                                                                    NC
+                    :<<<<<<<<____>>>>>>>>------------------.--------------<<<<<<____.>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC.AAGAUAAAGAAAGGGaggucAAAA.gaccuCaaaGGuAAAaaAAAAUG 86  
+                    + : U :A:GUA :U: A : +UA GAUAUAAUAUA    AAGAUAAA AAA         AAA       A AGGU AAA AAAAUG
+      Operon_6 1930 UCUCUUGAUGUAUAUUUAAAUAUACGAUAUAAUAUAUAUaAAGAUAAAUAAA--------CAAAc------AGAGGUUAAAUAAAAUG 2003
+                    ************************************776379******9999........45555......89*************** PP
+
+>> Operon_1744  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (127) ?     0.045   26.7   2.1  cm        1       86 []        1935        2003 + .. 0.73    no 0.26
+
+                        v  vv    vv  v                                                                         NC
+                    :<<<<<<<<____>>>>>>>>------------------....--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC....AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A::: U:AC++AC  :A ::: UAUGAUAUA  AUA  C    AAGAUAAAG AAGG                 AAG   AAA AAAAUG
+   Operon_1744 1935 AGUGUUGACAAAC--UAUCACGUAUGAUAUAUAAUAUACauguAAGAUAAAGGAAGG-----------------AAG--UAAAUAAAAUG 2003
+                    ******9998887..56666666666666666666666633567***********97.................455..4555899**** PP
+
+>> Operon_956  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (128) ?     0.063   26.0   0.2  cm        1       86 []        1938        2003 + .. 0.86    no 0.30
+
+                        v  vv    vv  v                                                                      NC
+                    :<<<<<<<<____>>>>>>>>----------.----------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUA.aUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A :: U:AC++AC  :A ::  UAUGAUAUA AUA A  CAAGAUAAAG AAGG                 AA GUAAA   AAAUG
+    Operon_956 1938 AGUGUUGACAAAC--UAUCAUGUAUGAUAUAuAUACAUGCAAGAUAAAGGAAGG-----------------AA-GUAAA-CGAAAUG 2003
+                    *****99988877..89999**********967999****************97.................34.44544.67799** PP
+
+>> Operon_1072  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (129) ?      0.12   24.4   3.3  cm        1       86 []        1577        1645 + .. 0.77    no 0.25
+
+                      v v  vv    vv  v v                                                                       NC
+                    :<<<<<<<<____>>>>>>>>------------------....--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC....AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A  : U:AC++AC  :A :  + AUGAUAUA  AUA  C    AAGAUAAAGAAA                    AGGUAAAAA AAAUG
+   Operon_1072 1577 AGUGUUGACAAAC--UAUCUUACAUGAUAUAUAAUAUACauguAAGAUAAAGAAA-------------------GAGGUAAAAAGAAAUG 1645
+                    ***9998887766..566666666666666666666666335569*******997...................59************** PP
+
+>> Operon_1834  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (130) ?      0.12   24.4   2.6  cm        1       86 []        1929        2016 + .. 0.84    no 0.27
+
+                      vv v  v    v  v vv                                   v v vv     vv v v                  NC
+                    :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A   U :A GUA  U: A   +UA G UAUAAUAUA U   AAGAUAAAGAAAG    :      A  :    A G U AAA   AAUG
+   Operon_1834 1929 AGCGUUGACGUAUAUUUAAAUAUACGUUAUAAUAUAUUUguAAGAUAAAGAAAGACGAAAGaGGCAACUAUC-AUGAUUAAAUGGAAUG 2016
+                    **************************************999************9844433333333333444.689999999999**** PP
+
+>> Operon_1556  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (131) ?      0.12   24.4   1.0  cm        1       86 []        1935        2003 + .. 0.75    no 0.28
+
+                         v vv    vv v                                                                        NC
+                    :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:: U :  ++AC  : A ::+U+  AUAUAAUAUA     AAGAUAAAGAAAGG                  AG   AAA  AAAUG
+   Operon_1556 1935 AGUGUUGACAAACUAUCAUACAUGAUAUAUAAUAUACAUguAAGAUAAAGAAAGG-----------------GAG--UAAACGAAAUG 2003
+                    ******999998855556666666667777777666655668***********97.................455..44557789*** PP
+
+>> Operon_1887  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (132) ?      0.12   24.4   1.0  cm        1       86 []        1935        2003 + .. 0.75    no 0.28
+
+                         v vv    vv v                                                                        NC
+                    :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:: U :  ++AC  : A ::+U+  AUAUAAUAUA     AAGAUAAAGAAAGG                  AG   AAA  AAAUG
+   Operon_1887 1935 AGUGUUGACAAACUAUCAUACAUGAUAUAUAAUAUACAUguAAGAUAAAGAAAGG-----------------GAG--UAAACGAAAUG 2003
+                    ******999998855556666666667777777666655668***********97.................455..44557789*** PP
+
+>> Operon_1700  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (133) ?      0.13   24.3   0.5  cm        1       86 []        1935        2003 + .. 0.71    no 0.29
+
+                        v  vv    vv  v                                                                         NC
+                    :<<<<<<<<____>>>>>>>>------------------....--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC....AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A :: U:AC++AC  :A ::  UAUGAUAUA  AUA  C    AAGAUAAAG AAGG                 AA GUAAA   AAAUG
+   Operon_1700 1935 AGUGUUGACAAAC--UAUCAUGUAUGAUAUAUAAUAUACaugcAAGAUAAAGGAAGG-----------------AA-GUAAA-CGAAAUG 2003
+                    *****99998877..66677777777776665555555422337***********97.................34.44544.67799** PP
+
+>> Operon_1970  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (134) ?      0.14   24.0   0.4  cm        1       86 []         482         550 + .. 0.77    no 0.26
+
+                        v vv    vv v                                                          NC
+                   :<<<<<<<<____>>>>>>>>------------------..----------~~~~~~::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGA*[20]*aaaGGuAAAaaAAAAUG 86 
+                   A : U :  + AC  : A : +U+  AUAUA+UAUA U   AAGAUAAA A      A AGGUAAA+ AAAAUG
+   Operon_1970 482 AGUGUUGACAGACUAUCAUAUAUGAUAUAUACUAUACUUguAAGAUAAAUA*[ 1]*AGAGGUAAAUCAAAAUG 550
+                   ****99988777644445666666667777788888777888999997644...4..68*************** PP
+
+>> Operon_1855  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (135) ?      0.15   23.9   0.3  cm        1       86 []        1935        2003 + .. 0.80    no 0.29
+
+                         v vv    vv v                                                                        NC
+                    :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:: U :  ++AC  : A :: U+  AUAUAAUAUA     AAGAUAAAGAAAGG                  AG   AAA  AAAUG
+   Operon_1855 1935 AGUGUUGACAAACUAUCAUACCUGAUAUAUAAUAUACAUguAAGAUAAAGAAAGG-----------------GAG--UAAACGAAAUG 2003
+                    *******99999866667788887778899988888776779***********97.................455..44557789*** PP
+
+>> Operon_1607  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (136) ?      0.17   23.6   3.1  cm        1       86 []        1936        2003 + .. 0.76    no 0.25
+
+                         v vv    vv v                                                                        NC
+                    :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A : U :  ++AC  : A : +U+  AUAUAAUAUA U   AAGAUAAAG AAG                   AGGUAAA  AAAAUG
+   Operon_1607 1936 AGUGUUGACAAACUAUCAUAUAUGAUAUAUAAUAUACUUguAAGAUAAAGGAAG-------------------AGGUAAA-GAAAAUG 2003
+                    ******999998844445555555556666777777776999********9974...................8897766.7899*** PP
+
+>> Operon_1072  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (137) ?      0.17   23.6   3.1  cm        1       86 []         287         354 + .. 0.76    no 0.25
+
+                        v vv    vv v                                                                        NC
+                   :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86 
+                   A : U :  ++AC  : A : +U+  AUAUAAUAUA U   AAGAUAAAG AAG                   AGGUAAA  AAAAUG
+   Operon_1072 287 AGUGUUGACAAACUAUCAUAUAUGAUAUAUAAUAUACUUguAAGAUAAAGGAAG-------------------AGGUAAA-GAAAAUG 354
+                   ******999998844445555555556666777777776999********9974...................8897766.7899*** PP
+
+>> Operon_1020  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (138) ?      0.19   23.4   0.1  cm        5       86 ~]           1          75 + ~. 0.76    5' 0.32
+
+                                      ???                                                                         NC
+                  ~~~~~<<<<<___._>>>>>>>>----------..----------------------<<<<<<____.....>>>>>>::::::::::::::::: CS
+  result_0.001  1 <[4]*uuGaCGuA.CGuCaagcauuaUGaUAUA..aUaUAAUCAAGAUAAAGAAAGGGaggucAAAA.....gaccuCaaaGGuAAAaaAAAAUG 86
+                       :U::C++A CG::A:G  UU U AU U   +U  AA CAAGAUAAAG AA        AAAA           A AGG AAAA AAAAUG
+   Operon_1020  1 <[0]*CUCCCAAAuCGGGAGGGUUUUUUAUUUUguCUGAAACCAAGAUAAAGGAA--------AAAAugaaa------AGAGG-AAAAUAAAAUG 75
+                  .....8888876536888888888888777664336788**********999998........566667765......56777.888899***** PP
+
+>> Operon_31  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (139) ?      0.23   22.9   5.7  cm        1       86 []         318         385 + .. 0.92    no 0.25
+
+                     vv v  v    v  v vv                                                                    NC
+                   :<<<<<<<<____>>>>>>>>-------------------.-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA.AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86 
+                   A   U :A GUA  U: A   +UA GAUAUAAU UA   A A AUAAAGAAAG                   AGG A AAA AAAUG
+     Operon_31 318 AGGCUUGACGUAUAUUUAAAUAUACGAUAUAAUGUAUAUAgAAAUAAAGAAAG-------------------AGGGAUAAAGAAAUG 385
+                   *************************************999899999****985...................56667777889**** PP
+
+>> Operon_1761  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (140) ?      0.24   22.8   6.1  cm        1       86 []        2841        2916 + .. 0.90    no 0.21
+
+                     vvv v  v    v  v vvv                                                                     NC
+                    :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____.>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAA.gaccuCaaaGGuAAAaaAAAAUG 86  
+                    A   U :A GUA  U: A   +UA G UAUAAUAUA U   AAGAUAAA AAAG       A AA       A AGG  A + AAAAUG
+   Operon_1761 2841 ACACUUGACGUAUAUUUAAAUAUACGCUAUAAUAUAUUUguAAGAUAAAUAAAGA------ACAAa------AGAGG-UAUUUAAAAUG 2916
+                    **************************************999************96......22223......56777.78999****** PP
+
+>> Operon_990  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (141) ?      0.27   22.5   4.5  cm        1       86 []        2286        2338 + .. 0.93    no 0.28
+
+                                                                  v     v                       NC
+                    :<~~~~~~>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 au*[18]*auuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:      :++AU               A A AAAGAAAGG AG::  AAAA ::CU  A GGUAAAA AAAAUG
+    Operon_990 2286 AG*[ 0]*CAAAU---------------AAAAAAAGAAAGGGAGAGCaAAAAACUCUU-AUGGUAAAACAAAAUG 2338
+                    *6......58888...............47888************************9.8*************** PP
+
+>> Operon_1487  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (142) ?      0.28   22.4   1.5  cm        1       86 []        1936        2003 + .. 0.75    no 0.26
+
+                      v  v vv    vv v  v                                                                     NC
+                    :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A   U :  ++AC  : A   +U+  AUAUAAUAUA U   AAGAUAAAG AAG                   AGGUAAA  AAAAUG
+   Operon_1487 1936 AGCGUUGACAAACUAUCAUAUAUGAUAUAUAAUAUACUUguAAGAUAAAGGAAG-------------------AGGUAAA-GAAAAUG 2003
+                    *****9999988744444555555556667777777776999********9974...................8897766.7899*** PP
+
+>> Operon_462  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (143) ?       0.3   22.2   1.3  cm        1       86 []        1932        2003 + .. 0.82    no 0.28
+
+                      v  v  v    v  v   v                                                                       NC
+                    :<<<<<<<<____>>>>>.>>>-------------------....-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaa.gcauuaUGaUAUAaUaUAAUCA....AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A: :U G: G+   :C A : : UAUGAUAUA  AUA  CA    AGAUAAAG AAGG                 AA GUAAA   AAAUG
+    Operon_462 1932 AAAGUUGUCGACAAACUAuCAUGUAUGAUAUAUAAUAUACAuguaAGAUAAAGGAAGG-----------------AA-GUAAA-CGAAAUG 2003
+                    *********9999999885778899***99999999999954444**********997.................34.44544.67799** PP
+
+>> Operon_1810  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (144) ?      0.34   21.9   8.2  cm        1       86 []        3118        3193 + .. 0.89    no 0.20
+
+                     vvv v  v    v  v vvv                                                                     NC
+                    :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____.>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAA.gaccuCaaaGGuAAAaaAAAAUG 86  
+                    A   U :A GUA  U: A   +UA G UAUAAUAUA U   AAGAUAAA AAAG       A AA       A AGG  A + AAAAUG
+   Operon_1810 3118 AUACUUGACGUAUAUUUAAAUAUACGCUAUAAUAUAUUUguAAGAUAAAUAAAGA------ACAAa------AGAGG-UAUUUAAAAUG 3193
+                    ***************999999999**************999************96......22223......56777.78999****** PP
+
+>> Operon_1834  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (145) ?      0.34   21.9   8.2  cm        1       86 []        2841        2916 + .. 0.89    no 0.20
+
+                     vvv v  v    v  v vvv                                                                     NC
+                    :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____.>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAA.gaccuCaaaGGuAAAaaAAAAUG 86  
+                    A   U :A GUA  U: A   +UA G UAUAAUAUA U   AAGAUAAA AAAG       A AA       A AGG  A + AAAAUG
+   Operon_1834 2841 AUACUUGACGUAUAUUUAAAUAUACGCUAUAAUAUAUUUguAAGAUAAAUAAAGA------ACAAa------AGAGG-UAUUUAAAAUG 2916
+                    ***************999999999**************999************96......22223......56777.78999****** PP
+
+>> Operon_1308  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (146) ?      0.38   21.7   1.0  cm        1       86 []        1935        2003 + .. 0.75    no 0.28
+
+                      v v  vv    vv  v v                                                                       NC
+                    :<<<<<<<<____>>>>>>>>------------------....--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC....AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A  : U:AC++AC  :A :  +UAUGAUAUA  AUA  C    AAGAUAAAGAAAGG                  AG   AAA  AAAUG
+   Operon_1308 1935 AGCGUUGACAAAC--UAUCAUAUAUGAUAUAUAAUAUACauguAAGAUAAAGAAAGG-----------------GAG--UAAACGAAAUG 2003
+                    ****999988877..66677777777777777777777733556***********97.................455..44557789*** PP
+
+>> Operon_1958  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (147) ?      0.46   21.2   0.3  cm        1       86 []        2885        2948 + .. 0.94    no 0.27
+
+                     v   v v      v v   v                                                                  NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A ::U G :G+  : C A:: UUA   UAUAA   A U AAGA AAAGAA                     A GUAA   AAAAUG
+   Operon_1958 2885 AAAUUCGUUGAU-AUCAAAUGUUA--CUAUAAGGGAUUUAAGACAAAGAA-------------------GGAUGUAAUCUAAAAUG 2948
+                    **********99.******99987..6*********************97...................457899*********** PP
+
+>> Operon_1810  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (148) ?      0.47   21.2   0.0  cm        1       86 []        1819        1909 + .. 0.83    no 0.31
+
+                                                                                                                   NC
+                    :<<<<<<<<____>>>>>>>>---------....---------------..--------<<<<<<..____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAU....AaUaUAAUCAAGAUA..AAGAAAGGGagguc..AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    +:G::U::CGU  G::A::C:UU U  UAU      UAUAA CA  A A  AAGAAA  ::::::    AA::::::AAA  U  AAAAAAAU 
+   Operon_1810 1819 UGGACUAGCGUGAGCUAGUCCUUUU-UUAUugcuGUUAUAACCACAAAAauAAGAAA--AGUCCGcuUUAACGGACUAAAAUUUUAAAAAAAUA 1909
+                    **********************999.7775222246899999984444436888888..88888898888888888899999999********* PP
+
+>> Operon_961  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (149) ?      0.52   20.9   0.8  cm        1       86 []        1090        1231 + .. 0.86    no 0.36
+
+                           vv    vv                                       v        v                  NC
+                    :<<<<<<<<____>>>>>>>>-.-------------------------------<<~~~~~~>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcau.uaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGa*[12]*uCaaaGGuAAAaaAAAAUG 86  
+                    A ::U GA +  C  C A:: +  +UGAUAUAAUAUAAUCA  A   AG AAG  :      :  A GG AA AAAAAA G
+    Operon_961 1090 AGUGUUGACAGUCA-CGACAUAcCGUGAUAUAAUAUAAUCAGAAAGGAGGAAGA-U*[69]*AUCAUGGCAAUAAAAAAAG 1231
+                    **999998764432.6788886358****************9888888888864.2...9..33589************** PP
+
+>> Operon_1672  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (150) ?      0.58   20.7   0.7  cm        1       86 []        1580        1646 + .. 0.73    no 0.33
+
+                          vvv    vvv                                                                         NC
+                    :<<<<<<<<____>>>>>>>>------------------------..--------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUA..AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU::::     AC++C::::A+UAU  U  AAU  AA  AAGAU   AA AAAG        AAA      A AGG AAAA AAAAUG
+   Operon_1672 1580 AUCGCC-----ACAACGGCGAAUAU-CUUGAAUGGAACUAAGAUUaaAAUAAAG--------AAA------AGAGG-AAAACAAAAUG 1646
+                    *88887.....23333788889999.8888999999999999987434444444........444......67888.888899***** PP
+
+>> Operon_1791  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (151) ?      0.58   20.7   0.7  cm        1       86 []        1581        1647 + .. 0.73    no 0.33
+
+                          vvv    vvv                                                                         NC
+                    :<<<<<<<<____>>>>>>>>------------------------..--------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUA..AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU::::     AC++C::::A+UAU  U  AAU  AA  AAGAU   AA AAAG        AAA      A AGG AAAA AAAAUG
+   Operon_1791 1581 AUCGCC-----ACAACGGCGAAUAU-CUUGAAUGGAACUAAGAUUaaAAUAAAG--------AAA------AGAGG-AAAACAAAAUG 1647
+                    *88887.....23333788889999.8888999999999999987434444444........444......67888.888899***** PP
+
+>> Operon_822  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (152) ?      0.64   20.4   0.5  cm        1       86 []        1395        1524 + .. 0.89    no 0.37
+
+                                                                        vv          vv                     NC
+                    :<<<<<~~~~~~>>>>>--------------------------------<<<<<<__~~~~~~>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuu*[10]*aagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAA*[ 2]*gaccuCaaaGGuAAAaaAAAAUG 86  
+                    A:G:U:      :A:C:   UG UAUAAUAUAAUCA  A   AG AA G:::  :AA      :  :::   GG AA AAAAAA G
+    Operon_822 1395 ACGGUA*[ 0]*UACCG---UGGUAUAAUAUAAUCAGAAAGGAGGAAAGAUAUGAAA*[59]*UGUUAUCGUGGCAAUAAAAAAAG 1524
+                    *99885......58888...5777************888886666666666665544...*..55566689*************** PP
+
+>> Operon_1416  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (153) ?      0.68   20.3   0.6  cm        1       86 []        2735        2786 + .. 0.93    no 0.23
+
+                                                                                                 NC
+                    :<<~~~~~~>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 aug*[16]*cauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:      :AU  U  UAUAA   A U AAGA AAAGAAAG                   A GUAA   AAAAUG
+   Operon_1416 2735 AUU*[ 1]*AAUGCUACUAUAAAGGAUUUAAGACAAAGAAAG-------------------AUGUAAUCUAAAAUG 2786
+                    *96...6..68999*************************985...................6688*********** PP
+
+>> Operon_1457  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (154) ?      0.68   20.3   0.6  cm        1       86 []        2376        2427 + .. 0.93    no 0.23
+
+                                                                                                 NC
+                    :<<~~~~~~>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 aug*[16]*cauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    AU:      :AU  U  UAUAA   A U AAGA AAAGAAAG                   A GUAA   AAAAUG
+   Operon_1457 2376 AUU*[ 1]*AAUGCUACUAUAAAGGAUUUAAGACAAAGAAAG-------------------AUGUAAUCUAAAAUG 2427
+                    *96...6..68999*************************985...................6688*********** PP
+
+>> Operon_1361  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (155) ?      0.78   20.0   0.0  cm        1       86 []        2976        3033 + .. 0.94    no 0.31
+
+                        v  v      v  v                                                                     NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                      :  U: C++A G :A  : ++A G UAU         AAGA AAAGAA                     A GUAA   AAAAUG
+   Operon_1361 2976 CGUGAUAUCAAAUGCUACUAUAAAGGCUAU---------AAGACAAAGAA-------------------GGAUGUAAUCUAAAAUG 3033
+                    ******************************.........77999999986...................457899*********** PP
+
+>> Operon_1656  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (156) ?      0.89   19.7   0.0  cm        1       86 []         980        1047 + .. 0.70    no 0.37
+
+                     v                     v                                     v           v                      NC
+                    :<<<<<<<<__~~~~~>>>>>>>>--------------------------------<<<<<<___~~~~~...>>>>>>:::::::::::::::: CS
+  result_0.001    1 augcuuGaCGu*[2]*GuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAA*[1]*...gaccuCaaaGGuAAAaaAAAAU 85  
+                      :CU:GA:GU     :UC:AG:    UG  A         CAA    A GAA        + AA              AAAGG+AAA+AAAAAU
+   Operon_1656  980 GACCUCGAUGU*[4]*AUCGAGGCCGCUGUGAA-------GCAA----AUGAA--------UGAA*[3]*uug------AAAGGAAAAUAAAAAU 1046
+                    *********97..5..********999976443.......3333....33332........2222..2..333......89************** PP
+
+                      NC
+                    : CS
+  result_0.001   86 G 86  
+                    G
+   Operon_1656 1047 G 1047
+                    * PP
+
+>> Operon_990  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (157) ?      0.89   19.7   1.0  cm        1       86 []        2576        2638 + .. 0.81    no 0.29
+
+                     vv                    vv                                        NC
+                    :<<<<<<<<___~~~~~>>>>>>>>----------------~~~~~~::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuA*[1]*GuCaagcauuaUGaUAUAaUaUAA*[32]*aaaGGuAAAaaAAAAUG 86  
+                       CUUG:CG+A     G:CAAG  U+AU   A AAUAUAA      A AGGU AA+AAAAAUG
+    Operon_990 2576 GAACUUGCCGAA*[5]*GGCAAGCGUAAUAUAAAAAUAUAA*[ 6]*AGAGGU-AAUAAAAAUG 2638
+                    *********975..7..************988888888875...4..578885.556899**** PP
+
+>> Operon_16  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (158) ?      0.99   19.4   7.0  cm        1       86 []         317         384 + .. 0.90    no 0.24
+
+                     vv v  v    v  v vv                                                                    NC
+                   :<<<<<<<<____>>>>>>>>-------------------.-------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA.AGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86 
+                   A     :A GUA  U:     +UA GAUAUAAUAUA   A A AUAAAGAAAG                  AAGG A AAA AAAUG
+     Operon_16 317 AGGCUUGACGUAUAUUUGAAUAUACGAUAUAAUAUAUAUAgAAAUAAAGAAAG------------------AAGG-AUAAAGAAAUG 384
+                   *************************************999899999****997..................4666.44456789*** PP
+
+>> Operon_1731  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (159) ?       1.1   19.2   3.2  cm        1       86 []        1936        2003 + .. 0.90    no 0.26
+
+                         v vv    vv v                                                                        NC
+                    :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    A : U :  ++AC  : A : +U+  AUAUAAUAUA U   AAGAUAAAG AAG                    GG+     AAAAUG
+   Operon_1731 1936 AGUGUUGACAAACUAUUAUAUAUGAUAUAUAAUAUACUUguAAGAUAAAGGAAGA----------------GGUGGA----GAAAAUG 2003
+                    *************99**********************9999**********9974................456664....788**** PP
+
+>> Operon_861  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (160) ?       1.2   19.0   0.2  cm        1       86 []        1378        1519 + .. 0.84    no 0.38
+
+                         vvv        vvv                                      v        v                   NC
+                    :<<<<<<<<_~~~~~>>>>>>>>-.-------------------------------<<<~~~~~~>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCG*[3]*GuCaagcau.uaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGag*[10]*cuCaaaGGuAAAaaAAAAUG 86  
+                    A :: UGAC+     G    :: +  +UGAUAUAAUAUAAUCA  A   AG AAG   :      :U  A GG AA AAAAAA G
+    Operon_861 1378 AGUGUUGACA*[5]*G---GCAUAcCGUGAUAUAAUAUAAUCAGAAAGGAGGAAGA--U*[69]*AU-CAUGGCAAUAAAAAAAG 1519
+                    *988877775..3..3...333331689***************9888888888864..2...9..34.589************** PP
+
+>> Operon_935  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (161) ?       1.2   19.0   0.2  cm        1       86 []        1378        1519 + .. 0.84    no 0.38
+
+                         vvv        vvv                                      v        v                   NC
+                    :<<<<<<<<_~~~~~>>>>>>>>-.-------------------------------<<<~~~~~~>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCG*[3]*GuCaagcau.uaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGag*[10]*cuCaaaGGuAAAaaAAAAUG 86  
+                    A :: UGAC+     G    :: +  +UGAUAUAAUAUAAUCA  A   AG AAG   :      :U  A GG AA AAAAAA G
+    Operon_935 1378 AGUGUUGACA*[5]*G---GCAUAcCGUGAUAUAAUAUAAUCAGAAAGGAGGAAGA--U*[69]*AU-CAUGGCAAUAAAAAAAG 1519
+                    *988877775..3..3...333331689***************9888888888864..2...9..34.589************** PP
+
+>> Operon_1761  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (162) ?       1.6   18.2   0.0  cm        1       86 []        1824        1919 + .. 0.72    no 0.32
+
+                                                                                         v    v                     NC
+                    :<<<<<<<<____>>>>>>>>----------....---------......-----.--------<<<<<<____>>>>>>::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUA....aUaUAAUCA......AGAUA.AAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAA 84  
+                    A:G::U::CGU  G::A::C:UU U  UAU      UAUAA CA      A A A AAGAAA  G::::    A ::::C+AA  U   AAAAAA
+   Operon_1761 1824 AGGACUAGCGUGAGCUAGUCCUUUUUUUAUUgucgUUAUAACCAaaccacAAAAAuAAGAAA-AGUCCGCUUUAACGGACUAAAAUUUUAAAAAA 1917
+                    ***********************997777632222355666554334435334445777766.377777777777777778899999999***** PP
+
+                       NC
+                    :: CS
+  result_0.001   85 UG 86  
+                     G
+   Operon_1761 1918 AG 1919
+                    ** PP
+
+>> Operon_80  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (163) ?       1.7   18.2   4.6  cm        1       86 []         487         554 + .. 0.85    no 0.22
+
+                        v vv    vv v                                                                        NC
+                   :<<<<<<<<____>>>>>>>>------------------..--------------<<<<<<____>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUC..AAGAUAAAGAAAGGGaggucAAAAgaccuCaaaGGuAAAaaAAAAUG 86 
+                   A ::U :  ++AC  : A:: +U+  AUAUAAUAUA U   AAGAUAAA AAA                  A AGG+  AA  AAAUG
+     Operon_80 487 AGCAUUGACAAACUAUCAUGUAUGAUAUAUAAUAUACUUauAAGAUAAAUAAA------------------AGAGGA--AAUGAAAUG 554
+                   *********999988889********************944599999888876..................557764..446789*** PP
+
+>> Operon_6  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (164) ?       1.7   18.1   4.1  cm        1       86 []        1569        1651 + .. 0.93    no 0.25
+
+                      vv   vv    vv   vv                                  v             v                   NC
+                    :<<<<<<<<____>>>>>>>>--------------------------------<<<<<<.____>>>>>>::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGagguc.AAAAgaccuCaaaGGuAAAaaAAAAUG 86  
+                    +U  UU:   +    :AA  A++AUG UA  AUA AAU AA AUAA    A GG G :: A  A:: C C AAG +AAA  AAAAU 
+      Operon_6 1569 UUAUUUGCCUAGAAAUAAUCAAAAUGUUACCAUAGAAUAAAAAUAAU---AAGGAGGCAcAUUAUGUCAC-AAGAAAAACUAAAAUC 1651
+                    *******999999999*****************************64...44799999999999999999.8*************** PP
+
+>> Operon_1416  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (165) ?       1.7   18.1   0.1  cm        1       86 []         814         893 + .. 0.66    no 0.31
+
+                                                                                                                   NC
+                   :<<<<<<<<___._>>>>>>>>------------------....--------------<<<<<<____....>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuA.CGuCaagcauuaUGaUAUAaUaUAAUC....AAGAUAAAGAAAGGGaggucAAAA....gaccuCaaaGGuAAAaaAAAAUG 86 
+                   A::C :::C+U   G::: G::UU U  U U  UAUAAU     A  AUAAA AAA         AAA          + AGGU AA AAAAA G
+   Operon_1416 814 AGCCUCAGCAUUuUGCUGGGGCUUUUUUUGUGUUAUAAUAgaauAGAAUAAAAAAA--------CAAAuaga------UGAGGU-AAGAAAAACG 893
+                   *********87415********9877666666666666643222344555555555........23334555......678885.566999**** PP
+
+>> Operon_1457  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (166) ?       1.7   18.1   0.1  cm        1       86 []         455         534 + .. 0.66    no 0.31
+
+                                                                                                                   NC
+                   :<<<<<<<<___._>>>>>>>>------------------....--------------<<<<<<____....>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuA.CGuCaagcauuaUGaUAUAaUaUAAUC....AAGAUAAAGAAAGGGaggucAAAA....gaccuCaaaGGuAAAaaAAAAUG 86 
+                   A::C :::C+U   G::: G::UU U  U U  UAUAAU     A  AUAAA AAA         AAA          + AGGU AA AAAAA G
+   Operon_1457 455 AGCCUCAGCAUUuUGCUGGGGCUUUUUUUGUGUUAUAAUAgaauAGAAUAAAAAAA--------CAAAuaga------UGAGGU-AAGAAAAACG 534
+                   *********87415********9877666666666666643222344555555555........23334555......678885.566999**** PP
+
+>> Operon_1361  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (167) ?       1.8   18.0   0.2  cm        1       86 []         380         464 + .. 0.84    no 0.31
+
+                     v   vv      vv   v                                                                        NC
+                   :<<<<<<<<____>>>>>>>>-------------------.-------------<<<<<<..____>>>>>>..::::::::::::::::: CS
+  result_0.001   1 augcuuGaCGuACGuCaagcauuaUGaUAUAaUaUAAUCA.AGAUAAAGAAAGGGagguc..AAAAgaccuC..aaaGGuAAAaaAAAAUG 86 
+                   +U C:U  C+UA G  A:G AU+ U   AU    UAA CA  GAUAAAGAAA  ::::UC  A  AGA::::  A AGG+A AA AAAAUG
+   Operon_1361 380 UUCCCUUACAUA-GACAGGUAUAUU-CGAU----UAAACAuCGAUAAAGAAAAAUUCAUCcuAUUAGAUGAAgaAGAGGAAGAAGAAAAUG 464
+                   ************.*******99988.7777....77777767**********9999999986666666666611357899999******** PP
+
+>> Operon_520  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (168) ?       2.1   17.6   0.0  cm        1       86 []        1511        1571 + .. 0.91    no 0.39
+
+                                                                     NC
+                    :<<<<<<<<____>>>>>>>>----~~~~~~::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaU*[44]*aaaGGuAAAaaAAAAUG 86  
+                    A::::U::C+U CG::A:::: U U           +AAA+AAAAA G
+    Operon_520 1511 ACCGCUGGCAUUCGCUAGCGGGUUU*[20]*-UUCUAAAAUAAAAAAG 1571
+                    *********************8765...9...56677*********** PP
+
+>> Operon_1398  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (169) ?       2.4   17.3   0.0  cm        1       86 []         749         804 + .. 0.70    no 0.32
+
+                    v            v                                                                     NC
+                   :<<<<~~~~~~>>>>--------------------------------<<<<<<____...>>>>>>::::::::::::::::: CS
+  result_0.001   1 augcu*[12]*agcauuaUGaUAUAaUaUAAUCAAGAUAAAGAAAGGGaggucAAAA...gaccuCaaaGGuAAAaaAAAAUG 86 
+                     GC:      :GC U+AUG   UA+ AUAA          GAAAGG      AAAA         AAAGG AAAA AAAAUG
+   Operon_1398 749 GAGCC*[ 2]*GGCCUAAUGUCUUACCAUAA----------GAAAGG------AAAAuaa------AAAGG-AAAAUAAAAUG 804
+                   **998...5..899******99997777664..........344444......3333332......45666.88889****** PP
+
+>> Operon_1834  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (170) ?       2.4   17.3   0.0  cm        1       86 []        1860        1907 + .. 0.93    no 0.38
+
+                                                                          NC
+                    :<<<<<<<<____>>>>>>>>---------~~~~~~::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAU*[39]*aaaGGuAAAaaAAAAUG 86  
+                    A::: :::CG A G::: :::UU U  UAU        AG +AAA+ AAAA  
+   Operon_1834 1860 AGAGUCAGCGCAAGCUGGCUCUUUU-UUAU*[ 2]*GCAGUAAAAUUAAAAAA 1907
+                    **********************988.6665...9..579************** PP
+
+>> Operon_1398  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (171) ?       3.1   16.7   0.0  cm        1       86 []        1837        1898 + .. 0.88    no 0.32
+
+                         v          v                                     NC
+                    :<<<<<<<<____>>>>>>>>---------~~~~~~::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAU*[39]*aaaGGuAAAaaAAAAUG 86  
+                    A:::: ::C UA G:: ::::UU U  UAU           +AA AAAAAA G
+   Operon_1398 1837 ACCGCUGGCUUAUGCUUGCGGUUUUUUUAU*[17]*--CUAAAAUAAAAAAAG 1898
+                    *************************99998...7....556699999****** PP
+
+>> Operon_1900  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (172) ?       5.8   15.2   0.0  cm        1       86 []        1854        1916 + .. 0.87    no 0.33
+
+                                                                            NC
+                    :<<<<<<<<____>>>>>>>>-----------~~~~~~::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGaUAUAa*[37]*aaaGGuAAAaaAAAAUG 86  
+                    A:::::::C++  G:::::::UU U  UAU            G+A  AAAAAA G
+   Operon_1900 1854 ACCGCAGGCAAUAGCUUGCGGUUUUUUUAUUU*[15]*-UCUGAAUUAAAAAAAG 1916
+                    *************************9999854...8...566778889999**** PP
+
+>> Operon_1361  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (173) ?       7.9   14.5   0.0  cm        1       86 []         643         708 + .. 0.76    no 0.38
+
+                                                                             NC
+                   :<<<<~~~~~~>>>>-------------------~~~~~~::::::::::::::::: CS
+  result_0.001   1 augcu*[12]*agcauuaUGaUAUAaUaUAAUCA*[29]*aaaGGuAAAaaAAAAUG 86 
+                   +UGCU      AGCAUU+ G UAUA U  AA CA        AGGUA A  AAAAUG
+   Operon_1361 643 UUGCU*[11]*AGCAUUGAGUUAUAUU-CAACCA*[11]*GGAGGUAUACUAAAAUG 708
+                   ****9...6..9************655.555555...5..579************** PP
+
+>> Operon_1594  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (174) ?       8.6   14.3   0.0  cm        1       86 []        1837        1898 + .. 0.88    no 0.34
+
+                                                                       NC
+                    :<<<<<<<<____>>>>>>>>------~~~~~~::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGa*[42]*aaaGGuAAAaaAAAAUG 86  
+                    A:::::::C++  G:::::::UU U             +AA AAAAAA G
+   Operon_1594 1837 ACCGCAGGCAAUAGCUUGCGGUUUUUU*[20]*--CUAAAAUAAAAAAAG 1898
+                    **********************98865...8....556699999****** PP
+
+>> Operon_142  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (175) ?       9.3   14.1   0.0  cm        1       86 []        1845        1897 + .. 0.82    no 0.28
+
+                                                                       NC
+                    :<<<<<<<<____>>>>>>>>------~~~~~~::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuCaagcauuaUGa*[42]*aaaGGuAAAaaAAAAUG 86  
+                    +U::UUGAC    GUCAA::A++ UG            +A AAAAAAA G
+    Operon_142 1845 UUUGUUGAC----GUCAACAAAAUUGG*[15]*--UAAAAUAAAAAAAAG 1897
+                    *********....*********99986...7....34446667889999* PP
+
+>> Operon_1431  
+  rank     E-value  score  bias mdl mdl from   mdl to       seq from      seq to       acc trunc   gc
+ -----   --------- ------ ----- --- -------- --------    ----------- -----------      ---- ----- ----
+ (176) ?       9.9   13.9   0.4  cm        1       86 []        2239        2293 + .. 0.68    no 0.29
+
+                     v                   v                                        NC
+                    :<<<<<<<<____>>>.>>>>>----------------~~~~~~::::::::::::::::: CS
+  result_0.001    1 augcuuGaCGuACGuC.aagcauuaUGaUAUAaUaUAA*[32]*aaaGGuAAAaaAAAAUG 86  
+                    A  :U G: G+   :C  A:  ++A  A AUAAU  AA      A  GGUAAA+ AAAAUG
+   Operon_1431 2239 AUGAUUGCGGAUAUGCcGAUUUAAAA-AAAUAAUGAAA*[ 1]*AGGGGUAAAUGAAAAUG 2293
+                    *9988886655555541444444443.66666666555...4..789************** PP
+
+
+
+Internal CM pipeline statistics summary:
+----------------------------------------
+Query model(s):                                                  1  (86 consensus positions)
+Target sequences:                                              112  (459100 residues searched)
+Target sequences re-searched for truncated hits:               112  (30912 residues re-searched)
+Windows   passing  local HMM SSV           filter:            2031  (0.669); expected (0.35)
+Windows   passing  local HMM Viterbi       filter:                  (off)
+Windows   passing  local HMM Viterbi  bias filter:                  (off)
+Windows   passing  local HMM Forward       filter:            1182  (0.42); expected (0.02)
+Windows   passing  local HMM Forward  bias filter:             527  (0.2034); expected (0.02)
+Windows   passing glocal HMM Forward       filter:             273  (0.1912); expected (0.02)
+Windows   passing glocal HMM Forward  bias filter:             251  (0.1766); expected (0.02)
+Envelopes passing glocal HMM envelope defn filter:             352  (0.06887); expected (0.02)
+Envelopes passing  local CM  CYK           filter:             197  (0.03409); expected (0.0001)
+Total CM hits reported:                                        176  (0.02806); includes 3 truncated hit(s)
+
+# CPU time: 5.50u 0.06s 00:00:05.56 Elapsed: 00:00:01.48
+# Alignment of 120 hits satisfying inclusion thresholds saved to: /home/maximilian/PycharmProjects/CRISPR_ecrRNA/Aca_NZ/Aca12/Aca12_workflow/Aca12_100_upstream.fa.motif.h1_1.out/results/result_0.001_1.align
+//
+[ok]

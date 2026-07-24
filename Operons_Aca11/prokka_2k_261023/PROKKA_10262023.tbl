@@ -1,0 +1,2919 @@
+>Feature Operon_7
+87	431	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00001
+			product	hypothetical protein
+424	1290	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00002
+			product	hypothetical protein
+1613	1918	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00003
+			product	hypothetical protein
+2001	2192	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00004
+			note	
+			product	hypothetical protein
+2342	2731	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00005
+			product	hypothetical protein
+2742	3353	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00006
+			product	hypothetical protein
+3409	3651	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00007
+			product	hypothetical protein
+3691	4068	CDS
+			db_xref	COG:COG0629
+			gene	ssb_1
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P66854
+			locus_tag	BDCNCFGE_00008
+			product	Single-stranded DNA-binding protein
+>Feature Operon_36
+972	1	CDS
+			EC_number	3.6.4.12
+			db_xref	COG:COG2255
+			gene	ruvB
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:Q97SR6
+			locus_tag	BDCNCFGE_00009
+			product	Holliday junction ATP-dependent DNA helicase RuvB
+1259	1405	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00010
+			product	hypothetical protein
+1474	1599	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00011
+			product	hypothetical protein
+1541	2269	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00012
+			note	
+			product	hypothetical protein
+3466	2402	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00013
+			product	hypothetical protein
+3706	3476	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00014
+			product	hypothetical protein
+4003	3722	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00015
+			product	hypothetical protein
+4261	4013	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00016
+			product	hypothetical protein
+>Feature Operon_42
+21	323	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00017
+			product	hypothetical protein
+336	659	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00018
+			product	hypothetical protein
+660	1505	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00019
+			product	hypothetical protein
+1714	1866	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00020
+			product	hypothetical protein
+2001	2753	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00021
+			note	
+			product	hypothetical protein
+2833	3066	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00022
+			product	hypothetical protein
+3050	3481	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00023
+			product	hypothetical protein
+3510	3728	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00024
+			product	hypothetical protein
+3688	4149	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00025
+			product	hypothetical protein
+4121	4453	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00026
+			product	hypothetical protein
+>Feature Operon_55
+216	341	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00027
+			product	hypothetical protein
+283	1011	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00028
+			note	
+			product	hypothetical protein
+2153	1149	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00029
+			product	hypothetical protein
+2393	2163	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00030
+			product	hypothetical protein
+2697	2416	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00031
+			product	hypothetical protein
+2981	2709	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00032
+			product	hypothetical protein
+>Feature Operon_79
+271	1032	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00033
+			product	hypothetical protein
+1163	1321	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00034
+			product	hypothetical protein
+1709	1861	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00035
+			product	hypothetical protein
+2001	2753	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00036
+			note	
+			product	hypothetical protein
+3019	2795	CDS
+			EC_number	1.11.1.22
+			gene	gpx1
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P74250
+			locus_tag	BDCNCFGE_00037
+			product	Hydroperoxy fatty acid reductase gpx1
+>Feature Operon_96
+271	1032	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00038
+			product	hypothetical protein
+1163	1321	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00039
+			product	hypothetical protein
+1709	1861	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00040
+			product	hypothetical protein
+2001	2753	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00041
+			note	
+			product	hypothetical protein
+4300	2846	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00042
+			product	hypothetical protein
+4637	4428	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00043
+			product	hypothetical protein
+>Feature Operon_116
+404	778	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00044
+			product	hypothetical protein
+792	1532	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00045
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00046
+			product	hypothetical protein
+2001	2741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00047
+			note	
+			product	hypothetical protein
+>Feature Operon_132
+72	404	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00048
+			product	hypothetical protein
+407	1363	CDS
+			EC_number	3.5.1.28
+			gene	lytA_1
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00049
+			product	Autolysin
+1687	1923	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00050
+			product	hypothetical protein
+2001	2192	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00051
+			note	
+			product	hypothetical protein
+2343	2729	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00052
+			product	hypothetical protein
+2740	3351	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00053
+			product	hypothetical protein
+3768	3679	tRNA
+			inference	COORDINATES:profile:Aragorn:001002
+			locus_tag	BDCNCFGE_00054
+			product	tRNA-Ser(gga)
+>Feature Operon_146
+1389	1535	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00055
+			product	hypothetical protein
+1604	1729	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00056
+			product	hypothetical protein
+1671	2393	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00057
+			note	
+			product	hypothetical protein
+3516	2530	CDS
+			EC_number	3.5.1.28
+			gene	lytA_2
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00058
+			product	Autolysin
+3851	3522	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00059
+			product	hypothetical protein
+4152	3853	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00060
+			product	hypothetical protein
+>Feature Operon_152
+305	577	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00061
+			product	hypothetical protein
+606	938	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00062
+			product	hypothetical protein
+967	1293	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00063
+			product	hypothetical protein
+1346	1861	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00064
+			product	hypothetical protein
+2001	2399	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00065
+			product	hypothetical protein
+2415	2621	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00066
+			note	
+			product	hypothetical protein
+2618	2863	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00067
+			product	hypothetical protein
+2868	3008	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00068
+			product	hypothetical protein
+3005	3751	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00069
+			product	hypothetical protein
+3745	4608	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00070
+			product	hypothetical protein
+4605	5327	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00071
+			product	hypothetical protein
+5333	5695	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00072
+			product	hypothetical protein
+5711	6637	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00073
+			product	hypothetical protein
+6644	6994	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00074
+			product	hypothetical protein
+6987	7457	CDS
+			db_xref	COG:COG0629
+			gene	ssb_2
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P66854
+			locus_tag	BDCNCFGE_00075
+			product	Single-stranded DNA-binding protein
+7583	7855	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00076
+			product	hypothetical protein
+7842	8225	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00077
+			product	hypothetical protein
+8218	8724	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00078
+			product	hypothetical protein
+8731	9123	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00079
+			product	hypothetical protein
+>Feature Operon_169
+54	200	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00080
+			product	hypothetical protein
+214	492	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00081
+			product	hypothetical protein
+497	730	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00082
+			product	hypothetical protein
+734	1471	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00083
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00084
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00085
+			note	
+			product	hypothetical protein
+>Feature Operon_174
+17	226	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00086
+			product	hypothetical protein
+229	507	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00087
+			product	hypothetical protein
+517	1521	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00088
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00089
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00090
+			note	
+			product	hypothetical protein
+2882	3382	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00091
+			product	hypothetical protein
+3395	3772	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00092
+			product	hypothetical protein
+3769	3978	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00093
+			product	hypothetical protein
+>Feature Operon_188
+216	341	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00094
+			product	hypothetical protein
+283	1011	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00095
+			note	
+			product	hypothetical protein
+2153	1149	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00096
+			product	hypothetical protein
+2393	2163	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00097
+			product	hypothetical protein
+2690	2412	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00098
+			product	hypothetical protein
+2983	2702	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00099
+			product	hypothetical protein
+>Feature Operon_203
+312	758	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00100
+			product	hypothetical protein
+823	1047	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00101
+			product	hypothetical protein
+1230	1619	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00102
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00103
+			note	
+			product	hypothetical protein
+2851	3126	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00104
+			product	hypothetical protein
+4363	3296	CDS
+			gene	xerC_1
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01808
+			locus_tag	BDCNCFGE_00105
+			product	Tyrosine recombinase XerC
+4735	4484	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00106
+			product	hypothetical protein
+>Feature Operon_222
+7	339	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00107
+			product	hypothetical protein
+342	1298	CDS
+			EC_number	3.5.1.28
+			gene	lytA_3
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00108
+			product	Autolysin
+1559	1894	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00109
+			product	hypothetical protein
+2001	2450	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00110
+			note	
+			product	hypothetical protein
+2652	2891	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00111
+			product	hypothetical protein
+3218	3754	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00112
+			product	hypothetical protein
+>Feature Operon_228
+21	437	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00113
+			product	hypothetical protein
+434	763	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00114
+			product	hypothetical protein
+778	1515	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00115
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00116
+			note	
+			product	hypothetical protein
+>Feature Operon_256
+287	547	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00117
+			product	hypothetical protein
+611	1591	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00118
+			product	hypothetical protein
+2001	2195	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00119
+			note	
+			product	hypothetical protein
+>Feature Operon_257
+161	574	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00120
+			product	hypothetical protein
+617	880	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00121
+			product	hypothetical protein
+953	1588	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00122
+			product	hypothetical protein
+1736	1849	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00123
+			product	hypothetical protein
+2001	2195	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00124
+			note	
+			product	hypothetical protein
+2416	2343	tRNA
+			inference	COORDINATES:profile:Aragorn:001002
+			locus_tag	BDCNCFGE_00125
+			product	tRNA-Arg(ccg)
+>Feature Operon_280
+214	444	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00126
+			product	hypothetical protein
+454	1458	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00127
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00128
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00129
+			note	
+			product	hypothetical protein
+2883	3305	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00130
+			product	hypothetical protein
+3305	3676	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00131
+			product	hypothetical protein
+3673	3882	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00132
+			product	hypothetical protein
+>Feature Operon_292
+52	330	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00133
+			product	hypothetical protein
+333	1289	CDS
+			EC_number	3.5.1.28
+			gene	lytA_4
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00134
+			product	Autolysin
+1611	1916	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00135
+			product	hypothetical protein
+2001	2192	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00136
+			note	
+			product	hypothetical protein
+2335	2724	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00137
+			product	hypothetical protein
+2735	3337	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00138
+			product	hypothetical protein
+>Feature Operon_296
+155	433	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00139
+			product	hypothetical protein
+443	1462	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00140
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00141
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00142
+			note	
+			product	hypothetical protein
+2752	3057	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00143
+			product	hypothetical protein
+3068	3454	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00144
+			product	hypothetical protein
+3417	3719	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00145
+			product	hypothetical protein
+>Feature Operon_322
+399	656	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00146
+			product	hypothetical protein
+659	1525	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00147
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00148
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00149
+			note	
+			product	hypothetical protein
+>Feature Operon_345
+237	992	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00150
+			product	hypothetical protein
+1057	1281	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00151
+			product	hypothetical protein
+1611	1916	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00152
+			product	hypothetical protein
+2001	2192	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00153
+			note	
+			product	hypothetical protein
+2340	2732	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00154
+			product	hypothetical protein
+2743	3345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00155
+			product	hypothetical protein
+>Feature Operon_367
+77	622	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00156
+			product	hypothetical protein
+641	1588	CDS
+			EC_number	3.5.1.28
+			gene	lytA_5
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00157
+			product	Autolysin
+2001	2201	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00158
+			note	
+			product	hypothetical protein
+2413	2342	tRNA
+			inference	COORDINATES:profile:Aragorn:001002
+			locus_tag	BDCNCFGE_00159
+			product	tRNA-Arg(ccg)
+>Feature Operon_369
+428	637	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00160
+			product	hypothetical protein
+628	807	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00161
+			product	hypothetical protein
+1144	1590	CDS
+			EC_number	3.5.1.28
+			gene	lytA_6
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00162
+			product	Autolysin
+2001	2201	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00163
+			note	
+			product	hypothetical protein
+2413	2340	tRNA
+			inference	COORDINATES:profile:Aragorn:001002
+			locus_tag	BDCNCFGE_00164
+			product	tRNA-Arg(ccg)
+>Feature Operon_376
+19	435	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00165
+			product	hypothetical protein
+432	761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00166
+			product	hypothetical protein
+776	1513	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00167
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00168
+			note	
+			product	hypothetical protein
+4598	3525	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00169
+			product	hypothetical protein
+>Feature Operon_386
+939	1085	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00170
+			product	hypothetical protein
+1154	1279	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00171
+			product	hypothetical protein
+1221	1949	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00172
+			note	
+			product	hypothetical protein
+3091	2087	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00173
+			product	hypothetical protein
+3331	3101	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00174
+			product	hypothetical protein
+3635	3354	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00175
+			product	hypothetical protein
+>Feature Operon_410
+311	457	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00176
+			product	hypothetical protein
+526	651	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00177
+			product	hypothetical protein
+593	1321	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00178
+			note	
+			product	hypothetical protein
+2464	1460	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00179
+			product	hypothetical protein
+2752	2474	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00180
+			product	hypothetical protein
+3044	2766	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00181
+			product	hypothetical protein
+3275	3054	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00182
+			product	hypothetical protein
+>Feature Operon_412
+61	234	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00183
+			product	hypothetical protein
+238	516	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00184
+			product	hypothetical protein
+526	1527	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00185
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00186
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00187
+			note	
+			product	hypothetical protein
+2845	3336	CDS
+			db_xref	COG:COG1132
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P9WQJ1
+			locus_tag	BDCNCFGE_00188
+			product	putative ABC transporter ATP-binding protein
+>Feature Operon_417
+399	656	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00189
+			product	hypothetical protein
+659	1525	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00190
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00191
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00192
+			note	
+			product	hypothetical protein
+4088	3006	CDS
+			db_xref	COG:COG0582
+			gene	intQ
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P76168
+			locus_tag	BDCNCFGE_00193
+			product	Putative defective protein IntQ
+4590	4207	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00194
+			product	hypothetical protein
+>Feature Operon_438
+180	437	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00195
+			product	hypothetical protein
+440	1306	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00196
+			product	hypothetical protein
+1612	1917	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00197
+			product	hypothetical protein
+2001	2192	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00198
+			note	
+			product	hypothetical protein
+2348	2737	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00199
+			product	hypothetical protein
+2686	3360	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00200
+			product	hypothetical protein
+3425	3790	CDS
+			db_xref	COG:COG0629
+			gene	ssb_3
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P66854
+			locus_tag	BDCNCFGE_00201
+			product	Single-stranded DNA-binding protein
+>Feature Operon_458
+295	1443	CDS
+			gene	xerC_2
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01808
+			locus_tag	BDCNCFGE_00202
+			product	Tyrosine recombinase XerC
+1786	1932	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00203
+			product	hypothetical protein
+2001	2126	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00204
+			product	hypothetical protein
+2068	2796	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00205
+			note	
+			product	hypothetical protein
+3939	2935	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00206
+			product	hypothetical protein
+4227	3949	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00207
+			product	hypothetical protein
+4519	4241	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00208
+			product	hypothetical protein
+4750	4529	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00209
+			product	hypothetical protein
+>Feature Operon_476
+198	455	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00210
+			product	hypothetical protein
+458	1345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00211
+			product	hypothetical protein
+1516	1671	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00212
+			product	hypothetical protein
+1810	2547	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00213
+			note	
+			product	hypothetical protein
+2847	3119	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00214
+			product	hypothetical protein
+4535	3126	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00215
+			product	hypothetical protein
+>Feature Operon_483
+41	199	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00216
+			product	hypothetical protein
+359	610	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00217
+			product	hypothetical protein
+627	869	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00218
+			product	hypothetical protein
+983	1315	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00219
+			product	hypothetical protein
+1343	1882	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00220
+			product	hypothetical protein
+2001	2399	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00221
+			product	hypothetical protein
+2415	2621	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00222
+			note	
+			product	hypothetical protein
+2618	2878	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00223
+			product	hypothetical protein
+2868	3008	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00224
+			product	hypothetical protein
+3005	3751	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00225
+			product	hypothetical protein
+3745	4608	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00226
+			product	hypothetical protein
+4605	5327	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00227
+			product	hypothetical protein
+5333	5695	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00228
+			product	hypothetical protein
+5710	6636	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00229
+			product	hypothetical protein
+6643	6993	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00230
+			product	hypothetical protein
+6986	7396	CDS
+			db_xref	COG:COG0629
+			gene	ssb_4
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P66854
+			locus_tag	BDCNCFGE_00231
+			product	Single-stranded DNA-binding protein
+7470	7967	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00232
+			product	hypothetical protein
+7954	8337	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00233
+			product	hypothetical protein
+8330	8824	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00234
+			product	hypothetical protein
+8843	9235	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00235
+			product	hypothetical protein
+9241	9390	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00236
+			product	hypothetical protein
+>Feature Operon_495
+77	616	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00237
+			product	hypothetical protein
+634	1590	CDS
+			EC_number	3.5.1.28
+			gene	lytA_7
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00238
+			product	Autolysin
+1737	1850	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00239
+			product	hypothetical protein
+2001	2195	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00240
+			note	
+			product	hypothetical protein
+3475	2384	CDS
+			gene	xerC_3
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01808
+			locus_tag	BDCNCFGE_00241
+			product	Tyrosine recombinase XerC
+4172	3594	CDS
+			EC_number	3.4.21.88
+			gene	lexA
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_00015
+			locus_tag	BDCNCFGE_00242
+			product	LexA repressor
+>Feature Operon_500
+601	140	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00243
+			product	hypothetical protein
+822	1505	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00244
+			product	hypothetical protein
+1786	1932	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00245
+			product	hypothetical protein
+2001	2126	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00246
+			product	hypothetical protein
+2068	2796	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00247
+			note	
+			product	hypothetical protein
+3787	2921	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00248
+			product	hypothetical protein
+4124	3780	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00249
+			product	hypothetical protein
+4527	4111	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00250
+			product	hypothetical protein
+>Feature Operon_527
+1315	413	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00251
+			product	hypothetical protein
+1786	1932	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00252
+			product	hypothetical protein
+2001	2126	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00253
+			product	hypothetical protein
+2068	2796	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00254
+			note	
+			product	hypothetical protein
+3881	2916	CDS
+			EC_number	3.5.1.28
+			gene	lytA_8
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00255
+			product	Autolysin
+4216	3884	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00256
+			product	hypothetical protein
+4636	4220	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00257
+			product	hypothetical protein
+>Feature Operon_531
+479	1162	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00258
+			product	hypothetical protein
+1445	1591	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00259
+			product	hypothetical protein
+1660	1785	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00260
+			product	hypothetical protein
+1727	2455	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00261
+			note	
+			product	hypothetical protein
+3446	2580	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00262
+			product	hypothetical protein
+3783	3439	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00263
+			product	hypothetical protein
+4186	3770	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00264
+			product	hypothetical protein
+>Feature Operon_552
+178	510	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00265
+			product	hypothetical protein
+513	1379	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00266
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00267
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00268
+			note	
+			product	hypothetical protein
+>Feature Operon_557
+33	416	CDS
+			EC_number	3.5.1.28
+			gene	lytA_9
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00269
+			product	Autolysin
+580	828	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00270
+			product	hypothetical protein
+983	1315	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00271
+			product	hypothetical protein
+1343	1882	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00272
+			product	hypothetical protein
+2001	2399	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00273
+			product	hypothetical protein
+2415	2621	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00274
+			note	
+			product	hypothetical protein
+2618	2878	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00275
+			product	hypothetical protein
+2868	3008	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00276
+			product	hypothetical protein
+3005	3751	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00277
+			product	hypothetical protein
+3745	4608	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00278
+			product	hypothetical protein
+4605	5327	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00279
+			product	hypothetical protein
+5333	5692	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00280
+			product	hypothetical protein
+5708	6634	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00281
+			product	hypothetical protein
+6641	6991	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00282
+			product	hypothetical protein
+6984	7454	CDS
+			db_xref	COG:COG0629
+			gene	ssbA
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P37455
+			locus_tag	BDCNCFGE_00283
+			product	Single-stranded DNA-binding protein A
+7467	7964	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00284
+			product	hypothetical protein
+7951	8334	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00285
+			product	hypothetical protein
+8327	8821	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00286
+			product	hypothetical protein
+8840	9232	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00287
+			product	hypothetical protein
+9238	9621	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00288
+			product	hypothetical protein
+9625	9816	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00289
+			product	hypothetical protein
+9821	10057	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00290
+			product	hypothetical protein
+10061	10285	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00291
+			product	hypothetical protein
+10289	10510	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00292
+			product	hypothetical protein
+10507	10764	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00293
+			product	hypothetical protein
+10984	11427	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00294
+			product	hypothetical protein
+11381	11584	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00295
+			product	hypothetical protein
+11578	11781	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00296
+			product	hypothetical protein
+11778	11966	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00297
+			product	hypothetical protein
+11956	12381	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00298
+			product	hypothetical protein
+13180	13626	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00299
+			product	hypothetical protein
+>Feature Operon_567
+245	523	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00300
+			product	hypothetical protein
+677	1009	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00301
+			product	hypothetical protein
+1037	1324	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00302
+			product	hypothetical protein
+1343	1882	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00303
+			product	hypothetical protein
+2001	2399	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00304
+			product	hypothetical protein
+2415	2621	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00305
+			note	
+			product	hypothetical protein
+2618	2878	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00306
+			product	hypothetical protein
+2868	3008	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00307
+			product	hypothetical protein
+3005	3751	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00308
+			product	hypothetical protein
+3745	4608	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00309
+			product	hypothetical protein
+4605	5327	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00310
+			product	hypothetical protein
+5333	5695	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00311
+			product	hypothetical protein
+5711	6640	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00312
+			product	hypothetical protein
+6645	6995	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00313
+			product	hypothetical protein
+6988	7458	CDS
+			db_xref	COG:COG0629
+			gene	ssb_5
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P66854
+			locus_tag	BDCNCFGE_00314
+			product	Single-stranded DNA-binding protein
+7471	7968	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00315
+			product	hypothetical protein
+7955	8338	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00316
+			product	hypothetical protein
+8331	8825	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00317
+			product	hypothetical protein
+8844	9236	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00318
+			product	hypothetical protein
+9242	9625	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00319
+			product	hypothetical protein
+9629	9826	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00320
+			product	hypothetical protein
+9840	10064	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00321
+			product	hypothetical protein
+10068	10289	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00322
+			product	hypothetical protein
+10286	10765	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00323
+			product	hypothetical protein
+10762	11172	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00324
+			product	hypothetical protein
+11156	11359	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00325
+			product	hypothetical protein
+11353	11556	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00326
+			product	hypothetical protein
+11553	11744	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00327
+			product	hypothetical protein
+11734	12159	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00328
+			product	hypothetical protein
+12954	13400	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00329
+			product	hypothetical protein
+>Feature Operon_572
+69	797	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00330
+			note	
+			product	hypothetical protein
+1942	938	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00331
+			product	hypothetical protein
+2182	1952	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00332
+			product	hypothetical protein
+2479	2198	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00333
+			product	hypothetical protein
+2757	2488	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00334
+			product	hypothetical protein
+>Feature Operon_585
+315	572	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00335
+			product	hypothetical protein
+575	1525	CDS
+			EC_number	3.5.1.28
+			gene	lytA_10
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00336
+			product	Autolysin
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00337
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00338
+			note	
+			product	hypothetical protein
+>Feature Operon_594
+271	519	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00339
+			product	hypothetical protein
+677	1009	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00340
+			product	hypothetical protein
+1037	1324	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00341
+			product	hypothetical protein
+1343	1882	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00342
+			product	hypothetical protein
+2001	2399	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00343
+			product	hypothetical protein
+2415	2621	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00344
+			note	
+			product	hypothetical protein
+2618	2878	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00345
+			product	hypothetical protein
+3005	3751	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00346
+			product	hypothetical protein
+3745	4608	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00347
+			product	hypothetical protein
+>Feature Operon_607
+318	431	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00348
+			product	hypothetical protein
+458	1477	CDS
+			EC_number	3.5.1.28
+			gene	lytA_11
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00349
+			product	Autolysin
+1637	1879	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00350
+			product	hypothetical protein
+2001	2399	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00351
+			product	hypothetical protein
+2414	2620	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00352
+			note	
+			product	hypothetical protein
+2617	2862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00353
+			product	hypothetical protein
+2863	3003	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00354
+			product	hypothetical protein
+3000	3731	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00355
+			product	hypothetical protein
+3725	4588	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00356
+			product	hypothetical protein
+4585	5307	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00357
+			product	hypothetical protein
+5310	5675	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00358
+			product	hypothetical protein
+5692	6618	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00359
+			product	hypothetical protein
+6625	6975	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00360
+			product	hypothetical protein
+6968	7438	CDS
+			db_xref	COG:COG0629
+			gene	ssb_6
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P66854
+			locus_tag	BDCNCFGE_00361
+			product	Single-stranded DNA-binding protein
+7451	7948	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00362
+			product	hypothetical protein
+7935	8318	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00363
+			product	hypothetical protein
+8311	8805	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00364
+			product	hypothetical protein
+>Feature Operon_611
+67	444	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00365
+			product	hypothetical protein
+441	770	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00366
+			product	hypothetical protein
+785	1522	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00367
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00368
+			product	hypothetical protein
+2001	2741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00369
+			note	
+			product	hypothetical protein
+3143	3448	CDS
+			EC_number	2.8.1.-
+			db_xref	COG:COG0607
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:D3RPB9
+			locus_tag	BDCNCFGE_00370
+			product	Sulfurtransferase
+4035	3508	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00371
+			product	hypothetical protein
+4627	4265	CDS
+			EC_number	3.6.1.-
+			gene	cof
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01847
+			locus_tag	BDCNCFGE_00372
+			product	HMP-PP phosphatase
+>Feature Operon_616
+51	176	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00373
+			product	hypothetical protein
+118	846	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00374
+			note	
+			product	hypothetical protein
+2322	1318	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00375
+			product	hypothetical protein
+2562	2332	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00376
+			product	hypothetical protein
+2808	2578	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00377
+			product	hypothetical protein
+>Feature Operon_619
+1742	1888	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00378
+			product	hypothetical protein
+1957	2082	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00379
+			product	hypothetical protein
+2024	2752	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00380
+			note	
+			product	hypothetical protein
+3880	2879	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00381
+			product	hypothetical protein
+4120	3890	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00382
+			product	hypothetical protein
+4417	4136	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00383
+			product	hypothetical protein
+>Feature Operon_629
+65	658	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00384
+			product	hypothetical protein
+1102	1569	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00385
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00386
+			product	hypothetical protein
+2001	2741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00387
+			note	
+			product	hypothetical protein
+2878	3138	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00388
+			product	hypothetical protein
+>Feature Operon_642
+40	441	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00389
+			product	hypothetical protein
+443	778	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00390
+			product	hypothetical protein
+778	1515	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00391
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00392
+			note	
+			product	hypothetical protein
+>Feature Operon_647
+157	312	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00393
+			product	hypothetical protein
+309	839	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00394
+			product	hypothetical protein
+1714	1866	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00395
+			product	hypothetical protein
+2001	2747	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00396
+			note	
+			product	hypothetical protein
+3599	2910	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00397
+			product	hypothetical protein
+>Feature Operon_652
+32	394	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00398
+			product	hypothetical protein
+408	665	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00399
+			product	hypothetical protein
+668	1534	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00400
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00401
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00402
+			note	
+			product	hypothetical protein
+>Feature Operon_653
+23	439	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00403
+			product	hypothetical protein
+436	765	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00404
+			product	hypothetical protein
+780	1517	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00405
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00406
+			note	
+			product	hypothetical protein
+>Feature Operon_660
+95	352	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00407
+			product	hypothetical protein
+355	1305	CDS
+			EC_number	3.5.1.28
+			gene	lytA_12
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00408
+			product	Autolysin
+1612	1917	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00409
+			product	hypothetical protein
+2001	2192	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00410
+			note	
+			product	hypothetical protein
+2348	2737	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00411
+			product	hypothetical protein
+2749	3360	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00412
+			product	hypothetical protein
+>Feature Operon_673
+126	308	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00413
+			product	hypothetical protein
+331	1182	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00414
+			product	hypothetical protein
+1369	1920	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00415
+			product	hypothetical protein
+2001	2207	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00416
+			note	
+			product	hypothetical protein
+2194	2793	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00417
+			product	hypothetical protein
+>Feature Operon_682
+622	768	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00418
+			product	hypothetical protein
+837	962	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00419
+			product	hypothetical protein
+904	1632	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00420
+			note	
+			product	hypothetical protein
+2765	1764	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00421
+			product	hypothetical protein
+3053	2775	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00422
+			product	hypothetical protein
+3473	3057	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00423
+			product	hypothetical protein
+>Feature Operon_689
+216	542	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00424
+			product	hypothetical protein
+539	1384	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00425
+			product	hypothetical protein
+1717	1869	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00426
+			product	hypothetical protein
+2001	2747	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00427
+			note	
+			product	hypothetical protein
+2783	3064	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00428
+			product	hypothetical protein
+>Feature Operon_702
+321	578	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00429
+			product	hypothetical protein
+580	1536	CDS
+			EC_number	3.5.1.28
+			gene	lytA_13
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00430
+			product	Autolysin
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00431
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00432
+			note	
+			product	hypothetical protein
+2986	3243	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00433
+			product	hypothetical protein
+>Feature Operon_709
+427	573	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00434
+			product	hypothetical protein
+642	767	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00435
+			product	hypothetical protein
+709	1437	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00436
+			note	
+			product	hypothetical protein
+2563	1559	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00437
+			product	hypothetical protein
+2851	2573	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00438
+			product	hypothetical protein
+3270	2854	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00439
+			product	hypothetical protein
+>Feature Operon_723
+24	440	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00440
+			product	hypothetical protein
+437	766	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00441
+			product	hypothetical protein
+781	1518	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00442
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00443
+			note	
+			product	hypothetical protein
+>Feature Operon_729
+253	510	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00444
+			product	hypothetical protein
+520	1539	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00445
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00446
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00447
+			note	
+			product	hypothetical protein
+>Feature Operon_760
+73	333	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00448
+			product	hypothetical protein
+428	796	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00449
+			product	hypothetical protein
+811	1548	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00450
+			product	hypothetical protein
+1708	1863	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00451
+			product	hypothetical protein
+2001	2741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00452
+			note	
+			product	hypothetical protein
+>Feature Operon_769
+175	1161	CDS
+			EC_number	3.5.1.28
+			gene	lytA_14
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00453
+			product	Autolysin
+1368	1919	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00454
+			product	hypothetical protein
+2001	2207	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00455
+			note	
+			product	hypothetical protein
+2225	2338	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00456
+			product	hypothetical protein
+2578	2802	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00457
+			product	hypothetical protein
+>Feature Operon_792
+57	386	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00458
+			product	hypothetical protein
+392	1378	CDS
+			EC_number	3.5.1.28
+			gene	lytA_15
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00459
+			product	Autolysin
+1688	1924	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00460
+			product	hypothetical protein
+2001	2192	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00461
+			note	
+			product	hypothetical protein
+2343	2732	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00462
+			product	hypothetical protein
+2743	3345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00463
+			product	hypothetical protein
+>Feature Operon_797
+517	663	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00464
+			product	hypothetical protein
+732	857	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00465
+			product	hypothetical protein
+799	1527	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00466
+			note	
+			product	hypothetical protein
+2619	1654	CDS
+			EC_number	3.5.1.28
+			gene	lytA_16
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00467
+			product	Autolysin
+2954	2619	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00468
+			product	hypothetical protein
+3378	2938	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00469
+			product	hypothetical protein
+>Feature Operon_823
+28	147	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00470
+			product	hypothetical protein
+149	481	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00471
+			product	hypothetical protein
+484	1470	CDS
+			EC_number	3.5.1.28
+			gene	lytA_17
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00472
+			product	Autolysin
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00473
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00474
+			note	
+			product	hypothetical protein
+4259	2814	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00475
+			product	hypothetical protein
+4609	4403	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00476
+			product	hypothetical protein
+>Feature Operon_844
+29	694	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00477
+			product	hypothetical protein
+1717	1869	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00478
+			product	hypothetical protein
+2001	2747	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00479
+			note	
+			product	hypothetical protein
+>Feature Operon_866
+317	577	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00480
+			product	hypothetical protein
+640	1590	CDS
+			EC_number	3.5.1.28
+			gene	lytA_18
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00481
+			product	Autolysin
+2001	2195	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00482
+			note	
+			product	hypothetical protein
+2444	2531	tRNA
+			inference	COORDINATES:profile:Aragorn:001002
+			locus_tag	BDCNCFGE_00483
+			product	tRNA-Ser(cga)
+2627	2965	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00484
+			product	hypothetical protein
+>Feature Operon_882
+186	371	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00485
+			product	hypothetical protein
+385	1173	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00486
+			product	hypothetical protein
+1368	1919	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00487
+			product	hypothetical protein
+2001	2207	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00488
+			note	
+			product	hypothetical protein
+>Feature Operon_888
+172	1158	CDS
+			EC_number	3.5.1.28
+			gene	lytA_19
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00489
+			product	Autolysin
+1365	1916	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00490
+			product	hypothetical protein
+2001	2207	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00491
+			note	
+			product	hypothetical protein
+2194	2802	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00492
+			product	hypothetical protein
+>Feature Operon_903
+8	274	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00493
+			product	hypothetical protein
+285	695	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00494
+			product	hypothetical protein
+788	1525	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00495
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00496
+			product	hypothetical protein
+2001	2741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00497
+			note	
+			product	hypothetical protein
+>Feature Operon_926
+221	1345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00498
+			product	hypothetical protein
+1713	1865	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00499
+			product	hypothetical protein
+2001	2747	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00500
+			note	
+			product	hypothetical protein
+>Feature Operon_939
+56	316	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00501
+			product	hypothetical protein
+412	786	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00502
+			product	hypothetical protein
+797	1525	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00503
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00504
+			product	hypothetical protein
+2001	2741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00505
+			note	
+			product	hypothetical protein
+>Feature Operon_976
+412	558	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00506
+			product	hypothetical protein
+627	752	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00507
+			product	hypothetical protein
+694	1422	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00508
+			note	
+			product	hypothetical protein
+2514	1549	CDS
+			EC_number	3.5.1.28
+			gene	lytA_20
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00509
+			product	Autolysin
+2849	2517	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00510
+			product	hypothetical protein
+3152	2853	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00511
+			product	hypothetical protein
+3412	3164	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00512
+			product	hypothetical protein
+>Feature Operon_991
+216	341	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00513
+			product	hypothetical protein
+283	1011	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00514
+			note	
+			product	hypothetical protein
+2154	1150	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00515
+			product	hypothetical protein
+2394	2164	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00516
+			product	hypothetical protein
+2691	2410	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00517
+			product	hypothetical protein
+2975	2703	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00518
+			product	hypothetical protein
+>Feature Operon_999
+57	386	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00519
+			product	hypothetical protein
+392	1378	CDS
+			EC_number	3.5.1.28
+			gene	lytA_21
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00520
+			product	Autolysin
+1688	1924	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00521
+			product	hypothetical protein
+2001	2192	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00522
+			note	
+			product	hypothetical protein
+2343	2732	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00523
+			product	hypothetical protein
+2743	3345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00524
+			product	hypothetical protein
+>Feature Operon_1028
+32	346	CDS
+			EC_number	3.5.1.28
+			gene	lytA_22
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00525
+			product	Autolysin
+607	942	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00526
+			product	hypothetical protein
+1019	1498	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00527
+			note	
+			product	hypothetical protein
+1699	1938	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00528
+			product	hypothetical protein
+3347	2196	CDS
+			gene	xerD
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01807
+			locus_tag	BDCNCFGE_00529
+			product	Tyrosine recombinase XerD
+>Feature Operon_1038
+21	560	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00530
+			product	hypothetical protein
+588	1577	CDS
+			EC_number	3.5.1.28
+			gene	lytA_23
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00531
+			product	Autolysin
+1737	1850	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00532
+			product	hypothetical protein
+2001	2234	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00533
+			note	
+			product	hypothetical protein
+>Feature Operon_1041
+213	623	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00534
+			product	hypothetical protein
+716	1456	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00535
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00536
+			product	hypothetical protein
+2001	2741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00537
+			note	
+			product	hypothetical protein
+>Feature Operon_1052
+66	440	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00538
+			product	hypothetical protein
+437	766	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00539
+			product	hypothetical protein
+781	1518	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00540
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00541
+			note	
+			product	hypothetical protein
+>Feature Operon_1068
+404	778	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00542
+			product	hypothetical protein
+792	1532	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00543
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00544
+			product	hypothetical protein
+2001	2741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00545
+			note	
+			product	hypothetical protein
+>Feature Operon_1080
+30	362	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00546
+			product	hypothetical protein
+367	735	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00547
+			product	hypothetical protein
+748	1488	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00548
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00549
+			product	hypothetical protein
+2001	2741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00550
+			note	
+			product	hypothetical protein
+>Feature Operon_1108
+39	401	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00551
+			product	hypothetical protein
+405	737	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00552
+			product	hypothetical protein
+741	1487	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00553
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00554
+			product	hypothetical protein
+2001	2741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00555
+			note	
+			product	hypothetical protein
+>Feature Operon_1131
+362	730	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00556
+			product	hypothetical protein
+744	1484	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00557
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00558
+			product	hypothetical protein
+2001	2741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00559
+			note	
+			product	hypothetical protein
+>Feature Operon_1140
+362	730	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00560
+			product	hypothetical protein
+744	1484	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00561
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00562
+			product	hypothetical protein
+2001	2741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00563
+			note	
+			product	hypothetical protein
+2967	2897	tRNA
+			inference	COORDINATES:profile:Aragorn:001002
+			locus_tag	BDCNCFGE_00564
+			product	tRNA-Cys(gca)
+>Feature Operon_1153
+21	278	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00565
+			product	hypothetical protein
+282	692	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00566
+			product	hypothetical protein
+785	1525	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00567
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00568
+			product	hypothetical protein
+2001	2741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00569
+			note	
+			product	hypothetical protein
+>Feature Operon_1176
+13	270	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00570
+			product	hypothetical protein
+274	684	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00571
+			product	hypothetical protein
+780	1520	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00572
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00573
+			product	hypothetical protein
+2001	2741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00574
+			note	
+			product	hypothetical protein
+>Feature Operon_1185
+53	238	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00575
+			product	hypothetical protein
+242	652	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00576
+			product	hypothetical protein
+639	743	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00577
+			product	hypothetical protein
+745	1485	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00578
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00579
+			product	hypothetical protein
+2001	2741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00580
+			note	
+			product	hypothetical protein
+2968	2898	tRNA
+			inference	COORDINATES:profile:Aragorn:001002
+			locus_tag	BDCNCFGE_00581
+			product	tRNA-Cys(gca)
+4088	3678	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00582
+			product	hypothetical protein
+>Feature Operon_1208
+28	294	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00583
+			product	hypothetical protein
+333	620	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00584
+			product	hypothetical protein
+636	962	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00585
+			product	hypothetical protein
+949	1578	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00586
+			product	hypothetical protein
+1707	1862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00587
+			product	hypothetical protein
+2001	2741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00588
+			note	
+			product	hypothetical protein
+2996	3262	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P67382
+			locus_tag	BDCNCFGE_00589
+			note	UPF0237 protein SP_0238
+			product	hypothetical protein
+>Feature Operon_1234
+312	758	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00590
+			product	hypothetical protein
+823	1047	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00591
+			product	hypothetical protein
+1230	1619	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00592
+			product	hypothetical protein
+2001	2738	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00593
+			note	
+			product	hypothetical protein
+2851	3126	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00594
+			product	hypothetical protein
+>Feature Operon_1247
+318	578	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00595
+			product	hypothetical protein
+641	1591	CDS
+			EC_number	3.5.1.28
+			gene	lytA_24
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	BDCNCFGE_00596
+			product	Autolysin
+2001	2195	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00597
+			note	
+			product	hypothetical protein
+>Feature Operon_1282
+2	160	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00598
+			product	hypothetical protein
+321	563	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00599
+			product	hypothetical protein
+677	1009	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00600
+			product	hypothetical protein
+1037	1324	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00601
+			product	hypothetical protein
+1343	1882	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00602
+			product	hypothetical protein
+2001	2399	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00603
+			product	hypothetical protein
+2415	2621	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca11_20:Aca11_80_50_20
+			locus_tag	BDCNCFGE_00604
+			note	
+			product	hypothetical protein
+2618	2878	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00605
+			product	hypothetical protein
+2868	3008	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00606
+			product	hypothetical protein
+3005	3751	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00607
+			product	hypothetical protein
+3745	4608	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00608
+			product	hypothetical protein
+4605	5327	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00609
+			product	hypothetical protein
+5333	5689	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00610
+			product	hypothetical protein
+5711	6637	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00611
+			product	hypothetical protein
+6644	6994	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00612
+			product	hypothetical protein
+6987	7457	CDS
+			db_xref	COG:COG0629
+			gene	ssb_7
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P66854
+			locus_tag	BDCNCFGE_00613
+			product	Single-stranded DNA-binding protein
+7470	7967	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00614
+			product	hypothetical protein
+7954	8337	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00615
+			product	hypothetical protein
+8330	8824	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00616
+			product	hypothetical protein
+8843	9235	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00617
+			product	hypothetical protein
+9241	9624	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00618
+			product	hypothetical protein
+9628	9819	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00619
+			product	hypothetical protein
+9824	10060	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00620
+			product	hypothetical protein
+10064	10288	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00621
+			product	hypothetical protein
+10292	10513	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00622
+			product	hypothetical protein
+10510	10989	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00623
+			product	hypothetical protein
+10986	11411	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00624
+			product	hypothetical protein
+11383	11583	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00625
+			product	hypothetical protein
+11577	11780	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00626
+			product	hypothetical protein
+11777	11965	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00627
+			product	hypothetical protein
+11955	12380	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00628
+			product	hypothetical protein
+13178	13624	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	BDCNCFGE_00629
+			product	hypothetical protein

@@ -1,0 +1,21 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+APIS006              -          LHKJHKJH_04401       -            0.00076   14.0   0.0   0.00079   14.0   0.0   1.1   1   0   0   1   1   1   1 -
+APIS006              -          LHKJHKJH_09907       -            0.00084   13.9   0.0   0.00087   13.8   0.0   1.1   1   0   0   1   1   1   1 -
+APIS006              -          LHKJHKJH_09935       -            0.00097   13.7   0.0     0.001   13.6   0.0   1.1   1   0   0   1   1   1   1 -
+APIS006              -          LHKJHKJH_09914       -            0.00033   15.2   0.0   0.00036   15.1   0.0   1.1   1   0   0   1   1   1   1 -
+APIS006              -          LHKJHKJH_11503       -            0.00011   16.7   0.0   0.00013   16.5   0.0   1.1   1   0   0   1   1   1   1 -
+APIS006              -          LHKJHKJH_04394       -            6.8e-05   17.4   0.1   7.5e-05   17.3   0.1   1.1   1   0   0   1   1   1   1 -
+APIS180              -          LHKJHKJH_20272       -             0.0016   12.2   0.1    0.0016   12.2   0.1   1.1   1   0   0   1   1   1   1 -
+APIS006              -          LHKJHKJH_37515       -            0.00046   14.7   0.0   0.00046   14.7   0.0   1.1   1   0   0   1   1   1   1 -
+#
+# Program:         hmmscan
+# Version:         3.3 (Nov 2019)
+# Pipeline mode:   SCAN
+# Query file:      directly_regulated_proteins_1.faa
+# Target file:     /home/maximilian/PycharmProjects/CRISPR_ecrRNA/dbAPIS_2024.hmm
+# Option settings: hmmscan --tblout db_APIS_directly_regulated_IMGVR.tblout /home/maximilian/PycharmProjects/CRISPR_ecrRNA/dbAPIS_2024.hmm directly_regulated_proteins_1.faa 
+# Current dir:     /home/maximilian/PycharmProjects/CRISPR_ecrRNA/Aca_NZ/Aca8/Aca8_workflow
+# Date:            Tue Sep  2 15:47:51 2025
+# [ok]

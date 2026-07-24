@@ -1,0 +1,5494 @@
+>Feature Operon_6
+37	591	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00001
+			product	hypothetical protein
+1056	1469	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00002
+			product	hypothetical protein
+1629	1829	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00003
+			product	hypothetical protein
+2001	2231	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00004
+			product	hypothetical protein
+2257	2682	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00005
+			note	
+			product	hypothetical protein
+3098	2742	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00006
+			product	hypothetical protein
+3851	3612	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00007
+			product	hypothetical protein
+4067	4273	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00008
+			product	hypothetical protein
+>Feature Operon_16
+267	1	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00009
+			product	hypothetical protein
+382	804	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00010
+			product	hypothetical protein
+833	1264	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00011
+			note	
+			product	hypothetical protein
+1922	1407	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00012
+			product	hypothetical protein
+2743	1922	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00013
+			product	hypothetical protein
+3224	2757	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00014
+			product	hypothetical protein
+>Feature Operon_19
+267	1	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00015
+			product	hypothetical protein
+382	804	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00016
+			product	hypothetical protein
+804	1175	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00017
+			product	hypothetical protein
+1177	2412	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00018
+			product	hypothetical protein
+2396	3013	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00019
+			product	hypothetical protein
+3036	3467	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00020
+			note	
+			product	hypothetical protein
+4125	3610	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00021
+			product	hypothetical protein
+4949	4125	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00022
+			product	hypothetical protein
+>Feature Operon_31
+267	1	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00023
+			product	hypothetical protein
+383	805	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00024
+			product	hypothetical protein
+821	1252	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00025
+			note	
+			product	hypothetical protein
+1910	1395	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00026
+			product	hypothetical protein
+2731	1910	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00027
+			product	hypothetical protein
+3214	2747	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00028
+			product	hypothetical protein
+>Feature Operon_37
+162	461	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00029
+			product	hypothetical protein
+463	795	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00030
+			product	hypothetical protein
+798	1763	CDS
+			EC_number	3.5.1.28
+			gene	lytA_1
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00031
+			product	Autolysin
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00032
+			product	hypothetical protein
+2359	2568	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00033
+			product	hypothetical protein
+2558	2980	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00034
+			note	
+			product	hypothetical protein
+2986	3585	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00035
+			product	hypothetical protein
+3644	3916	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00036
+			product	hypothetical protein
+5025	4057	CDS
+			EC_number	1.18.1.2
+			db_xref	COG:COG0492
+			gene	yumC_1
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:O05268
+			locus_tag	MDFHDOPF_00037
+			product	Ferredoxin--NADP reductase 2
+>Feature Operon_50
+8	256	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00038
+			product	hypothetical protein
+266	544	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00039
+			product	hypothetical protein
+559	789	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00040
+			product	hypothetical protein
+799	1803	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00041
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00042
+			product	hypothetical protein
+2359	2568	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00043
+			product	hypothetical protein
+2558	2980	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00044
+			note	
+			product	hypothetical protein
+2986	3588	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00045
+			product	hypothetical protein
+3782	3603	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00046
+			product	hypothetical protein
+>Feature Operon_62
+4	735	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00047
+			product	hypothetical protein
+943	1302	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00048
+			product	hypothetical protein
+2001	2297	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00049
+			product	hypothetical protein
+2360	2782	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00050
+			product	hypothetical protein
+2784	3206	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00051
+			note	
+			product	hypothetical protein
+>Feature Operon_80
+30	251	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00052
+			product	hypothetical protein
+552	887	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00053
+			product	hypothetical protein
+909	1460	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00054
+			product	hypothetical protein
+1486	1737	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00055
+			product	hypothetical protein
+1763	1942	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00056
+			product	hypothetical protein
+2001	2423	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00057
+			note	
+			product	hypothetical protein
+>Feature Operon_85
+34	213	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00058
+			product	hypothetical protein
+522	232	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00059
+			product	hypothetical protein
+637	855	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00060
+			product	hypothetical protein
+880	1152	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00061
+			product	hypothetical protein
+1161	1589	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00062
+			note	
+			product	hypothetical protein
+2346	1636	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00063
+			product	hypothetical protein
+2586	2350	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00064
+			product	hypothetical protein
+2907	2590	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00065
+			product	hypothetical protein
+3376	2921	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00066
+			product	hypothetical protein
+>Feature Operon_98
+34	213	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00067
+			product	hypothetical protein
+522	232	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00068
+			product	hypothetical protein
+637	855	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00069
+			product	hypothetical protein
+880	1152	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00070
+			product	hypothetical protein
+1161	1589	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00071
+			note	
+			product	hypothetical protein
+2346	1636	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00072
+			product	hypothetical protein
+2586	2350	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00073
+			product	hypothetical protein
+2907	2590	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00074
+			product	hypothetical protein
+3376	2921	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00075
+			product	hypothetical protein
+>Feature Operon_125
+543	887	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00076
+			product	hypothetical protein
+909	1460	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00077
+			product	hypothetical protein
+1486	1737	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00078
+			product	hypothetical protein
+1763	1942	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00079
+			product	hypothetical protein
+2001	2423	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00080
+			note	
+			product	hypothetical protein
+3073	2888	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00081
+			product	hypothetical protein
+4215	3235	CDS
+			db_xref	COG:COG1368
+			gene	ltaS2
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:O34952
+			locus_tag	MDFHDOPF_00082
+			product	Lipoteichoic acid synthase 2
+>Feature Operon_136
+217	516	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00083
+			product	hypothetical protein
+520	852	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00084
+			product	hypothetical protein
+855	1820	CDS
+			EC_number	3.5.1.28
+			gene	lytA_2
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00085
+			product	Autolysin
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00086
+			product	hypothetical protein
+2357	2581	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00087
+			product	hypothetical protein
+2581	3003	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00088
+			note	
+			product	hypothetical protein
+3069	3311	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00089
+			product	hypothetical protein
+>Feature Operon_142
+106	774	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00090
+			product	hypothetical protein
+795	1682	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00091
+			product	hypothetical protein
+2001	2210	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00092
+			product	hypothetical protein
+2222	2431	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00093
+			product	hypothetical protein
+2421	2840	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00094
+			note	
+			product	hypothetical protein
+4353	2932	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00095
+			product	hypothetical protein
+4788	4477	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00096
+			product	hypothetical protein
+>Feature Operon_151
+36	242	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00097
+			product	hypothetical protein
+244	573	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00098
+			product	hypothetical protein
+586	1305	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00099
+			product	hypothetical protein
+1504	1893	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00100
+			product	hypothetical protein
+2001	2306	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00101
+			product	hypothetical protein
+2321	2743	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00102
+			note	
+			product	hypothetical protein
+3510	3779	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00103
+			product	hypothetical protein
+3748	4173	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00104
+			product	hypothetical protein
+4139	4432	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00105
+			product	hypothetical protein
+>Feature Operon_154
+82	354	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00106
+			product	hypothetical protein
+367	795	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00107
+			note	
+			product	hypothetical protein
+1246	818	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00108
+			product	hypothetical protein
+1421	1221	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00109
+			product	hypothetical protein
+1650	1408	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00110
+			product	hypothetical protein
+1873	1652	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00111
+			product	hypothetical protein
+2255	1860	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00112
+			product	hypothetical protein
+2430	2239	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00113
+			product	hypothetical protein
+2734	2444	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00114
+			product	hypothetical protein
+>Feature Operon_171
+552	214	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00115
+			product	hypothetical protein
+1038	736	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00116
+			product	hypothetical protein
+1306	1491	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00117
+			product	hypothetical protein
+1510	1773	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00118
+			product	hypothetical protein
+1778	1921	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00119
+			product	hypothetical protein
+2001	2339	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00120
+			product	hypothetical protein
+2339	2767	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00121
+			note	
+			product	hypothetical protein
+3206	2778	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00122
+			product	hypothetical protein
+3391	3203	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00123
+			product	hypothetical protein
+3620	3378	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00124
+			product	hypothetical protein
+3879	3622	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00125
+			product	hypothetical protein
+4228	3830	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00126
+			product	hypothetical protein
+4371	4240	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00127
+			product	hypothetical protein
+4688	4368	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00128
+			product	hypothetical protein
+>Feature Operon_173
+4	213	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00129
+			product	hypothetical protein
+203	625	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00130
+			note	
+			product	hypothetical protein
+2177	741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00131
+			product	hypothetical protein
+2614	2309	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00132
+			product	hypothetical protein
+>Feature Operon_186
+158	796	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00133
+			product	hypothetical protein
+821	1795	CDS
+			EC_number	3.5.1.28
+			gene	lytA_3
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00134
+			product	Autolysin
+2001	2210	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00135
+			product	hypothetical protein
+2222	2431	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00136
+			product	hypothetical protein
+2421	2843	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00137
+			note	
+			product	hypothetical protein
+4142	3060	CDS
+			db_xref	COG:COG0582
+			gene	intS_1
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P37326
+			locus_tag	MDFHDOPF_00138
+			product	Prophage integrase IntS
+4843	4190	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00139
+			product	hypothetical protein
+>Feature Operon_197
+54	521	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00140
+			product	hypothetical protein
+533	883	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00141
+			product	hypothetical protein
+895	1821	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00142
+			product	hypothetical protein
+2001	2210	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00143
+			product	hypothetical protein
+2200	2622	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00144
+			note	
+			product	hypothetical protein
+3013	2822	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00145
+			product	hypothetical protein
+3283	3179	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00146
+			product	hypothetical protein
+>Feature Operon_204
+50	940	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00147
+			product	hypothetical protein
+1216	1563	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00148
+			product	hypothetical protein
+1587	1856	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00149
+			product	hypothetical protein
+1943	2365	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00150
+			product	hypothetical protein
+2377	2799	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00151
+			note	
+			product	hypothetical protein
+4408	2963	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00152
+			product	hypothetical protein
+>Feature Operon_213
+86	763	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00153
+			product	hypothetical protein
+784	1800	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00154
+			product	hypothetical protein
+2001	2210	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00155
+			product	hypothetical protein
+2223	2432	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00156
+			product	hypothetical protein
+2422	2844	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00157
+			note	
+			product	hypothetical protein
+3684	3085	CDS
+			gene	xerD_1
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P0A0P0
+			locus_tag	MDFHDOPF_00158
+			product	Tyrosine recombinase XerD
+4040	3735	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00159
+			product	hypothetical protein
+>Feature Operon_219
+1364	1026	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00160
+			product	hypothetical protein
+1850	1548	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00161
+			product	hypothetical protein
+2001	2252	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00162
+			product	hypothetical protein
+2264	2692	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00163
+			note	
+			product	hypothetical protein
+3143	2715	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00164
+			product	hypothetical protein
+3328	3140	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00165
+			product	hypothetical protein
+3557	3315	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00166
+			product	hypothetical protein
+3780	3559	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00167
+			product	hypothetical protein
+4180	3767	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00168
+			product	hypothetical protein
+4530	4177	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00169
+			product	hypothetical protein
+4676	4527	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00170
+			product	hypothetical protein
+>Feature Operon_237
+45	737	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00171
+			product	hypothetical protein
+770	1507	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00172
+			product	hypothetical protein
+1657	1932	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00173
+			product	hypothetical protein
+2001	2282	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00174
+			product	hypothetical protein
+2294	2716	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00175
+			note	
+			product	hypothetical protein
+4227	3145	CDS
+			db_xref	COG:COG0582
+			gene	intS_2
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P37326
+			locus_tag	MDFHDOPF_00176
+			product	Prophage integrase IntS
+4537	4259	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00177
+			product	hypothetical protein
+4699	4553	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00178
+			product	hypothetical protein
+>Feature Operon_258
+71	193	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00179
+			product	hypothetical protein
+190	609	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00180
+			note	
+			product	hypothetical protein
+1906	839	CDS
+			gene	xerC_1
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01808
+			locus_tag	MDFHDOPF_00181
+			product	Tyrosine recombinase XerC
+2397	2029	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00182
+			product	hypothetical protein
+>Feature Operon_270
+54	176	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00183
+			product	hypothetical protein
+173	595	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00184
+			note	
+			product	hypothetical protein
+1962	859	CDS
+			gene	xerC_2
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01808
+			locus_tag	MDFHDOPF_00185
+			product	Tyrosine recombinase XerC
+2359	2078	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00186
+			product	hypothetical protein
+>Feature Operon_273
+396	665	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00187
+			product	hypothetical protein
+775	1056	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00188
+			product	hypothetical protein
+1069	1296	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00189
+			product	hypothetical protein
+1293	1715	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00190
+			note	
+			product	hypothetical protein
+2186	1995	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00191
+			product	hypothetical protein
+2454	2350	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00192
+			product	hypothetical protein
+3663	2917	CDS
+			gene	xerD_2
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P0A0P0
+			locus_tag	MDFHDOPF_00193
+			product	Tyrosine recombinase XerD
+>Feature Operon_286
+159	575	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00194
+			product	hypothetical protein
+579	911	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00195
+			product	hypothetical protein
+914	1801	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00196
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00197
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00198
+			note	
+			product	hypothetical protein
+2959	2780	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00199
+			product	hypothetical protein
+>Feature Operon_415
+1735	1337	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00200
+			product	hypothetical protein
+2001	2642	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00201
+			product	hypothetical protein
+2632	3051	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00202
+			note	
+			product	hypothetical protein
+4452	3229	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00203
+			product	hypothetical protein
+4976	4503	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00204
+			product	hypothetical protein
+>Feature Operon_462
+236	655	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00205
+			product	hypothetical protein
+648	878	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00206
+			product	hypothetical protein
+901	1620	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00207
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00208
+			product	hypothetical protein
+2365	2637	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00209
+			product	hypothetical protein
+2656	3207	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00210
+			product	hypothetical protein
+3243	3665	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00211
+			note	
+			product	hypothetical protein
+3760	4026	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00212
+			product	hypothetical protein
+3977	4414	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00213
+			product	hypothetical protein
+>Feature Operon_470
+35	172	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00214
+			product	hypothetical protein
+202	603	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00215
+			product	hypothetical protein
+605	934	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00216
+			product	hypothetical protein
+946	1785	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00217
+			product	hypothetical protein
+2001	2306	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00218
+			product	hypothetical protein
+2321	2743	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00219
+			note	
+			product	hypothetical protein
+3072	2890	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00220
+			product	hypothetical protein
+3367	3218	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00221
+			product	hypothetical protein
+3607	4566	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00222
+			product	hypothetical protein
+>Feature Operon_482
+810	472	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00223
+			product	hypothetical protein
+1296	994	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00224
+			product	hypothetical protein
+1568	1753	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00225
+			product	hypothetical protein
+2001	2273	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00226
+			product	hypothetical protein
+2286	2714	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00227
+			note	
+			product	hypothetical protein
+3165	2737	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00228
+			product	hypothetical protein
+3340	3140	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00229
+			product	hypothetical protein
+3569	3327	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00230
+			product	hypothetical protein
+3792	3571	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00231
+			product	hypothetical protein
+4192	3779	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00232
+			product	hypothetical protein
+>Feature Operon_497
+72	500	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00233
+			product	hypothetical protein
+518	1474	CDS
+			EC_number	3.5.1.28
+			gene	lytA_4
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00234
+			product	Autolysin
+1658	1933	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00235
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00236
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00237
+			note	
+			product	hypothetical protein
+>Feature Operon_501
+29	223	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00238
+			product	hypothetical protein
+216	452	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00239
+			product	hypothetical protein
+462	1475	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00240
+			product	hypothetical protein
+1658	1933	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00241
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00242
+			product	hypothetical protein
+2339	2758	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00243
+			note	
+			product	hypothetical protein
+>Feature Operon_514
+185	634	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00244
+			product	hypothetical protein
+627	863	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00245
+			product	hypothetical protein
+916	1803	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00246
+			product	hypothetical protein
+2001	2210	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00247
+			product	hypothetical protein
+2223	2432	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00248
+			product	hypothetical protein
+2422	2844	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00249
+			note	
+			product	hypothetical protein
+3996	3028	CDS
+			EC_number	1.18.1.2
+			db_xref	COG:COG0492
+			gene	yumC_2
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:O05268
+			locus_tag	MDFHDOPF_00250
+			product	Ferredoxin--NADP reductase 2
+>Feature Operon_520
+176	508	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00251
+			product	hypothetical protein
+511	1476	CDS
+			EC_number	3.5.1.28
+			gene	lytA_5
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00252
+			product	Autolysin
+1658	1933	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00253
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00254
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00255
+			note	
+			product	hypothetical protein
+>Feature Operon_522
+810	472	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00256
+			product	hypothetical protein
+1296	994	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00257
+			product	hypothetical protein
+1568	1753	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00258
+			product	hypothetical protein
+2001	2273	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00259
+			product	hypothetical protein
+2286	2714	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00260
+			note	
+			product	hypothetical protein
+3165	2737	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00261
+			product	hypothetical protein
+3340	3140	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00262
+			product	hypothetical protein
+3569	3327	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00263
+			product	hypothetical protein
+3792	3571	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00264
+			product	hypothetical protein
+4192	3779	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00265
+			product	hypothetical protein
+4542	4189	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00266
+			product	hypothetical protein
+4685	4539	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00267
+			product	hypothetical protein
+>Feature Operon_544
+814	476	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00268
+			product	hypothetical protein
+1301	999	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00269
+			product	hypothetical protein
+1574	1759	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00270
+			product	hypothetical protein
+2001	2558	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00271
+			product	hypothetical protein
+2574	3002	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00272
+			note	
+			product	hypothetical protein
+3453	3025	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00273
+			product	hypothetical protein
+3638	3450	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00274
+			product	hypothetical protein
+3867	3625	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00275
+			product	hypothetical protein
+4090	3869	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00276
+			product	hypothetical protein
+4235	4077	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00277
+			product	hypothetical protein
+4993	4232	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00278
+			product	hypothetical protein
+>Feature Operon_546
+1364	1026	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00279
+			product	hypothetical protein
+1850	1548	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00280
+			product	hypothetical protein
+2001	2252	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00281
+			product	hypothetical protein
+2264	2692	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00282
+			note	
+			product	hypothetical protein
+3143	2715	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00283
+			product	hypothetical protein
+3328	3140	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00284
+			product	hypothetical protein
+3557	3315	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00285
+			product	hypothetical protein
+3780	3559	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00286
+			product	hypothetical protein
+4180	3767	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00287
+			product	hypothetical protein
+4530	4177	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00288
+			product	hypothetical protein
+4676	4527	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00289
+			product	hypothetical protein
+>Feature Operon_565
+159	575	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00290
+			product	hypothetical protein
+579	911	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00291
+			product	hypothetical protein
+914	1801	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00292
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00293
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00294
+			note	
+			product	hypothetical protein
+2959	2780	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00295
+			product	hypothetical protein
+>Feature Operon_577
+101	550	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00296
+			product	hypothetical protein
+543	779	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00297
+			product	hypothetical protein
+789	1799	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00298
+			product	hypothetical protein
+2001	2210	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00299
+			product	hypothetical protein
+2222	2431	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00300
+			product	hypothetical protein
+2421	2843	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00301
+			note	
+			product	hypothetical protein
+4412	3444	CDS
+			EC_number	1.18.1.2
+			db_xref	COG:COG0492
+			gene	yumC_3
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:O05268
+			locus_tag	MDFHDOPF_00302
+			product	Ferredoxin--NADP reductase 2
+>Feature Operon_609
+89	508	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00303
+			product	hypothetical protein
+508	1473	CDS
+			EC_number	3.5.1.28
+			gene	lytA_6
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00304
+			product	Autolysin
+1659	1934	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00305
+			product	hypothetical protein
+2001	2270	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00306
+			product	hypothetical protein
+2323	2529	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00307
+			product	hypothetical protein
+2519	2941	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00308
+			note	
+			product	hypothetical protein
+3139	2960	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00309
+			product	hypothetical protein
+4901	3753	CDS
+			gene	xerC_3
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01808
+			locus_tag	MDFHDOPF_00310
+			product	Tyrosine recombinase XerC
+>Feature Operon_628
+44	736	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00311
+			product	hypothetical protein
+769	1506	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00312
+			product	hypothetical protein
+1657	1932	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00313
+			product	hypothetical protein
+2001	2282	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00314
+			product	hypothetical protein
+2294	2716	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00315
+			note	
+			product	hypothetical protein
+3002	3091	tRNA
+			inference	COORDINATES:profile:Aragorn:001002
+			locus_tag	MDFHDOPF_00316
+			product	tRNA-Ser(gga)
+>Feature Operon_638
+62	184	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00317
+			product	hypothetical protein
+181	600	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00318
+			note	
+			product	hypothetical protein
+1897	830	CDS
+			gene	xerC_4
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01808
+			locus_tag	MDFHDOPF_00319
+			product	Tyrosine recombinase XerC
+2388	2020	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00320
+			product	hypothetical protein
+>Feature Operon_651
+73	501	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00321
+			product	hypothetical protein
+519	1475	CDS
+			EC_number	3.5.1.28
+			gene	lytA_7
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00322
+			product	Autolysin
+1658	1933	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00323
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00324
+			product	hypothetical protein
+2339	2758	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00325
+			note	
+			product	hypothetical protein
+4055	2988	CDS
+			gene	xerC_5
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01808
+			locus_tag	MDFHDOPF_00326
+			product	Tyrosine recombinase XerC
+4546	4178	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00327
+			product	hypothetical protein
+>Feature Operon_658
+487	149	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00328
+			product	hypothetical protein
+973	671	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00329
+			product	hypothetical protein
+1244	1429	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00330
+			product	hypothetical protein
+1446	1709	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00331
+			product	hypothetical protein
+1723	1866	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00332
+			product	hypothetical protein
+2001	2222	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00333
+			note	
+			product	hypothetical protein
+2662	2234	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00334
+			product	hypothetical protein
+2837	2637	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00335
+			product	hypothetical protein
+3066	2824	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00336
+			product	hypothetical protein
+3289	3068	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00337
+			product	hypothetical protein
+3954	3286	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00338
+			product	hypothetical protein
+>Feature Operon_689
+6	1019	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00339
+			product	hypothetical protein
+1202	1477	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00340
+			product	hypothetical protein
+1545	1886	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00341
+			product	hypothetical protein
+1883	2302	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00342
+			note	
+			product	hypothetical protein
+3599	2532	CDS
+			gene	xerC_6
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01808
+			locus_tag	MDFHDOPF_00343
+			product	Tyrosine recombinase XerC
+4090	3722	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00344
+			product	hypothetical protein
+>Feature Operon_693
+65	421	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00345
+			product	hypothetical protein
+418	747	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00346
+			product	hypothetical protein
+757	1503	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00347
+			product	hypothetical protein
+1657	1932	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00348
+			product	hypothetical protein
+2001	2282	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00349
+			product	hypothetical protein
+2294	2716	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00350
+			note	
+			product	hypothetical protein
+>Feature Operon_718
+810	472	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00351
+			product	hypothetical protein
+1296	994	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00352
+			product	hypothetical protein
+1568	1753	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00353
+			product	hypothetical protein
+2001	2273	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00354
+			product	hypothetical protein
+2286	2714	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00355
+			note	
+			product	hypothetical protein
+3165	2737	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00356
+			product	hypothetical protein
+3340	3140	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00357
+			product	hypothetical protein
+3569	3327	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00358
+			product	hypothetical protein
+3792	3571	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00359
+			product	hypothetical protein
+4192	3779	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00360
+			product	hypothetical protein
+4542	4189	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00361
+			product	hypothetical protein
+4685	4539	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00362
+			product	hypothetical protein
+>Feature Operon_722
+708	406	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00363
+			product	hypothetical protein
+980	1267	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00364
+			product	hypothetical protein
+1288	1473	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00365
+			product	hypothetical protein
+1492	1755	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00366
+			product	hypothetical protein
+2001	2558	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00367
+			product	hypothetical protein
+2574	3002	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00368
+			note	
+			product	hypothetical protein
+3453	3025	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00369
+			product	hypothetical protein
+3638	3450	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00370
+			product	hypothetical protein
+3867	3625	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00371
+			product	hypothetical protein
+4087	3869	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00372
+			product	hypothetical protein
+4360	4133	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00373
+			product	hypothetical protein
+4575	4378	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00374
+			product	hypothetical protein
+4940	4572	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00375
+			product	hypothetical protein
+>Feature Operon_745
+12	254	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00376
+			product	hypothetical protein
+247	483	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00377
+			product	hypothetical protein
+493	1506	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00378
+			product	hypothetical protein
+1780	1926	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00379
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00380
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00381
+			note	
+			product	hypothetical protein
+>Feature Operon_762
+18	419	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00382
+			note	
+			product	hypothetical protein
+878	450	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00383
+			product	hypothetical protein
+1053	853	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00384
+			product	hypothetical protein
+1282	1040	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00385
+			product	hypothetical protein
+1538	1284	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00386
+			product	hypothetical protein
+1756	1535	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00387
+			product	hypothetical protein
+1901	1743	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00388
+			product	hypothetical protein
+2305	1898	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00389
+			product	hypothetical protein
+>Feature Operon_765
+61	618	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00390
+			product	hypothetical protein
+634	1062	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00391
+			note	
+			product	hypothetical protein
+1502	1074	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00392
+			product	hypothetical protein
+1687	1499	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00393
+			product	hypothetical protein
+1916	1674	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00394
+			product	hypothetical protein
+2139	1918	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00395
+			product	hypothetical protein
+2551	2126	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00396
+			product	hypothetical protein
+2736	2548	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00397
+			product	hypothetical protein
+3014	2733	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00398
+			product	hypothetical protein
+>Feature Operon_776
+141	557	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00399
+			product	hypothetical protein
+561	893	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00400
+			product	hypothetical protein
+896	1783	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00401
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00402
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00403
+			note	
+			product	hypothetical protein
+2959	2780	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00404
+			product	hypothetical protein
+>Feature Operon_804
+13	345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00405
+			product	hypothetical protein
+348	1235	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00406
+			product	hypothetical protein
+1453	1794	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00407
+			product	hypothetical protein
+1791	2213	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00408
+			note	
+			product	hypothetical protein
+2411	2232	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00409
+			product	hypothetical protein
+4150	3302	CDS
+			gene	Int-Tn_1
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P22886
+			locus_tag	MDFHDOPF_00410
+			product	Transposase from transposon Tn916
+>Feature Operon_822
+203	466	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00411
+			product	hypothetical protein
+485	1234	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00412
+			product	hypothetical protein
+1437	1568	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00413
+			product	hypothetical protein
+1719	1901	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00414
+			product	hypothetical protein
+2001	2564	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00415
+			product	hypothetical protein
+2583	2804	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00416
+			product	hypothetical protein
+2804	3226	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00417
+			note	
+			product	hypothetical protein
+3324	3617	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00418
+			product	hypothetical protein
+4836	3769	CDS
+			gene	xerC_7
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01808
+			locus_tag	MDFHDOPF_00419
+			product	Tyrosine recombinase XerC
+5189	4953	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00420
+			product	hypothetical protein
+>Feature Operon_831
+42	509	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00421
+			product	hypothetical protein
+521	868	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00422
+			product	hypothetical protein
+880	1770	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00423
+			product	hypothetical protein
+2001	2234	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00424
+			product	hypothetical protein
+2286	2708	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00425
+			product	hypothetical protein
+2720	3142	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00426
+			note	
+			product	hypothetical protein
+3571	3380	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00427
+			product	hypothetical protein
+3840	3736	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00428
+			product	hypothetical protein
+>Feature Operon_849
+44	736	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00429
+			product	hypothetical protein
+769	1506	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00430
+			product	hypothetical protein
+1657	1932	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00431
+			product	hypothetical protein
+2001	2282	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00432
+			product	hypothetical protein
+2294	2716	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00433
+			note	
+			product	hypothetical protein
+3129	3218	tRNA
+			inference	COORDINATES:profile:Aragorn:001002
+			locus_tag	MDFHDOPF_00434
+			product	tRNA-Ser(gga)
+4701	3310	CDS
+			db_xref	COG:COG1113
+			gene	serP2
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:A2RI86
+			locus_tag	MDFHDOPF_00435
+			product	DL-alanine permease SerP2
+>Feature Operon_854
+159	575	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00436
+			product	hypothetical protein
+579	911	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00437
+			product	hypothetical protein
+914	1801	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00438
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00439
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00440
+			note	
+			product	hypothetical protein
+2959	2780	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00441
+			product	hypothetical protein
+>Feature Operon_861
+30	380	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00442
+			product	hypothetical protein
+392	1279	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00443
+			product	hypothetical protein
+1432	1563	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00444
+			product	hypothetical protein
+1713	1895	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00445
+			product	hypothetical protein
+2001	2234	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00446
+			product	hypothetical protein
+2286	2708	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00447
+			product	hypothetical protein
+2720	3142	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00448
+			note	
+			product	hypothetical protein
+3712	4176	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:ISfinder:ISStin10
+			locus_tag	MDFHDOPF_00449
+			product	IS200/IS605 family transposase ISStin10
+5021	4326	CDS
+			db_xref	COG:COG0582
+			gene	intQ
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P76168
+			locus_tag	MDFHDOPF_00450
+			product	Putative defective protein IntQ
+>Feature Operon_883
+89	508	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00451
+			product	hypothetical protein
+508	1473	CDS
+			EC_number	3.5.1.28
+			gene	lytA_8
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00452
+			product	Autolysin
+1659	1934	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00453
+			product	hypothetical protein
+2001	2270	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00454
+			product	hypothetical protein
+2323	2529	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00455
+			product	hypothetical protein
+2519	2941	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00456
+			note	
+			product	hypothetical protein
+3139	2960	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00457
+			product	hypothetical protein
+>Feature Operon_890
+708	406	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00458
+			product	hypothetical protein
+980	1267	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00459
+			product	hypothetical protein
+1288	1473	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00460
+			product	hypothetical protein
+1492	1755	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00461
+			product	hypothetical protein
+2001	2558	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00462
+			product	hypothetical protein
+2574	3002	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00463
+			note	
+			product	hypothetical protein
+3453	3025	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00464
+			product	hypothetical protein
+3638	3450	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00465
+			product	hypothetical protein
+4107	3625	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00466
+			product	hypothetical protein
+4366	4100	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00467
+			product	hypothetical protein
+4848	4363	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00468
+			product	hypothetical protein
+>Feature Operon_907
+103	708	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00469
+			product	hypothetical protein
+723	1058	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00470
+			product	hypothetical protein
+1058	1705	CDS
+			EC_number	3.5.1.28
+			gene	lytA_9
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00471
+			product	Autolysin
+2001	2252	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00472
+			product	hypothetical protein
+2274	2480	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00473
+			product	hypothetical protein
+2470	2892	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00474
+			note	
+			product	hypothetical protein
+3172	3432	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00475
+			product	hypothetical protein
+>Feature Operon_909
+22	216	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00476
+			product	hypothetical protein
+209	445	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00477
+			product	hypothetical protein
+455	1468	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00478
+			product	hypothetical protein
+1651	1926	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00479
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00480
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00481
+			note	
+			product	hypothetical protein
+>Feature Operon_922
+141	557	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00482
+			product	hypothetical protein
+561	893	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00483
+			product	hypothetical protein
+896	1783	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00484
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00485
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00486
+			note	
+			product	hypothetical protein
+2959	2780	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00487
+			product	hypothetical protein
+>Feature Operon_935
+30	380	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00488
+			product	hypothetical protein
+392	1279	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00489
+			product	hypothetical protein
+1432	1563	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00490
+			product	hypothetical protein
+1713	1895	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00491
+			product	hypothetical protein
+2001	2234	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00492
+			product	hypothetical protein
+2286	2708	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00493
+			product	hypothetical protein
+2720	3142	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00494
+			note	
+			product	hypothetical protein
+3427	3516	tRNA
+			inference	COORDINATES:profile:Aragorn:001002
+			locus_tag	MDFHDOPF_00495
+			product	tRNA-Ser(gga)
+>Feature Operon_956
+241	660	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00496
+			product	hypothetical protein
+653	883	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00497
+			product	hypothetical protein
+906	1625	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00498
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00499
+			product	hypothetical protein
+2365	2637	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00500
+			product	hypothetical protein
+2655	3206	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00501
+			product	hypothetical protein
+3242	3757	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00502
+			note	
+			product	hypothetical protein
+4188	3820	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00503
+			product	hypothetical protein
+4559	4182	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00504
+			product	hypothetical protein
+4919	5113	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00505
+			product	hypothetical protein
+5708	5094	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00506
+			product	hypothetical protein
+>Feature Operon_961
+52	990	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00507
+			product	hypothetical protein
+1144	1275	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00508
+			product	hypothetical protein
+1425	1607	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00509
+			product	hypothetical protein
+2001	2267	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00510
+			product	hypothetical protein
+2286	2495	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00511
+			product	hypothetical protein
+2485	2907	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00512
+			note	
+			product	hypothetical protein
+3191	3280	tRNA
+			inference	COORDINATES:profile:Aragorn:001002
+			locus_tag	MDFHDOPF_00513
+			product	tRNA-Ser(gga)
+>Feature Operon_986
+552	214	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00514
+			product	hypothetical protein
+1038	736	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00515
+			product	hypothetical protein
+1306	1491	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00516
+			product	hypothetical protein
+1510	1773	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00517
+			product	hypothetical protein
+1778	1921	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00518
+			product	hypothetical protein
+2001	2339	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00519
+			product	hypothetical protein
+2339	2767	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00520
+			note	
+			product	hypothetical protein
+3206	2778	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00521
+			product	hypothetical protein
+3391	3203	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00522
+			product	hypothetical protein
+3620	3378	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00523
+			product	hypothetical protein
+3843	3622	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00524
+			product	hypothetical protein
+3988	3830	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00525
+			product	hypothetical protein
+4233	4000	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00526
+			product	hypothetical protein
+4418	4230	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00527
+			product	hypothetical protein
+4726	4415	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00528
+			product	hypothetical protein
+>Feature Operon_990
+1727	1467	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00529
+			product	hypothetical protein
+2001	2294	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00530
+			product	hypothetical protein
+2336	2608	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00531
+			product	hypothetical protein
+2636	2839	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00532
+			product	hypothetical protein
+2829	3248	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00533
+			note	
+			product	hypothetical protein
+5105	3297	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00534
+			product	hypothetical protein
+>Feature Operon_1016
+281	511	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00535
+			product	hypothetical protein
+514	1479	CDS
+			EC_number	3.5.1.28
+			gene	lytA_10
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00536
+			product	Autolysin
+1659	1934	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00537
+			product	hypothetical protein
+2001	2282	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00538
+			product	hypothetical protein
+2294	2716	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00539
+			note	
+			product	hypothetical protein
+2914	2735	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00540
+			product	hypothetical protein
+>Feature Operon_1020
+73	324	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00541
+			product	hypothetical protein
+341	445	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00542
+			product	hypothetical protein
+519	962	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00543
+			note	
+			product	hypothetical protein
+2958	1795	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00544
+			product	hypothetical protein
+>Feature Operon_1027
+315	1466	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00545
+			product	hypothetical protein
+1608	1739	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00546
+			product	hypothetical protein
+2001	2270	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00547
+			product	hypothetical protein
+2283	2507	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00548
+			product	hypothetical protein
+2504	2926	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00549
+			note	
+			product	hypothetical protein
+>Feature Operon_1030
+6	164	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00550
+			product	hypothetical protein
+176	592	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00551
+			product	hypothetical protein
+604	954	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00552
+			product	hypothetical protein
+966	1844	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00553
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00554
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00555
+			note	
+			product	hypothetical protein
+2905	3174	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00556
+			product	hypothetical protein
+3158	3568	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00557
+			product	hypothetical protein
+>Feature Operon_1036
+6	164	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00558
+			product	hypothetical protein
+176	592	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00559
+			product	hypothetical protein
+604	954	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00560
+			product	hypothetical protein
+966	1844	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00561
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00562
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00563
+			note	
+			product	hypothetical protein
+2905	3174	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00564
+			product	hypothetical protein
+3158	3568	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00565
+			product	hypothetical protein
+>Feature Operon_1051
+78	338	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00566
+			product	hypothetical protein
+350	694	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00567
+			product	hypothetical protein
+699	1370	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00568
+			product	hypothetical protein
+1524	1793	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00569
+			product	hypothetical protein
+1806	2228	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00570
+			note	
+			product	hypothetical protein
+4186	3041	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00571
+			product	hypothetical protein
+>Feature Operon_1072
+352	696	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00572
+			product	hypothetical protein
+716	988	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00573
+			product	hypothetical protein
+1001	1552	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00574
+			product	hypothetical protein
+1643	1924	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00575
+			product	hypothetical protein
+2001	2432	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00576
+			note	
+			product	hypothetical protein
+>Feature Operon_1078
+127	390	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00577
+			product	hypothetical protein
+454	1206	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00578
+			product	hypothetical protein
+1364	1633	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00579
+			product	hypothetical protein
+1743	2024	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00580
+			product	hypothetical protein
+2037	2261	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00581
+			product	hypothetical protein
+2261	2683	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00582
+			note	
+			product	hypothetical protein
+3013	2831	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00583
+			product	hypothetical protein
+3307	3158	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00584
+			product	hypothetical protein
+3776	3516	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00585
+			product	hypothetical protein
+4196	3783	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00586
+			product	hypothetical protein
+4489	4250	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00587
+			product	hypothetical protein
+>Feature Operon_1091
+8	676	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00588
+			product	hypothetical protein
+846	1193	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00589
+			product	hypothetical protein
+1217	1486	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00590
+			product	hypothetical protein
+1574	1996	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00591
+			product	hypothetical protein
+2008	2430	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00592
+			note	
+			product	hypothetical protein
+4426	3263	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00593
+			product	hypothetical protein
+>Feature Operon_1101
+241	660	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00594
+			product	hypothetical protein
+653	883	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00595
+			product	hypothetical protein
+906	1625	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00596
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00597
+			product	hypothetical protein
+2365	2637	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00598
+			product	hypothetical protein
+2655	3206	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00599
+			product	hypothetical protein
+3242	3757	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00600
+			note	
+			product	hypothetical protein
+4188	3820	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00601
+			product	hypothetical protein
+4559	4182	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00602
+			product	hypothetical protein
+4919	5113	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00603
+			product	hypothetical protein
+5708	5094	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00604
+			product	hypothetical protein
+>Feature Operon_1106
+127	390	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00605
+			product	hypothetical protein
+454	1206	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00606
+			product	hypothetical protein
+1364	1633	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00607
+			product	hypothetical protein
+1743	2024	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00608
+			product	hypothetical protein
+2037	2261	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00609
+			product	hypothetical protein
+2261	2683	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00610
+			note	
+			product	hypothetical protein
+3013	2831	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00611
+			product	hypothetical protein
+3307	3158	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00612
+			product	hypothetical protein
+3776	3516	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00613
+			product	hypothetical protein
+4196	3783	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00614
+			product	hypothetical protein
+4489	4250	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00615
+			product	hypothetical protein
+>Feature Operon_1119
+169	549	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00616
+			product	hypothetical protein
+719	1066	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00617
+			product	hypothetical protein
+1090	1359	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00618
+			product	hypothetical protein
+1447	1869	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00619
+			product	hypothetical protein
+1881	2303	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00620
+			note	
+			product	hypothetical protein
+4299	3136	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00621
+			product	hypothetical protein
+>Feature Operon_1131
+169	549	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00622
+			product	hypothetical protein
+719	1066	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00623
+			product	hypothetical protein
+1090	1359	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00624
+			product	hypothetical protein
+1447	1869	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00625
+			product	hypothetical protein
+1881	2303	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00626
+			note	
+			product	hypothetical protein
+4299	3136	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00627
+			product	hypothetical protein
+>Feature Operon_1143
+169	549	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00628
+			product	hypothetical protein
+719	1066	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00629
+			product	hypothetical protein
+1090	1359	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00630
+			product	hypothetical protein
+1447	1869	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00631
+			product	hypothetical protein
+1881	2303	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00632
+			note	
+			product	hypothetical protein
+4299	3136	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00633
+			product	hypothetical protein
+>Feature Operon_1155
+169	549	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00634
+			product	hypothetical protein
+719	1066	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00635
+			product	hypothetical protein
+1090	1359	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00636
+			product	hypothetical protein
+1447	1869	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00637
+			product	hypothetical protein
+1881	2303	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00638
+			note	
+			product	hypothetical protein
+4299	3136	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00639
+			product	hypothetical protein
+>Feature Operon_1167
+169	549	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00640
+			product	hypothetical protein
+719	1066	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00641
+			product	hypothetical protein
+1090	1359	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00642
+			product	hypothetical protein
+1447	1869	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00643
+			product	hypothetical protein
+1881	2303	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00644
+			note	
+			product	hypothetical protein
+4299	3136	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00645
+			product	hypothetical protein
+>Feature Operon_1179
+169	549	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00646
+			product	hypothetical protein
+719	1066	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00647
+			product	hypothetical protein
+1090	1359	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00648
+			product	hypothetical protein
+1447	1869	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00649
+			product	hypothetical protein
+1881	2303	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00650
+			note	
+			product	hypothetical protein
+4299	3136	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00651
+			product	hypothetical protein
+>Feature Operon_1183
+332	673	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00652
+			product	hypothetical protein
+670	1092	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00653
+			note	
+			product	hypothetical protein
+2472	1330	CDS
+			gene	xerC_8
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01808
+			locus_tag	MDFHDOPF_00654
+			product	Tyrosine recombinase XerC
+3053	2595	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00655
+			product	hypothetical protein
+>Feature Operon_1195
+127	390	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00656
+			product	hypothetical protein
+454	1206	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00657
+			product	hypothetical protein
+1364	1633	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00658
+			product	hypothetical protein
+1743	2024	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00659
+			product	hypothetical protein
+2037	2261	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00660
+			product	hypothetical protein
+2261	2683	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00661
+			note	
+			product	hypothetical protein
+3013	2831	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00662
+			product	hypothetical protein
+3307	3158	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00663
+			product	hypothetical protein
+3776	3516	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00664
+			product	hypothetical protein
+4196	3783	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00665
+			product	hypothetical protein
+4489	4250	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00666
+			product	hypothetical protein
+>Feature Operon_1206
+241	660	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00667
+			product	hypothetical protein
+653	883	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00668
+			product	hypothetical protein
+906	1625	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00669
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00670
+			product	hypothetical protein
+2365	2637	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00671
+			product	hypothetical protein
+2655	3206	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00672
+			product	hypothetical protein
+3242	3757	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00673
+			note	
+			product	hypothetical protein
+4188	3820	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00674
+			product	hypothetical protein
+4559	4182	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00675
+			product	hypothetical protein
+4919	5113	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00676
+			product	hypothetical protein
+5708	5094	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00677
+			product	hypothetical protein
+>Feature Operon_1215
+241	660	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00678
+			product	hypothetical protein
+653	883	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00679
+			product	hypothetical protein
+906	1625	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00680
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00681
+			product	hypothetical protein
+2365	2637	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00682
+			product	hypothetical protein
+2655	3206	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00683
+			product	hypothetical protein
+3242	3757	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00684
+			note	
+			product	hypothetical protein
+4188	3820	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00685
+			product	hypothetical protein
+4559	4182	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00686
+			product	hypothetical protein
+4919	5113	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00687
+			product	hypothetical protein
+5708	5094	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00688
+			product	hypothetical protein
+>Feature Operon_1226
+169	549	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00689
+			product	hypothetical protein
+719	1066	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00690
+			product	hypothetical protein
+1090	1359	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00691
+			product	hypothetical protein
+1447	1869	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00692
+			product	hypothetical protein
+1881	2303	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00693
+			note	
+			product	hypothetical protein
+4299	3136	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00694
+			product	hypothetical protein
+>Feature Operon_1231
+6	164	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00695
+			product	hypothetical protein
+176	592	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00696
+			product	hypothetical protein
+604	954	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00697
+			product	hypothetical protein
+966	1844	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00698
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00699
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00700
+			note	
+			product	hypothetical protein
+2905	3174	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00701
+			product	hypothetical protein
+3158	3568	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00702
+			product	hypothetical protein
+>Feature Operon_1236
+315	1466	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00703
+			product	hypothetical protein
+1608	1739	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00704
+			product	hypothetical protein
+2001	2270	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00705
+			product	hypothetical protein
+2283	2507	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00706
+			product	hypothetical protein
+2504	2926	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00707
+			note	
+			product	hypothetical protein
+>Feature Operon_1238
+6	164	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00708
+			product	hypothetical protein
+176	592	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00709
+			product	hypothetical protein
+604	954	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00710
+			product	hypothetical protein
+966	1844	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00711
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00712
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00713
+			note	
+			product	hypothetical protein
+2905	3174	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00714
+			product	hypothetical protein
+3158	3568	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00715
+			product	hypothetical protein
+>Feature Operon_1244
+315	1466	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00716
+			product	hypothetical protein
+1608	1739	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00717
+			product	hypothetical protein
+2001	2270	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00718
+			product	hypothetical protein
+2283	2507	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00719
+			product	hypothetical protein
+2504	2926	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00720
+			note	
+			product	hypothetical protein
+>Feature Operon_1245
+22	396	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00721
+			product	hypothetical protein
+393	722	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00722
+			product	hypothetical protein
+732	1478	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00723
+			product	hypothetical protein
+1629	1904	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00724
+			product	hypothetical protein
+2001	2225	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00725
+			product	hypothetical protein
+2225	2647	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00726
+			note	
+			product	hypothetical protein
+>Feature Operon_1252
+281	511	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00727
+			product	hypothetical protein
+514	1479	CDS
+			EC_number	3.5.1.28
+			gene	lytA_11
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00728
+			product	Autolysin
+1659	1934	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00729
+			product	hypothetical protein
+2001	2282	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00730
+			product	hypothetical protein
+2294	2716	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00731
+			note	
+			product	hypothetical protein
+2914	2735	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00732
+			product	hypothetical protein
+>Feature Operon_1268
+6	164	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00733
+			product	hypothetical protein
+176	592	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00734
+			product	hypothetical protein
+604	954	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00735
+			product	hypothetical protein
+966	1844	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00736
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00737
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00738
+			note	
+			product	hypothetical protein
+>Feature Operon_1272
+134	415	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00739
+			product	hypothetical protein
+419	601	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00740
+			product	hypothetical protein
+620	1324	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00741
+			product	hypothetical protein
+1508	1903	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00742
+			product	hypothetical protein
+2001	2252	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00743
+			product	hypothetical protein
+2264	2683	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00744
+			note	
+			product	hypothetical protein
+>Feature Operon_1275
+281	511	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00745
+			product	hypothetical protein
+514	1479	CDS
+			EC_number	3.5.1.28
+			gene	lytA_12
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00746
+			product	Autolysin
+1659	1934	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00747
+			product	hypothetical protein
+2001	2282	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00748
+			product	hypothetical protein
+2294	2716	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00749
+			note	
+			product	hypothetical protein
+2914	2735	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00750
+			product	hypothetical protein
+>Feature Operon_1288
+89	403	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00751
+			product	hypothetical protein
+503	835	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00752
+			product	hypothetical protein
+838	1806	CDS
+			EC_number	3.5.1.28
+			gene	lytA_13
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00753
+			product	Autolysin
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00754
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00755
+			note	
+			product	hypothetical protein
+2829	3086	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00756
+			product	hypothetical protein
+>Feature Operon_1294
+130	1515	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00757
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00758
+			product	hypothetical protein
+2361	2912	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00759
+			product	hypothetical protein
+2930	3352	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00760
+			note	
+			product	hypothetical protein
+>Feature Operon_1308
+130	1515	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00761
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00762
+			product	hypothetical protein
+2361	2912	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00763
+			product	hypothetical protein
+2930	3352	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00764
+			note	
+			product	hypothetical protein
+3612	4127	CDS
+			db_xref	COG:COG1827
+			gene	niaR_1
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:Q9X1T8
+			locus_tag	MDFHDOPF_00765
+			product	putative transcription repressor NiaR
+4222	4911	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:1Aca:Aca9
+			locus_tag	MDFHDOPF_00766
+			note	
+			product	hypothetical protein
+>Feature Operon_1330
+1363	1025	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00767
+			product	hypothetical protein
+1849	1547	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00768
+			product	hypothetical protein
+2001	2558	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00769
+			product	hypothetical protein
+2574	3002	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00770
+			note	
+			product	hypothetical protein
+3441	3013	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00771
+			product	hypothetical protein
+3616	3416	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00772
+			product	hypothetical protein
+3845	3603	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00773
+			product	hypothetical protein
+4069	3848	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00774
+			product	hypothetical protein
+4363	4121	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00775
+			product	hypothetical protein
+4896	4360	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00776
+			product	hypothetical protein
+>Feature Operon_1333
+134	415	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00777
+			product	hypothetical protein
+419	601	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00778
+			product	hypothetical protein
+620	1324	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00779
+			product	hypothetical protein
+1508	1903	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00780
+			product	hypothetical protein
+2001	2252	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00781
+			product	hypothetical protein
+2264	2683	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00782
+			note	
+			product	hypothetical protein
+>Feature Operon_1344
+134	415	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00783
+			product	hypothetical protein
+419	601	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00784
+			product	hypothetical protein
+620	1324	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00785
+			product	hypothetical protein
+1508	1903	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00786
+			product	hypothetical protein
+2001	2252	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00787
+			product	hypothetical protein
+2264	2683	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00788
+			note	
+			product	hypothetical protein
+>Feature Operon_1361
+44	469	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00789
+			product	hypothetical protein
+462	704	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00790
+			product	hypothetical protein
+706	1551	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00791
+			product	hypothetical protein
+2001	2333	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00792
+			product	hypothetical protein
+2360	2584	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00793
+			product	hypothetical protein
+2607	3029	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00794
+			product	hypothetical protein
+3031	3453	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00795
+			note	
+			product	hypothetical protein
+4722	3643	CDS
+			gene	xerC_9
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01808
+			locus_tag	MDFHDOPF_00796
+			product	Tyrosine recombinase XerC
+5436	4825	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00797
+			product	hypothetical protein
+>Feature Operon_1377
+88	648	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00798
+			product	hypothetical protein
+666	923	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00799
+			product	hypothetical protein
+926	1792	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00800
+			product	hypothetical protein
+2001	2252	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00801
+			product	hypothetical protein
+2274	2483	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00802
+			product	hypothetical protein
+2473	2895	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00803
+			note	
+			product	hypothetical protein
+>Feature Operon_1382
+83	499	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00804
+			product	hypothetical protein
+503	835	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00805
+			product	hypothetical protein
+838	1806	CDS
+			EC_number	3.5.1.28
+			gene	lytA_14
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00806
+			product	Autolysin
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00807
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00808
+			note	
+			product	hypothetical protein
+2829	3086	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00809
+			product	hypothetical protein
+3634	3254	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00810
+			product	hypothetical protein
+>Feature Operon_1397
+69	344	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00811
+			product	hypothetical protein
+341	568	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00812
+			product	hypothetical protein
+663	1031	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00813
+			product	hypothetical protein
+1045	1785	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00814
+			product	hypothetical protein
+2001	2252	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00815
+			product	hypothetical protein
+2273	2482	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00816
+			product	hypothetical protein
+2472	2888	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00817
+			note	
+			product	hypothetical protein
+>Feature Operon_1398
+89	775	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00818
+			product	hypothetical protein
+802	1800	CDS
+			EC_number	3.5.1.28
+			gene	lytA_15
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00819
+			product	Autolysin
+2001	2210	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00820
+			product	hypothetical protein
+2222	2431	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00821
+			product	hypothetical protein
+2421	2843	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00822
+			note	
+			product	hypothetical protein
+>Feature Operon_1406
+195	662	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00823
+			product	hypothetical protein
+674	1021	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00824
+			product	hypothetical protein
+1034	1801	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00825
+			product	hypothetical protein
+2001	2276	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00826
+			product	hypothetical protein
+2328	2672	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00827
+			product	hypothetical protein
+2669	3091	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00828
+			note	
+			product	hypothetical protein
+>Feature Operon_1416
+3	734	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00829
+			product	hypothetical protein
+942	1301	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00830
+			product	hypothetical protein
+2001	2297	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00831
+			product	hypothetical protein
+2360	2782	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00832
+			product	hypothetical protein
+2784	3206	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00833
+			note	
+			product	hypothetical protein
+>Feature Operon_1431
+115	579	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00834
+			product	hypothetical protein
+592	939	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00835
+			product	hypothetical protein
+952	1839	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00836
+			product	hypothetical protein
+2001	2270	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00837
+			product	hypothetical protein
+2285	2713	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00838
+			product	hypothetical protein
+2727	3149	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00839
+			note	
+			product	hypothetical protein
+>Feature Operon_1447
+70	561	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00840
+			product	hypothetical protein
+578	835	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00841
+			product	hypothetical protein
+837	1793	CDS
+			EC_number	3.5.1.28
+			gene	lytA_16
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00842
+			product	Autolysin
+2001	2252	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00843
+			product	hypothetical protein
+2274	2483	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00844
+			product	hypothetical protein
+2473	2895	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00845
+			note	
+			product	hypothetical protein
+3128	3385	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00846
+			product	hypothetical protein
+3387	3650	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00847
+			product	hypothetical protein
+>Feature Operon_1457
+148	375	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00848
+			product	hypothetical protein
+583	942	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00849
+			product	hypothetical protein
+1642	1938	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00850
+			product	hypothetical protein
+2001	2423	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00851
+			product	hypothetical protein
+2425	2847	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00852
+			note	
+			product	hypothetical protein
+3400	2981	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00853
+			product	hypothetical protein
+3995	3489	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00854
+			product	hypothetical protein
+4165	4001	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00855
+			product	hypothetical protein
+4332	4162	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00856
+			product	hypothetical protein
+4384	4677	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00857
+			product	hypothetical protein
+>Feature Operon_1473
+86	550	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00858
+			product	hypothetical protein
+564	911	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00859
+			product	hypothetical protein
+923	1807	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00860
+			product	hypothetical protein
+2001	2234	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00861
+			product	hypothetical protein
+2286	2708	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00862
+			product	hypothetical protein
+2720	3142	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00863
+			note	
+			product	hypothetical protein
+4689	3256	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00864
+			product	hypothetical protein
+5107	4694	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00865
+			product	hypothetical protein
+>Feature Operon_1487
+325	741	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00866
+			product	hypothetical protein
+743	1036	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00867
+			product	hypothetical protein
+1039	1785	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00868
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00869
+			product	hypothetical protein
+2362	2913	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00870
+			product	hypothetical protein
+2948	3370	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00871
+			note	
+			product	hypothetical protein
+3631	4146	CDS
+			db_xref	COG:COG1827
+			gene	niaR_2
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:Q9X1T8
+			locus_tag	MDFHDOPF_00872
+			product	putative transcription repressor NiaR
+4241	4930	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:1Aca:Aca9
+			locus_tag	MDFHDOPF_00873
+			note	
+			product	hypothetical protein
+>Feature Operon_1497
+40	396	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00874
+			product	hypothetical protein
+398	754	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00875
+			product	hypothetical protein
+1173	1264	tRNA
+			inference	COORDINATES:profile:Aragorn:001002
+			locus_tag	MDFHDOPF_00876
+			product	tRNA-Arg(gcg)
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00877
+			product	hypothetical protein
+2359	2568	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00878
+			product	hypothetical protein
+2558	2980	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00879
+			note	
+			product	hypothetical protein
+2986	3585	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00880
+			product	hypothetical protein
+3649	3891	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00881
+			product	hypothetical protein
+3943	4308	CDS
+			db_xref	COG:COG0629
+			gene	ssb
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P66854
+			locus_tag	MDFHDOPF_00882
+			product	Single-stranded DNA-binding protein
+>Feature Operon_1514
+78	578	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00883
+			product	hypothetical protein
+571	867	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00884
+			product	hypothetical protein
+869	1615	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00885
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00886
+			product	hypothetical protein
+2366	2638	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00887
+			product	hypothetical protein
+2657	3208	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00888
+			product	hypothetical protein
+3244	3666	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00889
+			note	
+			product	hypothetical protein
+>Feature Operon_1531
+533	195	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00890
+			product	hypothetical protein
+1019	717	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00891
+			product	hypothetical protein
+1290	1475	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00892
+			product	hypothetical protein
+1494	1757	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00893
+			product	hypothetical protein
+1762	1905	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00894
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00895
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00896
+			note	
+			product	hypothetical protein
+3220	2792	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00897
+			product	hypothetical protein
+3404	3213	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00898
+			product	hypothetical protein
+3633	3391	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00899
+			product	hypothetical protein
+3855	3637	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00900
+			product	hypothetical protein
+4255	3842	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00901
+			product	hypothetical protein
+4542	4252	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00902
+			product	hypothetical protein
+>Feature Operon_1542
+265	582	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00903
+			product	hypothetical protein
+596	853	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00904
+			product	hypothetical protein
+856	1806	CDS
+			EC_number	3.5.1.28
+			gene	lytA_17
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00905
+			product	Autolysin
+2001	2270	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00906
+			product	hypothetical protein
+2287	2493	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00907
+			product	hypothetical protein
+2483	2905	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00908
+			note	
+			product	hypothetical protein
+>Feature Operon_1556
+235	654	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00909
+			product	hypothetical protein
+647	877	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00910
+			product	hypothetical protein
+897	1616	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00911
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00912
+			product	hypothetical protein
+2365	2637	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00913
+			product	hypothetical protein
+2656	3207	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00914
+			product	hypothetical protein
+3243	3665	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00915
+			note	
+			product	hypothetical protein
+>Feature Operon_1571
+116	961	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00916
+			product	hypothetical protein
+976	1845	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00917
+			product	hypothetical protein
+2001	2270	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00918
+			product	hypothetical protein
+2290	2499	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00919
+			product	hypothetical protein
+2489	2911	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00920
+			note	
+			product	hypothetical protein
+>Feature Operon_1581
+180	458	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00921
+			product	hypothetical protein
+468	1472	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00922
+			product	hypothetical protein
+1714	1938	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00923
+			product	hypothetical protein
+2001	2189	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00924
+			note	
+			product	hypothetical protein
+2426	2247	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00925
+			product	hypothetical protein
+>Feature Operon_1594
+138	824	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00926
+			product	hypothetical protein
+840	1796	CDS
+			EC_number	3.5.1.28
+			gene	lytA_18
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_00927
+			product	Autolysin
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00928
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00929
+			note	
+			product	hypothetical protein
+>Feature Operon_1607
+258	1643	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00930
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00931
+			product	hypothetical protein
+2362	2913	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00932
+			product	hypothetical protein
+2931	3353	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00933
+			note	
+			product	hypothetical protein
+3704	4129	CDS
+			db_xref	COG:COG1827
+			gene	niaR_3
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:Q9X1T8
+			locus_tag	MDFHDOPF_00934
+			product	putative transcription repressor NiaR
+4224	4913	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00935
+			product	hypothetical protein
+>Feature Operon_1624
+1	564	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00936
+			product	hypothetical protein
+579	1469	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00937
+			product	hypothetical protein
+1622	1891	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00938
+			product	hypothetical protein
+2001	2282	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00939
+			product	hypothetical protein
+2295	2519	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00940
+			product	hypothetical protein
+2519	2941	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00941
+			note	
+			product	hypothetical protein
+3271	3089	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00942
+			product	hypothetical protein
+3565	3416	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00943
+			product	hypothetical protein
+>Feature Operon_1644
+16	342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00944
+			product	hypothetical protein
+371	772	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00945
+			product	hypothetical protein
+774	1103	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00946
+			product	hypothetical protein
+1114	1833	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00947
+			product	hypothetical protein
+2001	2282	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00948
+			product	hypothetical protein
+2294	2716	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00949
+			note	
+			product	hypothetical protein
+3042	2860	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00950
+			product	hypothetical protein
+3324	3193	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00951
+			product	hypothetical protein
+4691	3609	CDS
+			gene	Int-Tn_2
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P22886
+			locus_tag	MDFHDOPF_00952
+			product	Transposase from transposon Tn916
+>Feature Operon_1656
+46	303	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00953
+			product	hypothetical protein
+307	702	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00954
+			product	hypothetical protein
+710	1042	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00955
+			product	hypothetical protein
+1045	1791	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00956
+			product	hypothetical protein
+2001	2252	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00957
+			product	hypothetical protein
+2272	2481	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00958
+			product	hypothetical protein
+2471	2890	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00959
+			note	
+			product	hypothetical protein
+>Feature Operon_1672
+44	202	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00960
+			product	hypothetical protein
+215	1105	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00961
+			product	hypothetical protein
+1273	1614	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00962
+			product	hypothetical protein
+1644	1913	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00963
+			product	hypothetical protein
+2001	2423	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00964
+			product	hypothetical protein
+2435	2857	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00965
+			note	
+			product	hypothetical protein
+>Feature Operon_1690
+106	522	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00966
+			product	hypothetical protein
+524	817	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00967
+			product	hypothetical protein
+819	1565	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00968
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00969
+			product	hypothetical protein
+2366	2638	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00970
+			product	hypothetical protein
+2657	3208	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00971
+			product	hypothetical protein
+3244	3666	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00972
+			note	
+			product	hypothetical protein
+>Feature Operon_1700
+78	578	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00973
+			product	hypothetical protein
+571	867	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00974
+			product	hypothetical protein
+869	1615	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00975
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00976
+			product	hypothetical protein
+2366	2638	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00977
+			product	hypothetical protein
+2657	3208	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00978
+			product	hypothetical protein
+3244	3666	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00979
+			note	
+			product	hypothetical protein
+>Feature Operon_1731
+111	536	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00980
+			product	hypothetical protein
+529	771	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00981
+			product	hypothetical protein
+773	1519	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00982
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00983
+			product	hypothetical protein
+2364	2915	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00984
+			product	hypothetical protein
+2933	3355	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00985
+			note	
+			product	hypothetical protein
+3648	3448	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00986
+			product	hypothetical protein
+4200	4051	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00987
+			product	hypothetical protein
+>Feature Operon_1744
+106	522	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00988
+			product	hypothetical protein
+524	817	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00989
+			product	hypothetical protein
+819	1565	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00990
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00991
+			product	hypothetical protein
+2366	2638	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00992
+			product	hypothetical protein
+2657	3208	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00993
+			product	hypothetical protein
+3244	3666	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00994
+			note	
+			product	hypothetical protein
+4678	4899	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00995
+			product	hypothetical protein
+>Feature Operon_1761
+179	376	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00996
+			product	hypothetical protein
+366	1640	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00997
+			product	hypothetical protein
+2001	2366	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_00998
+			product	hypothetical protein
+2412	2837	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_00999
+			note	
+			product	hypothetical protein
+2914	3153	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01000
+			product	hypothetical protein
+4638	3478	CDS
+			gene	xerC_10
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01808
+			locus_tag	MDFHDOPF_01001
+			product	Tyrosine recombinase XerC
+>Feature Operon_1791
+44	202	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01002
+			product	hypothetical protein
+214	1104	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01003
+			product	hypothetical protein
+1274	1615	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01004
+			product	hypothetical protein
+1645	1914	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01005
+			product	hypothetical protein
+2001	2423	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01006
+			product	hypothetical protein
+2435	2857	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01007
+			note	
+			product	hypothetical protein
+>Feature Operon_1802
+6	425	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01008
+			product	hypothetical protein
+418	648	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01009
+			product	hypothetical protein
+671	1390	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01010
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01011
+			product	hypothetical protein
+2365	2637	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01012
+			product	hypothetical protein
+2656	3207	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01013
+			product	hypothetical protein
+3243	3665	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01014
+			note	
+			product	hypothetical protein
+4557	4348	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:ISfinder:ISStin10
+			locus_tag	MDFHDOPF_01015
+			product	IS200/IS605 family transposase ISStin10
+4668	4889	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01016
+			product	hypothetical protein
+>Feature Operon_1810
+381	593	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01017
+			product	hypothetical protein
+616	1053	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01018
+			product	hypothetical protein
+2001	2339	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01019
+			product	hypothetical protein
+2363	2644	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01020
+			product	hypothetical protein
+2689	3114	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01021
+			note	
+			product	hypothetical protein
+3191	3430	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01022
+			product	hypothetical protein
+>Feature Operon_1834
+17	232	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01023
+			product	hypothetical protein
+229	651	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01024
+			product	hypothetical protein
+1221	1472	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01025
+			product	hypothetical protein
+2001	2366	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01026
+			product	hypothetical protein
+2412	2837	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01027
+			note	
+			product	hypothetical protein
+2914	3153	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01028
+			product	hypothetical protein
+4637	3477	CDS
+			gene	xerC_11
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01808
+			locus_tag	MDFHDOPF_01029
+			product	Tyrosine recombinase XerC
+>Feature Operon_1855
+6	425	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01030
+			product	hypothetical protein
+418	648	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01031
+			product	hypothetical protein
+671	1390	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01032
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01033
+			product	hypothetical protein
+2365	2637	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01034
+			product	hypothetical protein
+2656	3207	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01035
+			product	hypothetical protein
+3243	3665	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01036
+			note	
+			product	hypothetical protein
+4557	4348	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:ISfinder:ISStin10
+			locus_tag	MDFHDOPF_01037
+			product	IS200/IS605 family transposase ISStin10
+4668	4889	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01038
+			product	hypothetical protein
+>Feature Operon_1887
+101	328	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01039
+			product	hypothetical protein
+321	563	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01040
+			product	hypothetical protein
+565	1311	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01041
+			product	hypothetical protein
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01042
+			product	hypothetical protein
+2365	2637	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01043
+			product	hypothetical protein
+2656	3207	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01044
+			product	hypothetical protein
+3243	3665	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01045
+			note	
+			product	hypothetical protein
+4677	4898	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01046
+			product	hypothetical protein
+>Feature Operon_1900
+98	514	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01047
+			product	hypothetical protein
+518	850	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01048
+			product	hypothetical protein
+853	1803	CDS
+			EC_number	3.5.1.28
+			gene	lytA_19
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_01049
+			product	Autolysin
+2001	2345	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01050
+			product	hypothetical protein
+2359	2568	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01051
+			product	hypothetical protein
+2558	2980	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01052
+			note	
+			product	hypothetical protein
+2986	3597	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01053
+			product	hypothetical protein
+3792	3601	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01054
+			product	hypothetical protein
+>Feature Operon_1909
+148	375	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01055
+			product	hypothetical protein
+583	942	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01056
+			product	hypothetical protein
+1642	1938	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01057
+			product	hypothetical protein
+2001	2423	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01058
+			product	hypothetical protein
+2425	2847	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01059
+			note	
+			product	hypothetical protein
+3400	2981	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01060
+			product	hypothetical protein
+3995	3489	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01061
+			product	hypothetical protein
+4165	4001	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01062
+			product	hypothetical protein
+4332	4162	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01063
+			product	hypothetical protein
+4384	4677	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01064
+			product	hypothetical protein
+>Feature Operon_1917
+45	737	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01065
+			product	hypothetical protein
+770	1507	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01066
+			product	hypothetical protein
+1657	1932	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01067
+			product	hypothetical protein
+2001	2282	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01068
+			product	hypothetical protein
+2294	2716	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01069
+			note	
+			product	hypothetical protein
+>Feature Operon_1927
+22	297	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01070
+			product	hypothetical protein
+316	780	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01071
+			product	hypothetical protein
+764	1093	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01072
+			product	hypothetical protein
+1103	1849	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01073
+			product	hypothetical protein
+2001	2423	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01074
+			product	hypothetical protein
+2435	2857	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01075
+			note	
+			product	hypothetical protein
+>Feature Operon_1935
+44	469	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01076
+			product	hypothetical protein
+462	704	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01077
+			product	hypothetical protein
+706	1551	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01078
+			product	hypothetical protein
+2001	2333	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01079
+			product	hypothetical protein
+2360	2584	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01080
+			product	hypothetical protein
+2607	3029	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01081
+			product	hypothetical protein
+3031	3453	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01082
+			note	
+			product	hypothetical protein
+4722	3643	CDS
+			gene	xerC_12
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01808
+			locus_tag	MDFHDOPF_01083
+			product	Tyrosine recombinase XerC
+5436	4825	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01084
+			product	hypothetical protein
+>Feature Operon_1958
+270	497	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01085
+			product	hypothetical protein
+1139	1351	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01086
+			product	hypothetical protein
+1376	1813	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01087
+			product	hypothetical protein
+2001	2336	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01088
+			product	hypothetical protein
+2364	2588	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01089
+			product	hypothetical protein
+2618	2944	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01090
+			product	hypothetical protein
+2946	3368	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01091
+			note	
+			product	hypothetical protein
+>Feature Operon_1970
+548	883	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01092
+			product	hypothetical protein
+909	1460	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01093
+			product	hypothetical protein
+1486	1737	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01094
+			product	hypothetical protein
+1763	1942	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01095
+			product	hypothetical protein
+2001	2423	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01096
+			note	
+			product	hypothetical protein
+3889	2723	CDS
+			gene	xerC_13
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:HAMAP:MF_01808
+			locus_tag	MDFHDOPF_01097
+			product	Tyrosine recombinase XerC
+4392	4021	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01098
+			product	hypothetical protein
+>Feature Operon_1977
+110	484	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01099
+			product	hypothetical protein
+760	1107	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01100
+			product	hypothetical protein
+1131	1400	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01101
+			product	hypothetical protein
+1487	1909	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01102
+			product	hypothetical protein
+1921	2343	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01103
+			note	
+			product	hypothetical protein
+3952	2507	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01104
+			product	hypothetical protein
+4319	4083	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01105
+			product	hypothetical protein
+>Feature Operon_1980
+1364	1026	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01106
+			product	hypothetical protein
+1850	1548	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01107
+			product	hypothetical protein
+2001	2252	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01108
+			product	hypothetical protein
+2264	2692	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01109
+			note	
+			product	hypothetical protein
+3143	2715	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01110
+			product	hypothetical protein
+3328	3140	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01111
+			product	hypothetical protein
+3557	3315	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01112
+			product	hypothetical protein
+3780	3559	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01113
+			product	hypothetical protein
+4180	3767	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01114
+			product	hypothetical protein
+4530	4177	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01115
+			product	hypothetical protein
+4676	4527	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01116
+			product	hypothetical protein
+>Feature Operon_1994
+159	368	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01117
+			product	hypothetical protein
+380	589	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01118
+			product	hypothetical protein
+579	998	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01119
+			note	
+			product	hypothetical protein
+2511	1090	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01120
+			product	hypothetical protein
+2946	2635	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01121
+			product	hypothetical protein
+>Feature Operon_1998
+1364	1026	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01122
+			product	hypothetical protein
+1850	1548	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01123
+			product	hypothetical protein
+2001	2252	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01124
+			product	hypothetical protein
+2264	2692	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01125
+			note	
+			product	hypothetical protein
+3143	2715	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01126
+			product	hypothetical protein
+3328	3140	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01127
+			product	hypothetical protein
+3557	3315	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01128
+			product	hypothetical protein
+3780	3559	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01129
+			product	hypothetical protein
+4180	3767	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01130
+			product	hypothetical protein
+4530	4177	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01131
+			product	hypothetical protein
+4676	4527	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01132
+			product	hypothetical protein
+>Feature Operon_2015
+678	340	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01133
+			product	hypothetical protein
+1164	862	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01134
+			product	hypothetical protein
+1436	1621	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01135
+			product	hypothetical protein
+1869	2141	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01136
+			product	hypothetical protein
+2154	2582	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01137
+			note	
+			product	hypothetical protein
+3033	2605	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01138
+			product	hypothetical protein
+3208	3008	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01139
+			product	hypothetical protein
+3437	3195	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01140
+			product	hypothetical protein
+3660	3439	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01141
+			product	hypothetical protein
+4060	3647	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01142
+			product	hypothetical protein
+4410	4057	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01143
+			product	hypothetical protein
+4553	4407	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01144
+			product	hypothetical protein
+>Feature Operon_2018
+342	40	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01145
+			product	hypothetical protein
+614	901	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01146
+			product	hypothetical protein
+922	1107	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01147
+			product	hypothetical protein
+1126	1389	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01148
+			product	hypothetical protein
+1635	2192	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01149
+			product	hypothetical protein
+2208	2636	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01150
+			note	
+			product	hypothetical protein
+3087	2659	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01151
+			product	hypothetical protein
+3272	3084	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01152
+			product	hypothetical protein
+3741	3259	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01153
+			product	hypothetical protein
+4000	3734	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01154
+			product	hypothetical protein
+4482	3997	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01155
+			product	hypothetical protein
+>Feature Operon_2029
+141	557	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01156
+			product	hypothetical protein
+561	893	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01157
+			product	hypothetical protein
+896	1783	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01158
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01159
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01160
+			note	
+			product	hypothetical protein
+2959	2780	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01161
+			product	hypothetical protein
+4636	3788	CDS
+			gene	Int-Tn_3
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P22886
+			locus_tag	MDFHDOPF_01162
+			product	Transposase from transposon Tn916
+>Feature Operon_2032
+89	508	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01163
+			product	hypothetical protein
+508	1473	CDS
+			EC_number	3.5.1.28
+			gene	lytA_20
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P06653
+			locus_tag	MDFHDOPF_01164
+			product	Autolysin
+1659	1934	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01165
+			product	hypothetical protein
+2001	2270	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01166
+			product	hypothetical protein
+2323	2529	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01167
+			product	hypothetical protein
+2519	2941	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01168
+			note	
+			product	hypothetical protein
+3139	2960	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01169
+			product	hypothetical protein
+>Feature Operon_2037
+802	374	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01170
+			product	hypothetical protein
+987	799	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01171
+			product	hypothetical protein
+1216	974	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01172
+			product	hypothetical protein
+1439	1218	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01173
+			product	hypothetical protein
+1584	1426	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01174
+			product	hypothetical protein
+2342	1581	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01175
+			product	hypothetical protein
+>Feature Operon_2050
+708	406	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01176
+			product	hypothetical protein
+980	1267	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01177
+			product	hypothetical protein
+1288	1473	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01178
+			product	hypothetical protein
+1492	1755	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01179
+			product	hypothetical protein
+2001	2558	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01180
+			product	hypothetical protein
+2574	3002	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01181
+			note	
+			product	hypothetical protein
+3453	3025	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01182
+			product	hypothetical protein
+3638	3450	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01183
+			product	hypothetical protein
+3867	3625	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01184
+			product	hypothetical protein
+4087	3869	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01185
+			product	hypothetical protein
+4360	4133	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01186
+			product	hypothetical protein
+4575	4378	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01187
+			product	hypothetical protein
+4940	4572	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01188
+			product	hypothetical protein
+>Feature Operon_2062
+141	557	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01189
+			product	hypothetical protein
+561	893	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01190
+			product	hypothetical protein
+896	1783	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01191
+			product	hypothetical protein
+2001	2342	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01192
+			product	hypothetical protein
+2339	2761	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01193
+			note	
+			product	hypothetical protein
+2959	2780	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01194
+			product	hypothetical protein
+>Feature Operon_2070
+342	40	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01195
+			product	hypothetical protein
+606	794	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01196
+			product	hypothetical protein
+1040	1597	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01197
+			product	hypothetical protein
+1613	2035	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01198
+			note	
+			product	hypothetical protein
+2494	2066	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01199
+			product	hypothetical protein
+2669	2469	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01200
+			product	hypothetical protein
+2898	2656	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01201
+			product	hypothetical protein
+3154	2900	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01202
+			product	hypothetical protein
+3372	3151	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01203
+			product	hypothetical protein
+3517	3359	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01204
+			product	hypothetical protein
+3921	3514	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01205
+			product	hypothetical protein
+>Feature Operon_2083
+810	472	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01206
+			product	hypothetical protein
+1296	994	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01207
+			product	hypothetical protein
+1568	1753	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01208
+			product	hypothetical protein
+2001	2273	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01209
+			product	hypothetical protein
+2286	2714	CDS
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:Aca12:Aca12
+			locus_tag	MDFHDOPF_01210
+			note	
+			product	hypothetical protein
+3165	2737	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01211
+			product	hypothetical protein
+3340	3140	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01212
+			product	hypothetical protein
+3569	3327	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01213
+			product	hypothetical protein
+3792	3571	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01214
+			product	hypothetical protein
+4192	3779	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01215
+			product	hypothetical protein
+4542	4189	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01216
+			product	hypothetical protein
+4685	4539	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	MDFHDOPF_01217
+			product	hypothetical protein

@@ -1,0 +1,20 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+acrie9               -          LHKJHKJH_16130       -            2.4e-34  113.4   0.1   2.5e-34  113.4   0.1   1.0   1   0   0   1   1   1   1 -
+acric7               -          LHKJHKJH_00252       -              1e-64  211.0   3.7   1.1e-64  210.9   3.7   1.0   1   0   0   1   1   1   1 -
+acrif12              -          LHKJHKJH_13265       -            1.6e-50  166.8   1.1   1.8e-50  166.5   1.1   1.0   1   0   0   1   1   1   1 -
+acrif11              -          LHKJHKJH_10054       -              1e-43  145.7   1.1   1.1e-43  145.6   1.1   1.0   1   0   0   1   1   1   1 -
+acrif11              -          LHKJHKJH_12217       -              5e-45  149.9   1.2   5.4e-45  149.8   1.2   1.0   1   0   0   1   1   1   1 -
+acrif11              -          LHKJHKJH_00382       -            3.5e-44  147.2   0.0   3.8e-44  147.0   0.0   1.0   1   0   0   1   1   1   1 -
+acrif11              -          LHKJHKJH_17118       -            1.6e-43  145.0   0.6   1.8e-43  144.9   0.6   1.0   1   0   0   1   1   1   1 -
+#
+# Program:         hmmscan
+# Version:         3.3 (Nov 2019)
+# Pipeline mode:   SCAN
+# Query file:      directly_regulated_proteins_1.faa
+# Target file:     /home/maximilian/defense_finder/defense-finder-models/profiles/combinder_models.hmm
+# Option settings: hmmscan --tblout adf_directly_1.tblout -E 1e-5 --incE 1e-5 /home/maximilian/defense_finder/defense-finder-models/profiles/combinder_models.hmm directly_regulated_proteins_1.faa 
+# Current dir:     /home/maximilian/PycharmProjects/Feussner_et_al._Supplements/Aca4
+# Date:            Wed May 20 08:43:33 2026
+# [ok]
