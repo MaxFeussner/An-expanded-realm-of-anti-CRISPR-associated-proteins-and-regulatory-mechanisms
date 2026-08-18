@@ -1,6 +1,6 @@
 # Supplementary Data Repository
 
-## Dual Regulation of Anti-CRISPR Proteins: DNA and RNA Binding by Aca Regulators
+## An expanded realm of anti-CRISPR-associated proteins and regulatory mechanisms
 
 This repository contains the computational pipeline outputs, sequence alignments, predicted motifs, and protein annotations supporting the findings reported in **Nucleic Acids Research**.
 
@@ -8,7 +8,7 @@ This repository contains the computational pipeline outputs, sequence alignments
 
 ## Overview
 
-Anti-CRISPR-associated (Aca) proteins regulate anti-CRISPR (Acr) gene expression in bacteriophages through dual DNA and RNA binding mechanisms. This study systematically identifies conserved DNA and RNA motifs upstream of *acr-aca* operons across multiple Aca families (Aca1–Aca12) and characterizes a novel Ribbon-Helix-Helix (RHH) domain-containing regulator. The data provided here enable reproducibility and support further exploration of phage-encoded gene regulation.
+Many bacteriophages encode anti-CRISPR (Acr) proteins that inhibit the CRISPR-Cas immune systems. Rapid acr gene expression upon phage entry enables CRISPR-Cas neutralisation, but can impact phage fitness if unregulated. Therefore, Acr production is often controlled by distinct families of co-encoded anti-CRISPR-associated (Aca) proteins, which are usually helix-turn-helix (HTH) regulators that bind DNA within *acr–aca* operon promoters. Previously, we demonstrated that the Aca2 family additionally represses Acr production translationally by binding structured RNA motifs within the 5′ untranslated regions (UTRs) of the *acr–aca* mRNA. Here, through systematic bioinformatic analyses, we provide evidence of structured RNA motifs in the 5′ UTRs of operons encoding members of other Aca families, and that Aca1 also specifically binds its cognate RNA motif. Additionally, many Aca proteins are predicted to regulate not only their own but also adjacent operons with potential anti-defence genes. Indeed, we show that Aca14, newly identified in this study, represses two predicted anti-defence operons. Aca14 is a ribbon-helix-helix domain protein, revealing regulatory diversity beyond the canonical HTH Aca family members. Collectively, our findings expand the understanding of acr regulation in mobile genetic elements and reveal novel mechanisms by which phages fine-tune anti-defence gene expression.
 
 ---
 
